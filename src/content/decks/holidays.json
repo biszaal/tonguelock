@@ -1,0 +1,622 @@
+{
+  "id": "holidays",
+  "name": "Holidays & Celebrations",
+  "cards": [
+    {
+      "target": "Birthday",
+      "difficulty": "easy",
+      "forbidden": [
+        "cake",
+        "candles",
+        "presents",
+        "age",
+        "song"
+      ]
+    },
+    {
+      "target": "Wedding",
+      "difficulty": "easy",
+      "forbidden": [
+        "dress",
+        "rings",
+        "vows",
+        "aisle",
+        "celebration"
+      ]
+    },
+    {
+      "target": "Christmas",
+      "difficulty": "easy",
+      "forbidden": [
+        "tree",
+        "presents",
+        "December",
+        "dinner",
+        "lights"
+      ]
+    },
+    {
+      "target": "Easter",
+      "difficulty": "easy",
+      "forbidden": [
+        "eggs",
+        "spring",
+        "hunt",
+        "bunny",
+        "Sunday"
+      ]
+    },
+    {
+      "target": "Halloween",
+      "difficulty": "easy",
+      "forbidden": [
+        "pumpkin",
+        "costume",
+        "sweets",
+        "October",
+        "spooky"
+      ]
+    },
+    {
+      "target": "New Year",
+      "difficulty": "easy",
+      "forbidden": [
+        "midnight",
+        "countdown",
+        "fireworks",
+        "resolution",
+        "January"
+      ]
+    },
+    {
+      "target": "Party",
+      "difficulty": "easy",
+      "forbidden": [
+        "music",
+        "guests",
+        "games",
+        "snacks",
+        "fun"
+      ]
+    },
+    {
+      "target": "Present",
+      "difficulty": "easy",
+      "forbidden": [
+        "wrap",
+        "bow",
+        "surprise",
+        "give",
+        "box"
+      ]
+    },
+    {
+      "target": "Invitation",
+      "difficulty": "easy",
+      "forbidden": [
+        "card",
+        "please",
+        "come",
+        "date",
+        "envelope"
+      ]
+    },
+    {
+      "target": "Balloon arch",
+      "difficulty": "easy",
+      "forbidden": [
+        "party",
+        "colours",
+        "door",
+        "helium",
+        "photo"
+      ]
+    },
+    {
+      "target": "Birthday cake",
+      "difficulty": "easy",
+      "forbidden": [
+        "candles",
+        "icing",
+        "wish",
+        "slice",
+        "sponge"
+      ]
+    },
+    {
+      "target": "Party hat",
+      "difficulty": "easy",
+      "forbidden": [
+        "cone",
+        "elastic",
+        "head",
+        "colourful",
+        "silly"
+      ]
+    },
+    {
+      "target": "Fireworks",
+      "difficulty": "easy",
+      "forbidden": [
+        "sky",
+        "bang",
+        "colour",
+        "night",
+        "spark"
+      ]
+    },
+    {
+      "target": "Parade",
+      "difficulty": "easy",
+      "forbidden": [
+        "march",
+        "floats",
+        "street",
+        "music",
+        "crowd"
+      ]
+    },
+    {
+      "target": "Picnic blanket",
+      "difficulty": "easy",
+      "forbidden": [
+        "grass",
+        "food",
+        "outdoor",
+        "sit",
+        "basket"
+      ]
+    },
+    {
+      "target": "Wedding cake",
+      "difficulty": "easy",
+      "forbidden": [
+        "tiers",
+        "white",
+        "couple",
+        "icing",
+        "knife"
+      ]
+    },
+    {
+      "target": "Confetti",
+      "difficulty": "easy",
+      "forbidden": [
+        "throw",
+        "paper",
+        "celebrate",
+        "bits",
+        "air"
+      ]
+    },
+    {
+      "target": "Bunting",
+      "difficulty": "easy",
+      "forbidden": [
+        "flags",
+        "string",
+        "garden",
+        "colour",
+        "zigzag"
+      ]
+    },
+    {
+      "target": "Streamers",
+      "difficulty": "easy",
+      "forbidden": [
+        "paper",
+        "hang",
+        "colour",
+        "ceiling",
+        "curl"
+      ]
+    },
+    {
+      "target": "Piñata",
+      "difficulty": "easy",
+      "forbidden": [
+        "stick",
+        "sweets",
+        "blindfold",
+        "break",
+        "party"
+      ]
+    },
+    {
+      "target": "Carol singing",
+      "difficulty": "easy",
+      "forbidden": [
+        "door",
+        "songs",
+        "winter",
+        "group",
+        "cold"
+      ]
+    },
+    {
+      "target": "Advent calendar",
+      "difficulty": "easy",
+      "forbidden": [
+        "doors",
+        "December",
+        "daily",
+        "chocolate",
+        "count"
+      ]
+    },
+    {
+      "target": "Stocking",
+      "difficulty": "easy",
+      "forbidden": [
+        "fireplace",
+        "gifts",
+        "hang",
+        "morning",
+        "filled"
+      ]
+    },
+    {
+      "target": "Wreath",
+      "difficulty": "easy",
+      "forbidden": [
+        "door",
+        "greenery",
+        "circle",
+        "bow",
+        "winter"
+      ]
+    },
+    {
+      "target": "Tinsel",
+      "difficulty": "easy",
+      "forbidden": [
+        "shiny",
+        "tree",
+        "drape",
+        "silver",
+        "sparkle"
+      ]
+    },
+    {
+      "target": "Father Christmas",
+      "difficulty": "medium",
+      "forbidden": [
+        "beard",
+        "chimney",
+        "present",
+        "sleigh",
+        "reindeer"
+      ]
+    },
+    {
+      "target": "Christmas tree",
+      "difficulty": "medium",
+      "forbidden": [
+        "baubles",
+        "lights",
+        "pine",
+        "star",
+        "needles"
+      ]
+    },
+    {
+      "target": "Christmas cracker",
+      "difficulty": "medium",
+      "forbidden": [
+        "crown",
+        "snap",
+        "hat",
+        "table",
+        "bang"
+      ]
+    },
+    {
+      "target": "Mince pie",
+      "difficulty": "medium",
+      "forbidden": [
+        "pastry",
+        "fruit",
+        "spice",
+        "Christmas",
+        "warm"
+      ]
+    },
+    {
+      "target": "Roast dinner",
+      "difficulty": "medium",
+      "forbidden": [
+        "potatoes",
+        "gravy",
+        "vegetables",
+        "Sunday",
+        "family"
+      ]
+    },
+    {
+      "target": "Easter egg",
+      "difficulty": "medium",
+      "forbidden": [
+        "chocolate",
+        "hunt",
+        "hide",
+        "spring",
+        "basket"
+      ]
+    },
+    {
+      "target": "Hot cross bun",
+      "difficulty": "medium",
+      "forbidden": [
+        "spice",
+        "raisins",
+        "sticky",
+        "toast",
+        "Easter"
+      ]
+    },
+    {
+      "target": "Pancake Day",
+      "difficulty": "medium",
+      "forbidden": [
+        "toss",
+        "lemon",
+        "sugar",
+        "Tuesday",
+        "batter"
+      ]
+    },
+    {
+      "target": "Bonfire Night",
+      "difficulty": "medium",
+      "forbidden": [
+        "fireworks",
+        "sparkler",
+        "November",
+        "toffee",
+        "cold"
+      ]
+    },
+    {
+      "target": "Diwali",
+      "difficulty": "medium",
+      "forbidden": [
+        "lamps",
+        "sweets",
+        "rangoli",
+        "lights",
+        "festival"
+      ]
+    },
+    {
+      "target": "Eid",
+      "difficulty": "medium",
+      "forbidden": [
+        "feast",
+        "family",
+        "clothes",
+        "moon",
+        "gifts"
+      ]
+    },
+    {
+      "target": "Hanukkah",
+      "difficulty": "medium",
+      "forbidden": [
+        "candles",
+        "eight",
+        "dreidel",
+        "lights",
+        "festival"
+      ]
+    },
+    {
+      "target": "Holi",
+      "difficulty": "medium",
+      "forbidden": [
+        "colour",
+        "powder",
+        "spring",
+        "water",
+        "festival"
+      ]
+    },
+    {
+      "target": "Chinese New Year",
+      "difficulty": "medium",
+      "forbidden": [
+        "dragon",
+        "lanterns",
+        "red",
+        "family",
+        "calendar"
+      ]
+    },
+    {
+      "target": "Carnival",
+      "difficulty": "medium",
+      "forbidden": [
+        "costumes",
+        "parade",
+        "music",
+        "dancing",
+        "colour"
+      ]
+    },
+    {
+      "target": "Maypole",
+      "difficulty": "medium",
+      "forbidden": [
+        "ribbon",
+        "dance",
+        "spring",
+        "circle",
+        "flowers"
+      ]
+    },
+    {
+      "target": "Harvest festival",
+      "difficulty": "medium",
+      "forbidden": [
+        "crops",
+        "school",
+        "thank",
+        "autumn",
+        "baskets"
+      ]
+    },
+    {
+      "target": "Boxing Day",
+      "difficulty": "medium",
+      "forbidden": [
+        "leftovers",
+        "walk",
+        "visiting",
+        "December",
+        "rest"
+      ]
+    },
+    {
+      "target": "April Fool",
+      "difficulty": "medium",
+      "forbidden": [
+        "joke",
+        "prank",
+        "first",
+        "giggle",
+        "trick"
+      ]
+    },
+    {
+      "target": "Valentine",
+      "difficulty": "medium",
+      "forbidden": [
+        "hearts",
+        "card",
+        "red",
+        "flowers",
+        "February"
+      ]
+    },
+    {
+      "target": "Thanksgiving",
+      "difficulty": "hard",
+      "forbidden": [
+        "turkey",
+        "family",
+        "autumn",
+        "grateful",
+        "feast"
+      ]
+    },
+    {
+      "target": "Mistletoe",
+      "difficulty": "hard",
+      "forbidden": [
+        "kiss",
+        "berries",
+        "doorway",
+        "green",
+        "Christmas"
+      ]
+    },
+    {
+      "target": "Bauble",
+      "difficulty": "hard",
+      "forbidden": [
+        "glass",
+        "tree",
+        "hang",
+        "shiny",
+        "round"
+      ]
+    },
+    {
+      "target": "Yule log",
+      "difficulty": "hard",
+      "forbidden": [
+        "chocolate",
+        "roll",
+        "icing",
+        "Christmas",
+        "slice"
+      ]
+    },
+    {
+      "target": "Simnel cake",
+      "difficulty": "hard",
+      "forbidden": [
+        "marzipan",
+        "balls",
+        "Easter",
+        "fruit",
+        "bake"
+      ]
+    },
+    {
+      "target": "Dreidel",
+      "difficulty": "hard",
+      "forbidden": [
+        "spin",
+        "letters",
+        "Hanukkah",
+        "game",
+        "top"
+      ]
+    },
+    {
+      "target": "Rangoli",
+      "difficulty": "hard",
+      "forbidden": [
+        "powder",
+        "floor",
+        "pattern",
+        "Diwali",
+        "colour"
+      ]
+    },
+    {
+      "target": "Lantern festival",
+      "difficulty": "hard",
+      "forbidden": [
+        "lights",
+        "night",
+        "sky",
+        "paper",
+        "glow"
+      ]
+    },
+    {
+      "target": "Passover",
+      "difficulty": "hard",
+      "forbidden": [
+        "meal",
+        "story",
+        "spring",
+        "family",
+        "herbs"
+      ]
+    },
+    {
+      "target": "Vaisakhi",
+      "difficulty": "hard",
+      "forbidden": [
+        "parade",
+        "spring",
+        "harvest",
+        "community",
+        "drums"
+      ]
+    },
+    {
+      "target": "Notting Hill Carnival",
+      "difficulty": "hard",
+      "forbidden": [
+        "costumes",
+        "August",
+        "music",
+        "London",
+        "parade"
+      ]
+    }
+  ]
+}

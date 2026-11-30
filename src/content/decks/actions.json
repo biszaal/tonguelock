@@ -1,0 +1,611 @@
+{
+  "id": "actions",
+  "name": "Actions",
+  "cards": [
+    {
+      "target": "Whisper",
+      "difficulty": "easy",
+      "forbidden": [
+        "quiet",
+        "secret",
+        "lean",
+        "soft",
+        "ear"
+      ]
+    },
+    {
+      "target": "Shout",
+      "difficulty": "easy",
+      "forbidden": [
+        "loud",
+        "voice",
+        "call",
+        "across",
+        "yell"
+      ]
+    },
+    {
+      "target": "Jump",
+      "difficulty": "easy",
+      "forbidden": [
+        "feet",
+        "up",
+        "bend",
+        "land",
+        "height"
+      ]
+    },
+    {
+      "target": "Clap",
+      "difficulty": "easy",
+      "forbidden": [
+        "hands",
+        "together",
+        "noise",
+        "praise",
+        "rhythm"
+      ]
+    },
+    {
+      "target": "Nod",
+      "difficulty": "easy",
+      "forbidden": [
+        "head",
+        "yes",
+        "chin",
+        "agree",
+        "dip"
+      ]
+    },
+    {
+      "target": "Dance",
+      "difficulty": "easy",
+      "forbidden": [
+        "music",
+        "feet",
+        "move",
+        "rhythm",
+        "floor"
+      ]
+    },
+    {
+      "target": "Sing",
+      "difficulty": "easy",
+      "forbidden": [
+        "tune",
+        "voice",
+        "lyrics",
+        "melody",
+        "mouth"
+      ]
+    },
+    {
+      "target": "Laugh",
+      "difficulty": "easy",
+      "forbidden": [
+        "giggle",
+        "joke",
+        "funny",
+        "tears",
+        "smile"
+      ]
+    },
+    {
+      "target": "Cry",
+      "difficulty": "easy",
+      "forbidden": [
+        "tears",
+        "sad",
+        "sob",
+        "cheeks",
+        "tissue"
+      ]
+    },
+    {
+      "target": "Sleep",
+      "difficulty": "easy",
+      "forbidden": [
+        "eyes",
+        "dream",
+        "bed",
+        "snore",
+        "night"
+      ]
+    },
+    {
+      "target": "Eat",
+      "difficulty": "easy",
+      "forbidden": [
+        "chew",
+        "mouth",
+        "hungry",
+        "bite",
+        "swallow"
+      ]
+    },
+    {
+      "target": "Drink",
+      "difficulty": "easy",
+      "forbidden": [
+        "sip",
+        "glass",
+        "thirsty",
+        "swallow",
+        "straw"
+      ]
+    },
+    {
+      "target": "Read",
+      "difficulty": "easy",
+      "forbidden": [
+        "book",
+        "words",
+        "pages",
+        "quiet",
+        "eyes"
+      ]
+    },
+    {
+      "target": "Write",
+      "difficulty": "easy",
+      "forbidden": [
+        "pen",
+        "letters",
+        "paper",
+        "hand",
+        "sentence"
+      ]
+    },
+    {
+      "target": "Draw",
+      "difficulty": "easy",
+      "forbidden": [
+        "pencil",
+        "picture",
+        "lines",
+        "paper",
+        "sketch"
+      ]
+    },
+    {
+      "target": "Run",
+      "difficulty": "easy",
+      "forbidden": [
+        "fast",
+        "legs",
+        "breath",
+        "race",
+        "trainers"
+      ]
+    },
+    {
+      "target": "Swim",
+      "difficulty": "easy",
+      "forbidden": [
+        "water",
+        "arms",
+        "strokes",
+        "pool",
+        "float"
+      ]
+    },
+    {
+      "target": "Climb",
+      "difficulty": "easy",
+      "forbidden": [
+        "up",
+        "hands",
+        "feet",
+        "high",
+        "grip"
+      ]
+    },
+    {
+      "target": "Kick",
+      "difficulty": "easy",
+      "forbidden": [
+        "foot",
+        "ball",
+        "swing",
+        "power",
+        "boot"
+      ]
+    },
+    {
+      "target": "Throw",
+      "difficulty": "easy",
+      "forbidden": [
+        "arm",
+        "release",
+        "arc",
+        "catch",
+        "far"
+      ]
+    },
+    {
+      "target": "Catch",
+      "difficulty": "easy",
+      "forbidden": [
+        "hands",
+        "grab",
+        "miss",
+        "air",
+        "hold"
+      ]
+    },
+    {
+      "target": "Hug",
+      "difficulty": "easy",
+      "forbidden": [
+        "arms",
+        "squeeze",
+        "warm",
+        "hello",
+        "friend"
+      ]
+    },
+    {
+      "target": "Tickle",
+      "difficulty": "easy",
+      "forbidden": [
+        "laugh",
+        "fingers",
+        "ribs",
+        "wiggle",
+        "stop"
+      ]
+    },
+    {
+      "target": "Yawn",
+      "difficulty": "easy",
+      "forbidden": [
+        "tired",
+        "mouth",
+        "wide",
+        "sleepy",
+        "stretch"
+      ]
+    },
+    {
+      "target": "Sneeze",
+      "difficulty": "easy",
+      "forbidden": [
+        "nose",
+        "tissue",
+        "achoo",
+        "dust",
+        "sudden"
+      ]
+    },
+    {
+      "target": "Juggle",
+      "difficulty": "medium",
+      "forbidden": [
+        "three",
+        "air",
+        "drop",
+        "circles",
+        "hands"
+      ]
+    },
+    {
+      "target": "Knit",
+      "difficulty": "medium",
+      "forbidden": [
+        "needles",
+        "wool",
+        "loops",
+        "scarf",
+        "click"
+      ]
+    },
+    {
+      "target": "Bake",
+      "difficulty": "medium",
+      "forbidden": [
+        "oven",
+        "mix",
+        "tin",
+        "rise",
+        "timer"
+      ]
+    },
+    {
+      "target": "Dig",
+      "difficulty": "medium",
+      "forbidden": [
+        "spade",
+        "soil",
+        "hole",
+        "garden",
+        "effort"
+      ]
+    },
+    {
+      "target": "Paint",
+      "difficulty": "medium",
+      "forbidden": [
+        "brush",
+        "colour",
+        "canvas",
+        "strokes",
+        "wet"
+      ]
+    },
+    {
+      "target": "March",
+      "difficulty": "medium",
+      "forbidden": [
+        "step",
+        "together",
+        "left",
+        "rhythm",
+        "line"
+      ]
+    },
+    {
+      "target": "Crawl",
+      "difficulty": "medium",
+      "forbidden": [
+        "knees",
+        "hands",
+        "low",
+        "baby",
+        "floor"
+      ]
+    },
+    {
+      "target": "Tiptoe",
+      "difficulty": "medium",
+      "forbidden": [
+        "quiet",
+        "heels",
+        "sneak",
+        "soft",
+        "balance"
+      ]
+    },
+    {
+      "target": "Stretch",
+      "difficulty": "medium",
+      "forbidden": [
+        "reach",
+        "muscles",
+        "long",
+        "morning",
+        "loose"
+      ]
+    },
+    {
+      "target": "Pour",
+      "difficulty": "medium",
+      "forbidden": [
+        "jug",
+        "tilt",
+        "liquid",
+        "spill",
+        "stream"
+      ]
+    },
+    {
+      "target": "Stir",
+      "difficulty": "medium",
+      "forbidden": [
+        "spoon",
+        "circle",
+        "mix",
+        "pot",
+        "sauce"
+      ]
+    },
+    {
+      "target": "Peel",
+      "difficulty": "medium",
+      "forbidden": [
+        "skin",
+        "strip",
+        "fruit",
+        "knife",
+        "rind"
+      ]
+    },
+    {
+      "target": "Measure",
+      "difficulty": "medium",
+      "forbidden": [
+        "ruler",
+        "length",
+        "number",
+        "mark",
+        "exact"
+      ]
+    },
+    {
+      "target": "Wrap",
+      "difficulty": "medium",
+      "forbidden": [
+        "paper",
+        "fold",
+        "tape",
+        "present",
+        "corners"
+      ]
+    },
+    {
+      "target": "Sew",
+      "difficulty": "medium",
+      "forbidden": [
+        "needle",
+        "thread",
+        "fabric",
+        "mend",
+        "thimble"
+      ]
+    },
+    {
+      "target": "Whistle",
+      "difficulty": "medium",
+      "forbidden": [
+        "lips",
+        "tune",
+        "blow",
+        "fingers",
+        "high"
+      ]
+    },
+    {
+      "target": "Hum",
+      "difficulty": "medium",
+      "forbidden": [
+        "tune",
+        "closed",
+        "mouth",
+        "quiet",
+        "melody"
+      ]
+    },
+    {
+      "target": "Stomp",
+      "difficulty": "medium",
+      "forbidden": [
+        "foot",
+        "loud",
+        "angry",
+        "floor",
+        "heavy"
+      ]
+    },
+    {
+      "target": "Balance",
+      "difficulty": "medium",
+      "forbidden": [
+        "still",
+        "arms",
+        "wobble",
+        "beam",
+        "steady"
+      ]
+    },
+    {
+      "target": "Burp",
+      "difficulty": "medium",
+      "forbidden": [
+        "fizzy",
+        "after",
+        "rude",
+        "noise",
+        "chest"
+      ]
+    },
+    {
+      "target": "Abseil",
+      "difficulty": "hard",
+      "forbidden": [
+        "rope",
+        "cliff",
+        "backwards",
+        "harness",
+        "lower"
+      ]
+    },
+    {
+      "target": "Cartwheel",
+      "difficulty": "hard",
+      "forbidden": [
+        "hands",
+        "sideways",
+        "spin",
+        "legs",
+        "grass"
+      ]
+    },
+    {
+      "target": "Somersault",
+      "difficulty": "hard",
+      "forbidden": [
+        "roll",
+        "tuck",
+        "flip",
+        "forward",
+        "mat"
+      ]
+    },
+    {
+      "target": "Limbo",
+      "difficulty": "hard",
+      "forbidden": [
+        "bar",
+        "bend",
+        "back",
+        "under",
+        "music"
+      ]
+    },
+    {
+      "target": "Pirouette",
+      "difficulty": "hard",
+      "forbidden": [
+        "spin",
+        "toes",
+        "dance",
+        "turn",
+        "spot"
+      ]
+    },
+    {
+      "target": "Eavesdrop",
+      "difficulty": "hard",
+      "forbidden": [
+        "listen",
+        "secret",
+        "door",
+        "quiet",
+        "gossip"
+      ]
+    },
+    {
+      "target": "Daydream",
+      "difficulty": "hard",
+      "forbidden": [
+        "stare",
+        "thoughts",
+        "window",
+        "far",
+        "absent"
+      ]
+    },
+    {
+      "target": "Meditate",
+      "difficulty": "hard",
+      "forbidden": [
+        "still",
+        "breath",
+        "calm",
+        "sit",
+        "quiet"
+      ]
+    },
+    {
+      "target": "Navigate",
+      "difficulty": "hard",
+      "forbidden": [
+        "route",
+        "map",
+        "direction",
+        "turn",
+        "find"
+      ]
+    },
+    {
+      "target": "Recycle",
+      "difficulty": "hard",
+      "forbidden": [
+        "sort",
+        "bin",
+        "paper",
+        "glass",
+        "reuse"
+      ]
+    }
+  ]
+}
