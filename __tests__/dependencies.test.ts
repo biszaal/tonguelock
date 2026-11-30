@@ -32,7 +32,16 @@ describe('package policy', () => {
       'android.permission.RECORD_AUDIO',
       'android.permission.READ_EXTERNAL_STORAGE',
       'android.permission.WRITE_EXTERNAL_STORAGE',
+      'android.permission.FOREGROUND_SERVICE',
+      'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
+      'android.permission.MODIFY_AUDIO_SETTINGS',
     ]));
+    const audio = (JSON.parse(readFileSync(join(root, 'app.json'), 'utf8')) as {
+      expo: { plugins: unknown[] };
+    }).expo.plugins.find(
+      (plugin) => Array.isArray(plugin) && plugin[0] === 'expo-audio',
+    ) as [string, { enableBackgroundPlayback?: boolean }] | undefined;
+    expect(audio?.[1].enableBackgroundPlayback).toBe(false);
     const plist = JSON.stringify(app.expo.ios.infoPlist ?? {});
     expect(plist.toLowerCase()).not.toContain('camera');
     expect(plist.toLowerCase()).not.toContain('microphone');
@@ -41,4 +50,21 @@ describe('package policy', () => {
   it('keeps trademarked party-game names out of the product copy', () => {
     expect(findBannedCopy(root)).toEqual([]);
   });
+
+  it('keeps the store subtitle and short description inside the store limits', () => {
+    const listing = readFileSync(join(root, 'docs/STORE_LISTING.md'), 'utf8');
+    const subtitle = section(listing, 'Subtitle');
+    const short = section(listing, 'Short description');
+    expect(subtitle.length).toBeLessThanOrEqual(30);
+    expect(short.length).toBeLessThanOrEqual(80);
+    expect(listing).toContain('Privacy policy URL: TODO (Bishal)');
+    expect(listing).toContain('Support URL: TODO');
+    expect(listing).toContain('Marketing URL: TODO');
+  });
 });
+
+function section(markdown: string, heading: string): string {
+  const match = markdown.match(new RegExp(`## ${heading}\\n+([^\\n]+)`));
+  if (!match?.[1]) throw new Error(`Missing section: ${heading}`);
+  return match[1].trim();
+}

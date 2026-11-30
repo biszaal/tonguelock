@@ -292,10 +292,10 @@
       "target": "Table tennis",
       "difficulty": "medium",
       "forbidden": [
-        "paddle",
+        "bat",
         "net",
         "spin",
-        "small",
+        "bounce",
         "rally"
       ]
     },
@@ -471,7 +471,7 @@
         "court",
         "racket",
         "wall",
-        "small",
+        "indoor",
         "rally"
       ]
     },

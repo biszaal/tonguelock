@@ -24,7 +24,7 @@ export const world = {
     [e, 'River', 'flow', 'bank', 'fresh', 'current', 'bridge'],
     [e, 'Forest', 'trees', 'path', 'shade', 'green', 'woodland'],
     [e, 'Beach', 'sand', 'waves', 'towel', 'shells', 'swim'],
-    [e, 'Village', 'small', 'green', 'church', 'quiet', 'lanes'],
+    [e, 'Village', 'cottages', 'green', 'church', 'quiet', 'lanes'],
     [e, 'City', 'busy', 'traffic', 'buildings', 'crowds', 'streets'],
     [e, 'Bridge', 'span', 'cross', 'river', 'arches', 'walk'],
     [e, 'Castle', 'towers', 'moat', 'stone', 'drawbridge', 'old'],

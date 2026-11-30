@@ -157,14 +157,14 @@
       ]
     },
     {
-      "target": "Moon phases",
+      "target": "Crescent",
       "difficulty": "easy",
       "forbidden": [
-        "crescent",
-        "full",
-        "cycle",
-        "night",
-        "glow"
+        "moon",
+        "sliver",
+        "curve",
+        "waxing",
+        "night"
       ]
     },
     {
@@ -212,14 +212,14 @@
       ]
     },
     {
-      "target": "Power cell",
+      "target": "Solar panel",
       "difficulty": "easy",
       "forbidden": [
-        "ends",
-        "charge",
-        "small",
-        "store",
-        "voltage"
+        "sunlight",
+        "roof",
+        "tiles",
+        "generate",
+        "current"
       ]
     },
     {

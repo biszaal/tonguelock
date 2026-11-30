@@ -8,11 +8,15 @@ Tonguelock
 
 ## Subtitle
 
-Pass the phone. Describe the word.
+Pass the phone. Describe.
+
+App Store subtitle limit: 30 characters. The line above is the subtitle.
 
 ## Short description
 
-A party word game for the table. Every deck is included. You set the timer. No ads, no account, no camera.
+A party word game. Every deck is included. You set the timer. No ads or account.
+
+Google Play short description limit: 80 characters. The line above is the short description.
 
 ## Description
 
@@ -47,6 +51,10 @@ word game, party game, describe, pass the phone, family, teams, timer, offline
 No account. No data sold. No ads. Team names stay on the device. Analytics is not switched on in this version. No camera. No microphone. No precise location.
 
 The hosted privacy page is not published yet. Do not submit to the stores until that URL exists.
+
+Privacy policy URL: TODO (Bishal)
+Support URL: TODO
+Marketing URL: TODO
 
 ## What this listing must not say
 

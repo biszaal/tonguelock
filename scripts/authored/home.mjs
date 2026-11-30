@@ -49,7 +49,7 @@ export const home = {
     [m, 'Coat hook', 'hallway', 'hang', 'jackets', 'wall', 'row'],
     [m, 'Bookshelf', 'novels', 'rows', 'wood', 'dust', 'living'],
     [m, 'Coffee table', 'magazines', 'low', 'remote', 'centre', 'lounge'],
-    [m, 'Bedside table', 'lamp', 'clock', 'drawer', 'night', 'small'],
+    [m, 'Bedside table', 'lamp', 'clock', 'drawer', 'night', 'alarm'],
     [m, 'Chest of drawers', 'socks', 'handles', 'bedroom', 'fold', 'wood'],
     [m, 'Bunk beds', 'ladder', 'children', 'sleep', 'top', 'bottom'],
     [m, 'Cot', 'baby', 'bars', 'mobile', 'blanket', 'nursery'],

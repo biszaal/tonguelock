@@ -160,7 +160,7 @@
       "target": "Village",
       "difficulty": "easy",
       "forbidden": [
-        "small",
+        "cottages",
         "green",
         "church",
         "quiet",

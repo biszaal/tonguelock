@@ -14,7 +14,7 @@ export const actions = {
     [e, 'Shout', 'loud', 'voice', 'call', 'across', 'yell'],
     [e, 'Jump', 'feet', 'up', 'bend', 'land', 'height'],
     [e, 'Clap', 'hands', 'together', 'noise', 'praise', 'rhythm'],
-    [e, 'Nod', 'head', 'yes', 'chin', 'agree', 'small'],
+    [e, 'Nod', 'head', 'yes', 'chin', 'agree', 'dip'],
     [e, 'Dance', 'music', 'feet', 'move', 'rhythm', 'floor'],
     [e, 'Sing', 'tune', 'voice', 'lyrics', 'melody', 'mouth'],
     [e, 'Laugh', 'giggle', 'joke', 'funny', 'tears', 'smile'],

@@ -9,6 +9,8 @@ const ROOTS = ['app', 'src/ui', 'src/share', 'src/session', 'src/content'];
 export function findBannedCopy(rootDir: string): string[] {
   const files = [
     join(rootDir, 'app.json'),
+    join(rootDir, 'eas.json'),
+    join(rootDir, 'package.json'),
     join(rootDir, 'README.md'),
     join(rootDir, 'docs/STORE_LISTING.md'),
     join(rootDir, 'docs/DEVICE_TEST_CHECKLIST.md'),

@@ -45,7 +45,7 @@ export const nature = {
     [m, 'Drought', 'dry', 'cracked', 'heat', 'dust', 'thirst'],
     [m, 'Tide', 'rise', 'ebb', 'shore', 'beach', 'moon'],
     [m, 'Wave', 'crest', 'surf', 'crash', 'sea', 'foam'],
-    [m, 'Pebble', 'smooth', 'beach', 'stone', 'skip', 'small'],
+    [m, 'Pebble', 'smooth', 'beach', 'stone', 'skip', 'grey'],
     [m, 'Seashell', 'spiral', 'beach', 'empty', 'pink', 'listen'],
     [m, 'Acorn', 'oak', 'cap', 'squirrel', 'seed', 'autumn'],
     [m, 'Pine cone', 'scales', 'tree', 'brown', 'woody', 'forest'],

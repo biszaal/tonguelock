@@ -190,14 +190,14 @@
       ]
     },
     {
-      "target": "Raising a glass",
+      "target": "Bunting",
       "difficulty": "easy",
       "forbidden": [
-        "speech",
-        "cheers",
-        "standing",
-        "words",
-        "celebration"
+        "flags",
+        "string",
+        "garden",
+        "colour",
+        "zigzag"
       ]
     },
     {
@@ -249,10 +249,10 @@
       "difficulty": "easy",
       "forbidden": [
         "fireplace",
-        "small",
         "gifts",
         "hang",
-        "morning"
+        "morning",
+        "filled"
       ]
     },
     {
@@ -608,14 +608,14 @@
       ]
     },
     {
-      "target": "Notting Hill",
+      "target": "Notting Hill Carnival",
       "difficulty": "hard",
       "forbidden": [
-        "carnival",
-        "August",
         "costumes",
+        "August",
         "music",
-        "London"
+        "London",
+        "parade"
       ]
     }
   ]
