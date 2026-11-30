@@ -1,0 +1,611 @@
+{
+  "id": "food",
+  "name": "Food & Drink",
+  "cards": [
+    {
+      "target": "Apple",
+      "difficulty": "easy",
+      "forbidden": [
+        "orchard",
+        "core",
+        "crunch",
+        "pips",
+        "fruit"
+      ]
+    },
+    {
+      "target": "Banana",
+      "difficulty": "easy",
+      "forbidden": [
+        "peel",
+        "yellow",
+        "bunch",
+        "soft",
+        "fruit"
+      ]
+    },
+    {
+      "target": "Bread",
+      "difficulty": "easy",
+      "forbidden": [
+        "loaf",
+        "slice",
+        "crust",
+        "toast",
+        "bakery"
+      ]
+    },
+    {
+      "target": "Cheese",
+      "difficulty": "easy",
+      "forbidden": [
+        "cheddar",
+        "mouse",
+        "melt",
+        "dairy",
+        "cracker"
+      ]
+    },
+    {
+      "target": "Egg",
+      "difficulty": "easy",
+      "forbidden": [
+        "shell",
+        "yolk",
+        "fry",
+        "hen",
+        "omelette"
+      ]
+    },
+    {
+      "target": "Milk",
+      "difficulty": "easy",
+      "forbidden": [
+        "cow",
+        "white",
+        "glass",
+        "cereal",
+        "dairy"
+      ]
+    },
+    {
+      "target": "Pizza",
+      "difficulty": "easy",
+      "forbidden": [
+        "slice",
+        "cheese",
+        "round",
+        "oven",
+        "topping"
+      ]
+    },
+    {
+      "target": "Soup",
+      "difficulty": "easy",
+      "forbidden": [
+        "bowl",
+        "spoon",
+        "hot",
+        "liquid",
+        "broth"
+      ]
+    },
+    {
+      "target": "Cake",
+      "difficulty": "easy",
+      "forbidden": [
+        "sponge",
+        "icing",
+        "birthday",
+        "slice",
+        "sweet"
+      ]
+    },
+    {
+      "target": "Biscuit",
+      "difficulty": "easy",
+      "forbidden": [
+        "dunk",
+        "tin",
+        "crunch",
+        "sweet",
+        "tea"
+      ]
+    },
+    {
+      "target": "Crisps",
+      "difficulty": "easy",
+      "forbidden": [
+        "packet",
+        "salt",
+        "crunch",
+        "flavour",
+        "snack"
+      ]
+    },
+    {
+      "target": "Ice cream",
+      "difficulty": "easy",
+      "forbidden": [
+        "cone",
+        "scoop",
+        "cold",
+        "vanilla",
+        "melt"
+      ]
+    },
+    {
+      "target": "Chocolate",
+      "difficulty": "easy",
+      "forbidden": [
+        "cocoa",
+        "sweet",
+        "bar",
+        "melt",
+        "brown"
+      ]
+    },
+    {
+      "target": "Carrot",
+      "difficulty": "easy",
+      "forbidden": [
+        "orange",
+        "crunch",
+        "rabbit",
+        "root",
+        "peel"
+      ]
+    },
+    {
+      "target": "Potato",
+      "difficulty": "easy",
+      "forbidden": [
+        "mash",
+        "jacket",
+        "roast",
+        "spud",
+        "peel"
+      ]
+    },
+    {
+      "target": "Tomato",
+      "difficulty": "easy",
+      "forbidden": [
+        "red",
+        "salad",
+        "seeds",
+        "sauce",
+        "juicy"
+      ]
+    },
+    {
+      "target": "Rice",
+      "difficulty": "easy",
+      "forbidden": [
+        "grains",
+        "boil",
+        "white",
+        "bowl",
+        "fluffy"
+      ]
+    },
+    {
+      "target": "Pasta",
+      "difficulty": "easy",
+      "forbidden": [
+        "spaghetti",
+        "boil",
+        "sauce",
+        "fork",
+        "Italian"
+      ]
+    },
+    {
+      "target": "Butter",
+      "difficulty": "easy",
+      "forbidden": [
+        "spread",
+        "toast",
+        "yellow",
+        "dairy",
+        "melt"
+      ]
+    },
+    {
+      "target": "Honey",
+      "difficulty": "easy",
+      "forbidden": [
+        "bees",
+        "sticky",
+        "gold",
+        "jar",
+        "sweet"
+      ]
+    },
+    {
+      "target": "Jam",
+      "difficulty": "easy",
+      "forbidden": [
+        "strawberry",
+        "toast",
+        "jar",
+        "sticky",
+        "preserve"
+      ]
+    },
+    {
+      "target": "Yoghurt",
+      "difficulty": "easy",
+      "forbidden": [
+        "pot",
+        "spoon",
+        "dairy",
+        "fruit",
+        "creamy"
+      ]
+    },
+    {
+      "target": "Popcorn",
+      "difficulty": "easy",
+      "forbidden": [
+        "cinema",
+        "kernels",
+        "salt",
+        "bowl",
+        "puff"
+      ]
+    },
+    {
+      "target": "Pancake",
+      "difficulty": "easy",
+      "forbidden": [
+        "flip",
+        "syrup",
+        "lemon",
+        "batter",
+        "frying"
+      ]
+    },
+    {
+      "target": "Sandwich",
+      "difficulty": "easy",
+      "forbidden": [
+        "bread",
+        "filling",
+        "lunch",
+        "triangular",
+        "picnic"
+      ]
+    },
+    {
+      "target": "Porridge",
+      "difficulty": "medium",
+      "forbidden": [
+        "oats",
+        "breakfast",
+        "bowl",
+        "warm",
+        "spoon"
+      ]
+    },
+    {
+      "target": "Gravy",
+      "difficulty": "medium",
+      "forbidden": [
+        "roast",
+        "jug",
+        "brown",
+        "pour",
+        "dinner"
+      ]
+    },
+    {
+      "target": "Yorkshire pudding",
+      "difficulty": "medium",
+      "forbidden": [
+        "batter",
+        "roast",
+        "oven",
+        "crispy",
+        "tin"
+      ]
+    },
+    {
+      "target": "Fish and chips",
+      "difficulty": "medium",
+      "forbidden": [
+        "fried",
+        "vinegar",
+        "paper",
+        "cod",
+        "salt"
+      ]
+    },
+    {
+      "target": "Jacket potato",
+      "difficulty": "medium",
+      "forbidden": [
+        "oven",
+        "butter",
+        "filling",
+        "skin",
+        "fluffy"
+      ]
+    },
+    {
+      "target": "Beans on toast",
+      "difficulty": "medium",
+      "forbidden": [
+        "tin",
+        "sauce",
+        "breakfast",
+        "orange",
+        "butter"
+      ]
+    },
+    {
+      "target": "Cornflakes",
+      "difficulty": "medium",
+      "forbidden": [
+        "bowl",
+        "milk",
+        "breakfast",
+        "crunch",
+        "box"
+      ]
+    },
+    {
+      "target": "Marmalade",
+      "difficulty": "medium",
+      "forbidden": [
+        "orange",
+        "peel",
+        "toast",
+        "bitter",
+        "jar"
+      ]
+    },
+    {
+      "target": "Scone",
+      "difficulty": "medium",
+      "forbidden": [
+        "cream",
+        "jam",
+        "bake",
+        "tea",
+        "round"
+      ]
+    },
+    {
+      "target": "Crumpet",
+      "difficulty": "medium",
+      "forbidden": [
+        "butter",
+        "holes",
+        "toast",
+        "tea",
+        "squishy"
+      ]
+    },
+    {
+      "target": "Custard",
+      "difficulty": "medium",
+      "forbidden": [
+        "yellow",
+        "pour",
+        "pudding",
+        "sweet",
+        "jug"
+      ]
+    },
+    {
+      "target": "Jelly",
+      "difficulty": "medium",
+      "forbidden": [
+        "wobble",
+        "mould",
+        "sweet",
+        "set",
+        "fruit"
+      ]
+    },
+    {
+      "target": "Lollipop",
+      "difficulty": "medium",
+      "forbidden": [
+        "stick",
+        "sweet",
+        "round",
+        "lick",
+        "shop"
+      ]
+    },
+    {
+      "target": "Doughnut",
+      "difficulty": "medium",
+      "forbidden": [
+        "ring",
+        "sugar",
+        "fried",
+        "hole",
+        "jam"
+      ]
+    },
+    {
+      "target": "Croissant",
+      "difficulty": "medium",
+      "forbidden": [
+        "flaky",
+        "butter",
+        "crescent",
+        "breakfast",
+        "bakery"
+      ]
+    },
+    {
+      "target": "Noodles",
+      "difficulty": "medium",
+      "forbidden": [
+        "slurp",
+        "broth",
+        "chopsticks",
+        "bowl",
+        "long"
+      ]
+    },
+    {
+      "target": "Sushi",
+      "difficulty": "medium",
+      "forbidden": [
+        "rice",
+        "seaweed",
+        "roll",
+        "fish",
+        "wasabi"
+      ]
+    },
+    {
+      "target": "Taco",
+      "difficulty": "medium",
+      "forbidden": [
+        "shell",
+        "filling",
+        "salsa",
+        "fold",
+        "crunch"
+      ]
+    },
+    {
+      "target": "Hummus",
+      "difficulty": "medium",
+      "forbidden": [
+        "chickpeas",
+        "dip",
+        "smooth",
+        "pitta",
+        "lemon"
+      ]
+    },
+    {
+      "target": "Guacamole",
+      "difficulty": "medium",
+      "forbidden": [
+        "avocado",
+        "mash",
+        "lime",
+        "dip",
+        "green"
+      ]
+    },
+    {
+      "target": "Courgette",
+      "difficulty": "hard",
+      "forbidden": [
+        "green",
+        "squash",
+        "slice",
+        "grill",
+        "soft"
+      ]
+    },
+    {
+      "target": "Aubergine",
+      "difficulty": "hard",
+      "forbidden": [
+        "purple",
+        "glossy",
+        "grill",
+        "slice",
+        "vegetable"
+      ]
+    },
+    {
+      "target": "Coriander",
+      "difficulty": "hard",
+      "forbidden": [
+        "herb",
+        "leaves",
+        "green",
+        "fresh",
+        "garnish"
+      ]
+    },
+    {
+      "target": "Meringue",
+      "difficulty": "hard",
+      "forbidden": [
+        "peaks",
+        "sugar",
+        "crisp",
+        "white",
+        "bake"
+      ]
+    },
+    {
+      "target": "Shortbread",
+      "difficulty": "hard",
+      "forbidden": [
+        "butter",
+        "sugar",
+        "crumbly",
+        "fingers",
+        "bake"
+      ]
+    },
+    {
+      "target": "Trifle",
+      "difficulty": "hard",
+      "forbidden": [
+        "layers",
+        "custard",
+        "sponge",
+        "jelly",
+        "cream"
+      ]
+    },
+    {
+      "target": "Paella",
+      "difficulty": "hard",
+      "forbidden": [
+        "saffron",
+        "pan",
+        "seafood",
+        "Spanish",
+        "rice"
+      ]
+    },
+    {
+      "target": "Risotto",
+      "difficulty": "hard",
+      "forbidden": [
+        "creamy",
+        "stir",
+        "stock",
+        "Italian",
+        "rice"
+      ]
+    },
+    {
+      "target": "Tiramisu",
+      "difficulty": "hard",
+      "forbidden": [
+        "coffee",
+        "layers",
+        "cocoa",
+        "cream",
+        "Italian"
+      ]
+    },
+    {
+      "target": "Pavlova",
+      "difficulty": "hard",
+      "forbidden": [
+        "meringue",
+        "fruit",
+        "cream",
+        "crisp",
+        "nest"
+      ]
+    }
+  ]
+}

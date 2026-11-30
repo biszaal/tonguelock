@@ -1,0 +1,611 @@
+{
+  "id": "nature",
+  "name": "Nature & Weather",
+  "cards": [
+    {
+      "target": "Sun",
+      "difficulty": "easy",
+      "forbidden": [
+        "shine",
+        "hot",
+        "sky",
+        "yellow",
+        "day"
+      ]
+    },
+    {
+      "target": "Moon",
+      "difficulty": "easy",
+      "forbidden": [
+        "night",
+        "crater",
+        "silver",
+        "sky",
+        "glow"
+      ]
+    },
+    {
+      "target": "Star",
+      "difficulty": "easy",
+      "forbidden": [
+        "night",
+        "twinkle",
+        "sky",
+        "point",
+        "wish"
+      ]
+    },
+    {
+      "target": "Cloud",
+      "difficulty": "easy",
+      "forbidden": [
+        "sky",
+        "fluffy",
+        "white",
+        "float",
+        "shade"
+      ]
+    },
+    {
+      "target": "Rain",
+      "difficulty": "easy",
+      "forbidden": [
+        "wet",
+        "drops",
+        "puddle",
+        "umbrella",
+        "grey"
+      ]
+    },
+    {
+      "target": "Snow",
+      "difficulty": "easy",
+      "forbidden": [
+        "cold",
+        "flakes",
+        "white",
+        "drift",
+        "winter"
+      ]
+    },
+    {
+      "target": "Wind",
+      "difficulty": "easy",
+      "forbidden": [
+        "blow",
+        "leaves",
+        "gust",
+        "howl",
+        "breeze"
+      ]
+    },
+    {
+      "target": "Storm",
+      "difficulty": "easy",
+      "forbidden": [
+        "thunder",
+        "lightning",
+        "dark",
+        "loud",
+        "rain"
+      ]
+    },
+    {
+      "target": "Rainbow",
+      "difficulty": "easy",
+      "forbidden": [
+        "colours",
+        "arc",
+        "sky",
+        "after",
+        "bright"
+      ]
+    },
+    {
+      "target": "Tree",
+      "difficulty": "easy",
+      "forbidden": [
+        "trunk",
+        "branches",
+        "leaves",
+        "roots",
+        "shade"
+      ]
+    },
+    {
+      "target": "Flower",
+      "difficulty": "easy",
+      "forbidden": [
+        "petals",
+        "bloom",
+        "scent",
+        "garden",
+        "stem"
+      ]
+    },
+    {
+      "target": "Grass",
+      "difficulty": "easy",
+      "forbidden": [
+        "green",
+        "lawn",
+        "blades",
+        "mow",
+        "picnic"
+      ]
+    },
+    {
+      "target": "Leaf",
+      "difficulty": "easy",
+      "forbidden": [
+        "green",
+        "autumn",
+        "veins",
+        "tree",
+        "fall"
+      ]
+    },
+    {
+      "target": "Rock",
+      "difficulty": "easy",
+      "forbidden": [
+        "hard",
+        "stone",
+        "heavy",
+        "grey",
+        "pebble"
+      ]
+    },
+    {
+      "target": "Sand",
+      "difficulty": "easy",
+      "forbidden": [
+        "beach",
+        "grains",
+        "castle",
+        "soft",
+        "toes"
+      ]
+    },
+    {
+      "target": "Riverbank",
+      "difficulty": "easy",
+      "forbidden": [
+        "water",
+        "reeds",
+        "mud",
+        "path",
+        "flow"
+      ]
+    },
+    {
+      "target": "Lake",
+      "difficulty": "easy",
+      "forbidden": [
+        "still",
+        "water",
+        "shore",
+        "calm",
+        "boats"
+      ]
+    },
+    {
+      "target": "Waterfall",
+      "difficulty": "easy",
+      "forbidden": [
+        "cascade",
+        "mist",
+        "rocks",
+        "loud",
+        "plunge"
+      ]
+    },
+    {
+      "target": "Volcano",
+      "difficulty": "easy",
+      "forbidden": [
+        "lava",
+        "erupt",
+        "crater",
+        "ash",
+        "mountain"
+      ]
+    },
+    {
+      "target": "Shoreline",
+      "difficulty": "easy",
+      "forbidden": [
+        "waves",
+        "sand",
+        "tide",
+        "shells",
+        "foam"
+      ]
+    },
+    {
+      "target": "Sunrise",
+      "difficulty": "easy",
+      "forbidden": [
+        "dawn",
+        "orange",
+        "early",
+        "horizon",
+        "glow"
+      ]
+    },
+    {
+      "target": "Sunset",
+      "difficulty": "easy",
+      "forbidden": [
+        "dusk",
+        "orange",
+        "evening",
+        "horizon",
+        "glow"
+      ]
+    },
+    {
+      "target": "Fog",
+      "difficulty": "easy",
+      "forbidden": [
+        "mist",
+        "grey",
+        "thick",
+        "hidden",
+        "morning"
+      ]
+    },
+    {
+      "target": "Frost",
+      "difficulty": "easy",
+      "forbidden": [
+        "ice",
+        "white",
+        "cold",
+        "window",
+        "crisp"
+      ]
+    },
+    {
+      "target": "Puddle",
+      "difficulty": "easy",
+      "forbidden": [
+        "rain",
+        "splash",
+        "wet",
+        "shallow",
+        "boots"
+      ]
+    },
+    {
+      "target": "Thunder",
+      "difficulty": "medium",
+      "forbidden": [
+        "rumble",
+        "storm",
+        "loud",
+        "sky",
+        "after"
+      ]
+    },
+    {
+      "target": "Lightning",
+      "difficulty": "medium",
+      "forbidden": [
+        "flash",
+        "bolt",
+        "storm",
+        "bright",
+        "sky"
+      ]
+    },
+    {
+      "target": "Hail",
+      "difficulty": "medium",
+      "forbidden": [
+        "ice",
+        "stones",
+        "bounce",
+        "storm",
+        "white"
+      ]
+    },
+    {
+      "target": "Breeze",
+      "difficulty": "medium",
+      "forbidden": [
+        "gentle",
+        "cool",
+        "leaves",
+        "soft",
+        "air"
+      ]
+    },
+    {
+      "target": "Gale",
+      "difficulty": "medium",
+      "forbidden": [
+        "strong",
+        "wind",
+        "trees",
+        "howl",
+        "damage"
+      ]
+    },
+    {
+      "target": "Drizzle",
+      "difficulty": "medium",
+      "forbidden": [
+        "light",
+        "rain",
+        "fine",
+        "grey",
+        "damp"
+      ]
+    },
+    {
+      "target": "Blizzard",
+      "difficulty": "medium",
+      "forbidden": [
+        "snow",
+        "whiteout",
+        "cold",
+        "wind",
+        "drift"
+      ]
+    },
+    {
+      "target": "Drought",
+      "difficulty": "medium",
+      "forbidden": [
+        "dry",
+        "cracked",
+        "heat",
+        "dust",
+        "thirst"
+      ]
+    },
+    {
+      "target": "Tide",
+      "difficulty": "medium",
+      "forbidden": [
+        "rise",
+        "ebb",
+        "shore",
+        "beach",
+        "moon"
+      ]
+    },
+    {
+      "target": "Wave",
+      "difficulty": "medium",
+      "forbidden": [
+        "crest",
+        "surf",
+        "crash",
+        "sea",
+        "foam"
+      ]
+    },
+    {
+      "target": "Pebble",
+      "difficulty": "medium",
+      "forbidden": [
+        "smooth",
+        "beach",
+        "stone",
+        "skip",
+        "small"
+      ]
+    },
+    {
+      "target": "Seashell",
+      "difficulty": "medium",
+      "forbidden": [
+        "spiral",
+        "beach",
+        "empty",
+        "pink",
+        "listen"
+      ]
+    },
+    {
+      "target": "Acorn",
+      "difficulty": "medium",
+      "forbidden": [
+        "oak",
+        "cap",
+        "squirrel",
+        "seed",
+        "autumn"
+      ]
+    },
+    {
+      "target": "Pine cone",
+      "difficulty": "medium",
+      "forbidden": [
+        "scales",
+        "tree",
+        "brown",
+        "woody",
+        "forest"
+      ]
+    },
+    {
+      "target": "Moss",
+      "difficulty": "medium",
+      "forbidden": [
+        "green",
+        "damp",
+        "soft",
+        "stone",
+        "shade"
+      ]
+    },
+    {
+      "target": "Ivy",
+      "difficulty": "medium",
+      "forbidden": [
+        "climb",
+        "leaves",
+        "wall",
+        "green",
+        "trail"
+      ]
+    },
+    {
+      "target": "Daisy",
+      "difficulty": "medium",
+      "forbidden": [
+        "white",
+        "yellow",
+        "lawn",
+        "petal",
+        "chain"
+      ]
+    },
+    {
+      "target": "Dandelion",
+      "difficulty": "medium",
+      "forbidden": [
+        "yellow",
+        "clock",
+        "seed",
+        "puff",
+        "lawn"
+      ]
+    },
+    {
+      "target": "Sunflower",
+      "difficulty": "medium",
+      "forbidden": [
+        "tall",
+        "yellow",
+        "seeds",
+        "face",
+        "summer"
+      ]
+    },
+    {
+      "target": "Mushroom",
+      "difficulty": "medium",
+      "forbidden": [
+        "cap",
+        "stem",
+        "forest",
+        "spores",
+        "toadstool"
+      ]
+    },
+    {
+      "target": "Aurora",
+      "difficulty": "hard",
+      "forbidden": [
+        "lights",
+        "north",
+        "green",
+        "sky",
+        "night"
+      ]
+    },
+    {
+      "target": "Eclipse",
+      "difficulty": "hard",
+      "forbidden": [
+        "shadow",
+        "sun",
+        "moon",
+        "dark",
+        "rare"
+      ]
+    },
+    {
+      "target": "Equinox",
+      "difficulty": "hard",
+      "forbidden": [
+        "day",
+        "night",
+        "equal",
+        "season",
+        "balance"
+      ]
+    },
+    {
+      "target": "Solstice",
+      "difficulty": "hard",
+      "forbidden": [
+        "longest",
+        "shortest",
+        "sun",
+        "season",
+        "turn"
+      ]
+    },
+    {
+      "target": "Estuary",
+      "difficulty": "hard",
+      "forbidden": [
+        "river",
+        "sea",
+        "mud",
+        "tide",
+        "birds"
+      ]
+    },
+    {
+      "target": "Glacier",
+      "difficulty": "hard",
+      "forbidden": [
+        "ice",
+        "slow",
+        "blue",
+        "valley",
+        "melt"
+      ]
+    },
+    {
+      "target": "Canyon",
+      "difficulty": "hard",
+      "forbidden": [
+        "deep",
+        "walls",
+        "river",
+        "echo",
+        "rock"
+      ]
+    },
+    {
+      "target": "Geyser",
+      "difficulty": "hard",
+      "forbidden": [
+        "steam",
+        "spout",
+        "hot",
+        "regular",
+        "spray"
+      ]
+    },
+    {
+      "target": "Mangrove",
+      "difficulty": "hard",
+      "forbidden": [
+        "roots",
+        "coast",
+        "mud",
+        "trees",
+        "tide"
+      ]
+    },
+    {
+      "target": "Tundra",
+      "difficulty": "hard",
+      "forbidden": [
+        "frozen",
+        "plain",
+        "north",
+        "moss",
+        "cold"
+      ]
+    }
+  ]
+}

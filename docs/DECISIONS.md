@@ -1,0 +1,49 @@
+# Tonguelock decisions
+
+Made while building the MVP, 30 Nov 2026, with Bishal away. The Notion plan and the build brief agree. These are the calls that were not spelled out.
+
+## Product
+
+- Store name Tonguelock, bundle id and Android package `com.biszaal.tonguelock`. Working title Guess the Word stays out of the app name, the icon and the store title.
+- The words Taboo, Heads Up and Charades are not used in the app name, the icon, the store listing, the in-app copy or the README. Describe the play in plain language instead.
+- One dark theme. Ground `#1A1423`, card cream `#F6F0E4`, accent `#FF5A36`. A second theme can wait. The card has to read across a table, and a light theme was not required for the MVP.
+- iPad can install the app (`supportsTablet: true`). The layout is the phone layout.
+- Portrait only, including Forehead. The guesser holds the phone with the top toward the ceiling and the screen facing the room, so the word is the right way up for everyone else. A landscape lock was the other option. Portrait keeps the pass screen and the turn screen in the same orientation, and the tilt uses the screen facing the floor or the ceiling, which still works if someone holds the phone sideways. Device test should confirm that.
+- "Blur the card" is done by not drawing the word at all and covering the turn with a Paused screen. A translucent blur can still be read.
+- Leaving the foreground includes `inactive` (app switcher, Control Centre), not only `background`. The clock stops and the word is covered until Resume. A notification banner that does not change app state does not pause the turn.
+- An unanswered card when the clock hits zero is not scored. It goes back to the bottom of the pile.
+- A buzz is only available in Forbidden, including when correcting the summary. Describe and Forehead can correct between Got it and Skipped.
+- Scores can go below zero.
+- First to a target ends the game when that turn is confirmed. The other teams do not get a balancing turn. That is "first to N". A rounds game gives every side the same number of turns, then ranks them. Equal scores share a place. Cards got only order a tie, and the "most cards" line is separate from the winner.
+- Round counts are 3, 5 or 7. The brief said "a set number of rounds" and did not list the values.
+- Default setup: Describe, two teams, 60 seconds, 3 skips, first to 10, every deck, every difficulty. Sound and haptics both start on. The tick is only in the last five seconds.
+- Forehead "No teams" scores each named player (1 to 6, default 2). One player is practice: the pass screen says "Hold the phone up". Describe and Forbidden are always teams of 2 to 4.
+- Blank names become Team 1 or Player 1. Two identical names get a number so the pass screen can tell them apart. Names are trimmed to 18 characters.
+- All 12 decks start selected. "Every deck included" should be true the first time someone presses Play.
+- A killed app does not restore a half-played game. Settings and the last setup do. Backgrounding pauses the turn; it does not end it.
+- Alcohol, brands, living people, and film, TV or song titles are not in the decks. A few ordinary words that are also brand names are used only in the everyday sense, with forbidden words that make that sense obvious: Apple the fruit, Jaguar is not used, Amazon is not used. Jelly is the set dessert (wobble, mould), not jam. Chips as a fried-potato supper is "Fish and chips". The snack is Crisps. Football is the round-ball game. Torch is the handheld light.
+- Common words that mean something quite different in US English were left out where a forbidden-word list would not save them (pants, lift, jelly-as-jam). Jelly stays, with clues that show the British meaning.
+- The share-card link `https://biszaal.tech/tonguelock` is a placeholder. It is not a live store page. The privacy URL is an empty constant until a page is hosted. Settings says the privacy page is not published yet, and does not open a dead link.
+- `ITSAppUsesNonExemptEncryption` is false. The app does not add its own encryption.
+- iOS EAS image is pinned to `macos-tahoe-26.6-xcode-27.1`, copied from Clockblind. If App Store Connect rejects that RC image, change the pin to an xcode-26.6 image and note it here.
+- Expo is `~58.1.0`, not the Clockblind pin `58.0.26`. React Native stays `0.88.1` and Reanimated stays `4.7.1`. `expo-doctor` on 30 Nov 2026 asked for the 58.1 patch, and the brief allowed the current 58.x patch. `expo-asset` is installed because `expo-audio` requires it.
+- PostHog is a stub. `ANALYTICS_ENABLED` is false. `posthog-react-native` is not installed. Events are the allowlist in the brief. Team names and card text are stripped even by the sanitiser.
+- Sound uses `expo-audio` for playback only. The config plugin sets `microphonePermission` to false and `recordAudioAndroid` to false. `expo-av` is on the banned list because it is the old module that pulled in recording. Android `blockedPermissions` also covers camera, record audio and storage. The resolved Android manifest still lists `MODIFY_AUDIO_SETTINGS` and the media-playback foreground service, which `expo-audio` adds for playing sound. `RECORD_AUDIO` stays blocked, and iOS has no microphone usage string.
+- There is no custom deck editor, no accounts, no ads, no purchases, no camera and no microphone. Those stay out of scope.
+
+## Tilt
+
+The classifier assumes Core Motion's at-rest readings: flat on its back is z = −1, portrait with the top up is y = −1. A nod that turns the screen toward the floor makes z positive and counts as got it. Tipping the screen toward the ceiling counts as a pass. Roll is ignored so a left- or right-handed sideways hold can still register. One tilt counts once: the phone must return to the dead zone and the 650 ms cooldown must elapse. This has not been checked on a real phone. If a device reads the opposite way, flip the sign in `src/game/tilt.ts` and record it here.
+
+## Device checks still open
+
+These need a real iPhone and a real Android phone. They are also listed in the README and in `docs/DEVICE_TEST_CHECKLIST.md`.
+
+- [ ] Forehead tilt feels right on a real iPhone and a real Android phone: no false triggers when the phone is just held, one tilt counts once, works for left- and right-handed holds.
+- [ ] The timer stays accurate when the screen is busy, and the last-five-seconds tick and haptics fire.
+- [ ] The screen does not dim or lock during a turn.
+- [ ] Cards stay hidden while the phone is passed and when the app is sent to the background.
+- [ ] Text is readable at arm's length and from across a table. Large text settings do not break the card.
+- [ ] The 9:16 share card posts cleanly to TikTok, Instagram Stories and WhatsApp. Cancel returns cleanly.
+- [ ] Three or more people can play a full game without being told how.
+- [ ] The cards are actually fun and clear in a group.

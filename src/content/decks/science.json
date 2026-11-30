@@ -1,0 +1,611 @@
+{
+  "id": "science",
+  "name": "Science & Space",
+  "cards": [
+    {
+      "target": "Planet",
+      "difficulty": "easy",
+      "forbidden": [
+        "orbit",
+        "round",
+        "space",
+        "world",
+        "solar"
+      ]
+    },
+    {
+      "target": "Rocket",
+      "difficulty": "easy",
+      "forbidden": [
+        "launch",
+        "flames",
+        "space",
+        "countdown",
+        "nose"
+      ]
+    },
+    {
+      "target": "Robot",
+      "difficulty": "easy",
+      "forbidden": [
+        "metal",
+        "beep",
+        "arms",
+        "programmed",
+        "walk"
+      ]
+    },
+    {
+      "target": "Magnet",
+      "difficulty": "easy",
+      "forbidden": [
+        "stick",
+        "poles",
+        "metal",
+        "attract",
+        "fridge"
+      ]
+    },
+    {
+      "target": "Shadow",
+      "difficulty": "easy",
+      "forbidden": [
+        "light",
+        "dark",
+        "shape",
+        "follow",
+        "ground"
+      ]
+    },
+    {
+      "target": "Echo",
+      "difficulty": "easy",
+      "forbidden": [
+        "repeat",
+        "sound",
+        "cave",
+        "bounce",
+        "call"
+      ]
+    },
+    {
+      "target": "Dinosaur",
+      "difficulty": "easy",
+      "forbidden": [
+        "extinct",
+        "fossil",
+        "huge",
+        "reptile",
+        "museum"
+      ]
+    },
+    {
+      "target": "Bone",
+      "difficulty": "easy",
+      "forbidden": [
+        "skeleton",
+        "hard",
+        "white",
+        "body",
+        "break"
+      ]
+    },
+    {
+      "target": "Brain",
+      "difficulty": "easy",
+      "forbidden": [
+        "think",
+        "head",
+        "clever",
+        "grey",
+        "inside"
+      ]
+    },
+    {
+      "target": "Heart",
+      "difficulty": "easy",
+      "forbidden": [
+        "beat",
+        "chest",
+        "pump",
+        "love",
+        "blood"
+      ]
+    },
+    {
+      "target": "Skeleton",
+      "difficulty": "easy",
+      "forbidden": [
+        "bones",
+        "skull",
+        "ribs",
+        "body",
+        "frame"
+      ]
+    },
+    {
+      "target": "Earth",
+      "difficulty": "easy",
+      "forbidden": [
+        "planet",
+        "home",
+        "round",
+        "blue",
+        "soil"
+      ]
+    },
+    {
+      "target": "Mars",
+      "difficulty": "easy",
+      "forbidden": [
+        "red",
+        "planet",
+        "dust",
+        "rover",
+        "space"
+      ]
+    },
+    {
+      "target": "Saturn",
+      "difficulty": "easy",
+      "forbidden": [
+        "rings",
+        "planet",
+        "gas",
+        "space",
+        "orbit"
+      ]
+    },
+    {
+      "target": "Moon phases",
+      "difficulty": "easy",
+      "forbidden": [
+        "crescent",
+        "full",
+        "cycle",
+        "night",
+        "glow"
+      ]
+    },
+    {
+      "target": "Gravity",
+      "difficulty": "easy",
+      "forbidden": [
+        "pull",
+        "down",
+        "fall",
+        "weight",
+        "drop"
+      ]
+    },
+    {
+      "target": "Lever",
+      "difficulty": "easy",
+      "forbidden": [
+        "bar",
+        "pivot",
+        "lift",
+        "force",
+        "seesaw"
+      ]
+    },
+    {
+      "target": "Wheel",
+      "difficulty": "easy",
+      "forbidden": [
+        "round",
+        "turn",
+        "axle",
+        "roll",
+        "rim"
+      ]
+    },
+    {
+      "target": "Gear",
+      "difficulty": "easy",
+      "forbidden": [
+        "teeth",
+        "turn",
+        "mesh",
+        "cog",
+        "machine"
+      ]
+    },
+    {
+      "target": "Power cell",
+      "difficulty": "easy",
+      "forbidden": [
+        "ends",
+        "charge",
+        "small",
+        "store",
+        "voltage"
+      ]
+    },
+    {
+      "target": "Light",
+      "difficulty": "easy",
+      "forbidden": [
+        "bright",
+        "lamp",
+        "see",
+        "beam",
+        "dark"
+      ]
+    },
+    {
+      "target": "Sound",
+      "difficulty": "easy",
+      "forbidden": [
+        "hear",
+        "noise",
+        "wave",
+        "ear",
+        "loud"
+      ]
+    },
+    {
+      "target": "Heat",
+      "difficulty": "easy",
+      "forbidden": [
+        "warm",
+        "hot",
+        "temperature",
+        "rise",
+        "glow"
+      ]
+    },
+    {
+      "target": "Ice cube",
+      "difficulty": "easy",
+      "forbidden": [
+        "cold",
+        "frozen",
+        "water",
+        "tray",
+        "melt"
+      ]
+    },
+    {
+      "target": "Steam",
+      "difficulty": "easy",
+      "forbidden": [
+        "hot",
+        "vapour",
+        "kettle",
+        "cloud",
+        "rise"
+      ]
+    },
+    {
+      "target": "Telescope",
+      "difficulty": "medium",
+      "forbidden": [
+        "stars",
+        "lens",
+        "far",
+        "night",
+        "tube"
+      ]
+    },
+    {
+      "target": "Microscope",
+      "difficulty": "medium",
+      "forbidden": [
+        "tiny",
+        "lens",
+        "slide",
+        "zoom",
+        "lab"
+      ]
+    },
+    {
+      "target": "Thermometer",
+      "difficulty": "medium",
+      "forbidden": [
+        "temperature",
+        "fever",
+        "degrees",
+        "mercury",
+        "line"
+      ]
+    },
+    {
+      "target": "Magnetism",
+      "difficulty": "medium",
+      "forbidden": [
+        "poles",
+        "attract",
+        "field",
+        "iron",
+        "invisible"
+      ]
+    },
+    {
+      "target": "Electricity",
+      "difficulty": "medium",
+      "forbidden": [
+        "current",
+        "spark",
+        "wire",
+        "power",
+        "shock"
+      ]
+    },
+    {
+      "target": "Circuit",
+      "difficulty": "medium",
+      "forbidden": [
+        "loop",
+        "wire",
+        "bulb",
+        "switch",
+        "complete"
+      ]
+    },
+    {
+      "target": "Fossil",
+      "difficulty": "medium",
+      "forbidden": [
+        "stone",
+        "ancient",
+        "imprint",
+        "bone",
+        "dig"
+      ]
+    },
+    {
+      "target": "Triceratops",
+      "difficulty": "medium",
+      "forbidden": [
+        "horns",
+        "frill",
+        "dinosaur",
+        "plant",
+        "three"
+      ]
+    },
+    {
+      "target": "Comet",
+      "difficulty": "medium",
+      "forbidden": [
+        "tail",
+        "ice",
+        "orbit",
+        "sky",
+        "streak"
+      ]
+    },
+    {
+      "target": "Meteor",
+      "difficulty": "medium",
+      "forbidden": [
+        "streak",
+        "rock",
+        "sky",
+        "burn",
+        "night"
+      ]
+    },
+    {
+      "target": "Orbit",
+      "difficulty": "medium",
+      "forbidden": [
+        "path",
+        "around",
+        "circle",
+        "planet",
+        "repeat"
+      ]
+    },
+    {
+      "target": "Galaxy",
+      "difficulty": "medium",
+      "forbidden": [
+        "stars",
+        "spiral",
+        "vast",
+        "space",
+        "cluster"
+      ]
+    },
+    {
+      "target": "Milky Way",
+      "difficulty": "medium",
+      "forbidden": [
+        "stars",
+        "band",
+        "galaxy",
+        "night",
+        "glow"
+      ]
+    },
+    {
+      "target": "Black hole",
+      "difficulty": "medium",
+      "forbidden": [
+        "space",
+        "pull",
+        "light",
+        "invisible",
+        "deep"
+      ]
+    },
+    {
+      "target": "Astronaut suit",
+      "difficulty": "medium",
+      "forbidden": [
+        "helmet",
+        "oxygen",
+        "bulky",
+        "gloves",
+        "space"
+      ]
+    },
+    {
+      "target": "Laboratory",
+      "difficulty": "medium",
+      "forbidden": [
+        "benches",
+        "coats",
+        "experiments",
+        "glass",
+        "notes"
+      ]
+    },
+    {
+      "target": "Experiment",
+      "difficulty": "medium",
+      "forbidden": [
+        "test",
+        "result",
+        "try",
+        "measure",
+        "question"
+      ]
+    },
+    {
+      "target": "Pulley",
+      "difficulty": "medium",
+      "forbidden": [
+        "rope",
+        "wheel",
+        "lift",
+        "groove",
+        "easier"
+      ]
+    },
+    {
+      "target": "Friction",
+      "difficulty": "medium",
+      "forbidden": [
+        "rub",
+        "grip",
+        "heat",
+        "slow",
+        "surface"
+      ]
+    },
+    {
+      "target": "Reflection",
+      "difficulty": "medium",
+      "forbidden": [
+        "mirror",
+        "bounce",
+        "image",
+        "light",
+        "return"
+      ]
+    },
+    {
+      "target": "Constellation",
+      "difficulty": "hard",
+      "forbidden": [
+        "stars",
+        "pattern",
+        "named",
+        "night",
+        "join"
+      ]
+    },
+    {
+      "target": "Nebula",
+      "difficulty": "hard",
+      "forbidden": [
+        "cloud",
+        "gas",
+        "colour",
+        "space",
+        "birth"
+      ]
+    },
+    {
+      "target": "Supernova",
+      "difficulty": "hard",
+      "forbidden": [
+        "explode",
+        "star",
+        "bright",
+        "end",
+        "space"
+      ]
+    },
+    {
+      "target": "Atom",
+      "difficulty": "hard",
+      "forbidden": [
+        "tiny",
+        "nucleus",
+        "electron",
+        "matter",
+        "particle"
+      ]
+    },
+    {
+      "target": "Molecule",
+      "difficulty": "hard",
+      "forbidden": [
+        "atoms",
+        "bond",
+        "tiny",
+        "structure",
+        "group"
+      ]
+    },
+    {
+      "target": "Hypothesis",
+      "difficulty": "hard",
+      "forbidden": [
+        "guess",
+        "test",
+        "idea",
+        "because",
+        "science"
+      ]
+    },
+    {
+      "target": "Photosynthesis",
+      "difficulty": "hard",
+      "forbidden": [
+        "leaves",
+        "sun",
+        "green",
+        "sugar",
+        "air"
+      ]
+    },
+    {
+      "target": "Evaporation",
+      "difficulty": "hard",
+      "forbidden": [
+        "liquid",
+        "vapour",
+        "heat",
+        "disappear",
+        "puddle"
+      ]
+    },
+    {
+      "target": "Condensation",
+      "difficulty": "hard",
+      "forbidden": [
+        "droplets",
+        "cold",
+        "window",
+        "steam",
+        "form"
+      ]
+    },
+    {
+      "target": "Chromosome",
+      "difficulty": "hard",
+      "forbidden": [
+        "genes",
+        "cell",
+        "pairs",
+        "tiny",
+        "inherit"
+      ]
+    }
+  ]
+}

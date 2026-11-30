@@ -1,0 +1,611 @@
+{
+  "id": "world",
+  "name": "Around the World",
+  "cards": [
+    {
+      "target": "Paris",
+      "difficulty": "easy",
+      "forbidden": [
+        "France",
+        "river",
+        "tower",
+        "cafe",
+        "capital"
+      ]
+    },
+    {
+      "target": "London",
+      "difficulty": "easy",
+      "forbidden": [
+        "Thames",
+        "capital",
+        "bridge",
+        "red",
+        "Britain"
+      ]
+    },
+    {
+      "target": "Rome",
+      "difficulty": "easy",
+      "forbidden": [
+        "Italy",
+        "ancient",
+        "fountain",
+        "capital",
+        "ruins"
+      ]
+    },
+    {
+      "target": "Cairo",
+      "difficulty": "easy",
+      "forbidden": [
+        "Egypt",
+        "river",
+        "capital",
+        "desert",
+        "pyramids"
+      ]
+    },
+    {
+      "target": "Tokyo",
+      "difficulty": "easy",
+      "forbidden": [
+        "Japan",
+        "capital",
+        "busy",
+        "trains",
+        "neon"
+      ]
+    },
+    {
+      "target": "Sydney",
+      "difficulty": "easy",
+      "forbidden": [
+        "harbour",
+        "Australia",
+        "bridge",
+        "opera",
+        "coast"
+      ]
+    },
+    {
+      "target": "New York",
+      "difficulty": "easy",
+      "forbidden": [
+        "skyline",
+        "busy",
+        "yellow",
+        "cabs",
+        "tall"
+      ]
+    },
+    {
+      "target": "Desert",
+      "difficulty": "easy",
+      "forbidden": [
+        "sand",
+        "hot",
+        "dry",
+        "dunes",
+        "camels"
+      ]
+    },
+    {
+      "target": "Ocean",
+      "difficulty": "easy",
+      "forbidden": [
+        "waves",
+        "salt",
+        "vast",
+        "blue",
+        "deep"
+      ]
+    },
+    {
+      "target": "Island",
+      "difficulty": "easy",
+      "forbidden": [
+        "water",
+        "beach",
+        "surrounded",
+        "palm",
+        "boat"
+      ]
+    },
+    {
+      "target": "Mountain",
+      "difficulty": "easy",
+      "forbidden": [
+        "peak",
+        "climb",
+        "high",
+        "snow",
+        "steep"
+      ]
+    },
+    {
+      "target": "River",
+      "difficulty": "easy",
+      "forbidden": [
+        "flow",
+        "bank",
+        "fresh",
+        "current",
+        "bridge"
+      ]
+    },
+    {
+      "target": "Forest",
+      "difficulty": "easy",
+      "forbidden": [
+        "trees",
+        "path",
+        "shade",
+        "green",
+        "woodland"
+      ]
+    },
+    {
+      "target": "Beach",
+      "difficulty": "easy",
+      "forbidden": [
+        "sand",
+        "waves",
+        "towel",
+        "shells",
+        "swim"
+      ]
+    },
+    {
+      "target": "Village",
+      "difficulty": "easy",
+      "forbidden": [
+        "small",
+        "green",
+        "church",
+        "quiet",
+        "lanes"
+      ]
+    },
+    {
+      "target": "City",
+      "difficulty": "easy",
+      "forbidden": [
+        "busy",
+        "traffic",
+        "buildings",
+        "crowds",
+        "streets"
+      ]
+    },
+    {
+      "target": "Bridge",
+      "difficulty": "easy",
+      "forbidden": [
+        "span",
+        "cross",
+        "river",
+        "arches",
+        "walk"
+      ]
+    },
+    {
+      "target": "Castle",
+      "difficulty": "easy",
+      "forbidden": [
+        "towers",
+        "moat",
+        "stone",
+        "drawbridge",
+        "old"
+      ]
+    },
+    {
+      "target": "Market",
+      "difficulty": "easy",
+      "forbidden": [
+        "stalls",
+        "busy",
+        "fruit",
+        "bargain",
+        "square"
+      ]
+    },
+    {
+      "target": "Airport",
+      "difficulty": "easy",
+      "forbidden": [
+        "planes",
+        "runway",
+        "luggage",
+        "departure",
+        "terminal"
+      ]
+    },
+    {
+      "target": "Train station",
+      "difficulty": "easy",
+      "forbidden": [
+        "platform",
+        "tickets",
+        "tracks",
+        "departure",
+        "busy"
+      ]
+    },
+    {
+      "target": "Hotel",
+      "difficulty": "easy",
+      "forbidden": [
+        "lobby",
+        "room",
+        "key",
+        "stay",
+        "reception"
+      ]
+    },
+    {
+      "target": "Museum",
+      "difficulty": "easy",
+      "forbidden": [
+        "exhibits",
+        "quiet",
+        "tickets",
+        "history",
+        "glass"
+      ]
+    },
+    {
+      "target": "Library",
+      "difficulty": "easy",
+      "forbidden": [
+        "books",
+        "quiet",
+        "shelves",
+        "borrow",
+        "reading"
+      ]
+    },
+    {
+      "target": "Park",
+      "difficulty": "easy",
+      "forbidden": [
+        "grass",
+        "bench",
+        "trees",
+        "path",
+        "picnic"
+      ]
+    },
+    {
+      "target": "Eiffel Tower",
+      "difficulty": "medium",
+      "forbidden": [
+        "Paris",
+        "iron",
+        "tall",
+        "view",
+        "landmark"
+      ]
+    },
+    {
+      "target": "Big Ben",
+      "difficulty": "medium",
+      "forbidden": [
+        "clock",
+        "London",
+        "bell",
+        "tower",
+        "chimes"
+      ]
+    },
+    {
+      "target": "Colosseum",
+      "difficulty": "medium",
+      "forbidden": [
+        "Rome",
+        "ancient",
+        "arches",
+        "arena",
+        "stone"
+      ]
+    },
+    {
+      "target": "Pyramids",
+      "difficulty": "medium",
+      "forbidden": [
+        "Egypt",
+        "stone",
+        "triangles",
+        "ancient",
+        "desert"
+      ]
+    },
+    {
+      "target": "Great Wall",
+      "difficulty": "medium",
+      "forbidden": [
+        "China",
+        "long",
+        "bricks",
+        "hills",
+        "ancient"
+      ]
+    },
+    {
+      "target": "Taj Mahal",
+      "difficulty": "medium",
+      "forbidden": [
+        "India",
+        "white",
+        "marble",
+        "domes",
+        "garden"
+      ]
+    },
+    {
+      "target": "Statue of Liberty",
+      "difficulty": "medium",
+      "forbidden": [
+        "torch",
+        "crown",
+        "harbour",
+        "green",
+        "island"
+      ]
+    },
+    {
+      "target": "Sahara",
+      "difficulty": "medium",
+      "forbidden": [
+        "desert",
+        "Africa",
+        "sand",
+        "vast",
+        "dunes"
+      ]
+    },
+    {
+      "target": "Alps",
+      "difficulty": "medium",
+      "forbidden": [
+        "mountains",
+        "Europe",
+        "snow",
+        "ski",
+        "peaks"
+      ]
+    },
+    {
+      "target": "Andes",
+      "difficulty": "medium",
+      "forbidden": [
+        "mountains",
+        "South America",
+        "high",
+        "long",
+        "peaks"
+      ]
+    },
+    {
+      "target": "Nile",
+      "difficulty": "medium",
+      "forbidden": [
+        "river",
+        "Egypt",
+        "long",
+        "ancient",
+        "flow"
+      ]
+    },
+    {
+      "target": "Thames",
+      "difficulty": "medium",
+      "forbidden": [
+        "London",
+        "river",
+        "bridges",
+        "boats",
+        "tidal"
+      ]
+    },
+    {
+      "target": "Venice",
+      "difficulty": "medium",
+      "forbidden": [
+        "canals",
+        "boats",
+        "Italy",
+        "bridges",
+        "water"
+      ]
+    },
+    {
+      "target": "Athens",
+      "difficulty": "medium",
+      "forbidden": [
+        "Greece",
+        "ancient",
+        "capital",
+        "hills",
+        "ruins"
+      ]
+    },
+    {
+      "target": "Rio",
+      "difficulty": "medium",
+      "forbidden": [
+        "Brazil",
+        "beach",
+        "harbour",
+        "carnival",
+        "hills"
+      ]
+    },
+    {
+      "target": "Marrakesh",
+      "difficulty": "medium",
+      "forbidden": [
+        "Morocco",
+        "market",
+        "spice",
+        "square",
+        "lanterns"
+      ]
+    },
+    {
+      "target": "Reykjavik",
+      "difficulty": "medium",
+      "forbidden": [
+        "Iceland",
+        "capital",
+        "cold",
+        "harbour",
+        "north"
+      ]
+    },
+    {
+      "target": "Cape Town",
+      "difficulty": "medium",
+      "forbidden": [
+        "South Africa",
+        "harbour",
+        "mountain",
+        "coast",
+        "city"
+      ]
+    },
+    {
+      "target": "Dubai",
+      "difficulty": "medium",
+      "forbidden": [
+        "towers",
+        "desert",
+        "mall",
+        "hot",
+        "modern"
+      ]
+    },
+    {
+      "target": "Edinburgh",
+      "difficulty": "medium",
+      "forbidden": [
+        "Scotland",
+        "castle",
+        "festival",
+        "hills",
+        "capital"
+      ]
+    },
+    {
+      "target": "Machu Picchu",
+      "difficulty": "hard",
+      "forbidden": [
+        "Peru",
+        "ruins",
+        "mountains",
+        "ancient",
+        "stone"
+      ]
+    },
+    {
+      "target": "Petra",
+      "difficulty": "hard",
+      "forbidden": [
+        "Jordan",
+        "rose",
+        "canyon",
+        "carved",
+        "ancient"
+      ]
+    },
+    {
+      "target": "Angkor Wat",
+      "difficulty": "hard",
+      "forbidden": [
+        "Cambodia",
+        "temples",
+        "jungle",
+        "stone",
+        "sunrise"
+      ]
+    },
+    {
+      "target": "Stonehenge",
+      "difficulty": "hard",
+      "forbidden": [
+        "stones",
+        "circle",
+        "ancient",
+        "Wiltshire",
+        "mystery"
+      ]
+    },
+    {
+      "target": "Fjords",
+      "difficulty": "hard",
+      "forbidden": [
+        "Norway",
+        "cliffs",
+        "water",
+        "narrow",
+        "boats"
+      ]
+    },
+    {
+      "target": "Serengeti",
+      "difficulty": "hard",
+      "forbidden": [
+        "plain",
+        "wildlife",
+        "Africa",
+        "vast",
+        "migration"
+      ]
+    },
+    {
+      "target": "Galapagos",
+      "difficulty": "hard",
+      "forbidden": [
+        "islands",
+        "tortoises",
+        "Pacific",
+        "wildlife",
+        "remote"
+      ]
+    },
+    {
+      "target": "Loch Ness",
+      "difficulty": "hard",
+      "forbidden": [
+        "Scotland",
+        "lake",
+        "deep",
+        "mist",
+        "legend"
+      ]
+    },
+    {
+      "target": "Santorini",
+      "difficulty": "hard",
+      "forbidden": [
+        "Greece",
+        "white",
+        "blue",
+        "cliffs",
+        "domes"
+      ]
+    },
+    {
+      "target": "Uluru",
+      "difficulty": "hard",
+      "forbidden": [
+        "Australia",
+        "red",
+        "rock",
+        "sacred",
+        "desert"
+      ]
+    }
+  ]
+}

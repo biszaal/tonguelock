@@ -1,0 +1,53 @@
+# Tonguelock — store listing
+
+English (UK). Plain description for the stores. Not final marketing copy. Do not add the names of the boxed describing game, the forehead party app, or the acted guessing game.
+
+## Name
+
+Tonguelock
+
+## Subtitle
+
+Pass the phone. Describe the word.
+
+## Short description
+
+A party word game for the table. Every deck is included. You set the timer. No ads, no account, no camera.
+
+## Description
+
+Tonguelock is a word game you play by passing one phone around the room.
+
+One person describes a word. Their team guesses. The clock runs down. You choose the round length: 30, 45, 60, 90 or 120 seconds.
+
+There are three ways to play.
+
+Describe. Talk around the word. Do not say the word itself.
+
+Forbidden. The card shows five words you are not allowed to say. The other team listens. A slip costs a point.
+
+Forehead. Hold the phone up so the room can see the word. They give the clues. Tilt the phone, or use the large buttons.
+
+You can play with two, three or four teams, or with no teams in Forehead. First to 10, 20 or 30, or a set number of rounds. Mix the decks. Filter by easy, medium or hard.
+
+More than 600 family-friendly cards come with the app, in British English. There is nothing to buy and nothing to unlock. The game works with no network connection. It does not use the camera or the microphone. Names stay on the phone.
+
+At the end you can share a results card.
+
+## Category
+
+Games. Suggested age 4+ / Everyone. No ads. No purchases. No account.
+
+## Keywords, for the stores, without trademarked titles
+
+word game, party game, describe, pass the phone, family, teams, timer, offline
+
+## Privacy, for the forms
+
+No account. No data sold. No ads. Team names stay on the device. Analytics is not switched on in this version. No camera. No microphone. No precise location.
+
+The hosted privacy page is not published yet. Do not submit to the stores until that URL exists.
+
+## What this listing must not say
+
+Do not use another company's game name in the title, the subtitle, the icon or the first line of the description. "Describe the word without saying it" is fine.

@@ -1,0 +1,611 @@
+{
+  "id": "feelings",
+  "name": "Feelings & Ideas",
+  "cards": [
+    {
+      "target": "Happy",
+      "difficulty": "easy",
+      "forbidden": [
+        "smile",
+        "joy",
+        "grin",
+        "bright",
+        "pleased"
+      ]
+    },
+    {
+      "target": "Sad",
+      "difficulty": "easy",
+      "forbidden": [
+        "tears",
+        "down",
+        "blue",
+        "cry",
+        "low"
+      ]
+    },
+    {
+      "target": "Angry",
+      "difficulty": "easy",
+      "forbidden": [
+        "frown",
+        "cross",
+        "shout",
+        "red",
+        "stamp"
+      ]
+    },
+    {
+      "target": "Scared",
+      "difficulty": "easy",
+      "forbidden": [
+        "fear",
+        "hide",
+        "shake",
+        "dark",
+        "worry"
+      ]
+    },
+    {
+      "target": "Excited",
+      "difficulty": "easy",
+      "forbidden": [
+        "bounce",
+        "wait",
+        "energy",
+        "grin",
+        "soon"
+      ]
+    },
+    {
+      "target": "Bored",
+      "difficulty": "easy",
+      "forbidden": [
+        "yawn",
+        "nothing",
+        "clock",
+        "sigh",
+        "fidget"
+      ]
+    },
+    {
+      "target": "Proud",
+      "difficulty": "easy",
+      "forbidden": [
+        "chest",
+        "achievement",
+        "smile",
+        "stand",
+        "done"
+      ]
+    },
+    {
+      "target": "Jealous",
+      "difficulty": "easy",
+      "forbidden": [
+        "want",
+        "green",
+        "compare",
+        "envy",
+        "theirs"
+      ]
+    },
+    {
+      "target": "Brave",
+      "difficulty": "easy",
+      "forbidden": [
+        "courage",
+        "scared",
+        "still",
+        "hero",
+        "try"
+      ]
+    },
+    {
+      "target": "Shy",
+      "difficulty": "easy",
+      "forbidden": [
+        "quiet",
+        "hide",
+        "blush",
+        "small",
+        "new"
+      ]
+    },
+    {
+      "target": "Lonely",
+      "difficulty": "easy",
+      "forbidden": [
+        "alone",
+        "miss",
+        "quiet",
+        "empty",
+        "friend"
+      ]
+    },
+    {
+      "target": "Grateful",
+      "difficulty": "easy",
+      "forbidden": [
+        "thanks",
+        "kind",
+        "appreciate",
+        "gift",
+        "warm"
+      ]
+    },
+    {
+      "target": "Curious",
+      "difficulty": "easy",
+      "forbidden": [
+        "question",
+        "wonder",
+        "look",
+        "why",
+        "nose"
+      ]
+    },
+    {
+      "target": "Nervous",
+      "difficulty": "easy",
+      "forbidden": [
+        "butterflies",
+        "shake",
+        "wait",
+        "sweat",
+        "exam"
+      ]
+    },
+    {
+      "target": "Calm",
+      "difficulty": "easy",
+      "forbidden": [
+        "peace",
+        "slow",
+        "breath",
+        "still",
+        "quiet"
+      ]
+    },
+    {
+      "target": "Silly",
+      "difficulty": "easy",
+      "forbidden": [
+        "giggle",
+        "funny",
+        "face",
+        "play",
+        "daft"
+      ]
+    },
+    {
+      "target": "Kind",
+      "difficulty": "easy",
+      "forbidden": [
+        "help",
+        "share",
+        "gentle",
+        "care",
+        "nice"
+      ]
+    },
+    {
+      "target": "Grumpy",
+      "difficulty": "easy",
+      "forbidden": [
+        "frown",
+        "morning",
+        "cross",
+        "moan",
+        "short"
+      ]
+    },
+    {
+      "target": "Surprised",
+      "difficulty": "easy",
+      "forbidden": [
+        "gasp",
+        "eyes",
+        "wide",
+        "sudden",
+        "jump"
+      ]
+    },
+    {
+      "target": "Confused",
+      "difficulty": "easy",
+      "forbidden": [
+        "lost",
+        "question",
+        "scratch",
+        "unsure",
+        "puzzle"
+      ]
+    },
+    {
+      "target": "Worried",
+      "difficulty": "easy",
+      "forbidden": [
+        "fret",
+        "tomorrow",
+        "frown",
+        "bite",
+        "nail"
+      ]
+    },
+    {
+      "target": "Hopeful",
+      "difficulty": "easy",
+      "forbidden": [
+        "wish",
+        "future",
+        "maybe",
+        "bright",
+        "wait"
+      ]
+    },
+    {
+      "target": "Guilty",
+      "difficulty": "easy",
+      "forbidden": [
+        "sorry",
+        "wrong",
+        "confess",
+        "sheepish",
+        "hide"
+      ]
+    },
+    {
+      "target": "Relieved",
+      "difficulty": "easy",
+      "forbidden": [
+        "phew",
+        "over",
+        "sigh",
+        "safe",
+        "drop"
+      ]
+    },
+    {
+      "target": "Patient",
+      "difficulty": "easy",
+      "forbidden": [
+        "wait",
+        "calm",
+        "turn",
+        "queue",
+        "slow"
+      ]
+    },
+    {
+      "target": "Embarrassed",
+      "difficulty": "medium",
+      "forbidden": [
+        "blush",
+        "hide",
+        "awkward",
+        "cringe",
+        "face"
+      ]
+    },
+    {
+      "target": "Confident",
+      "difficulty": "medium",
+      "forbidden": [
+        "sure",
+        "stand",
+        "voice",
+        "ready",
+        "chin"
+      ]
+    },
+    {
+      "target": "Generous",
+      "difficulty": "medium",
+      "forbidden": [
+        "give",
+        "share",
+        "extra",
+        "open",
+        "offer"
+      ]
+    },
+    {
+      "target": "Greedy",
+      "difficulty": "medium",
+      "forbidden": [
+        "more",
+        "grab",
+        "selfish",
+        "pile",
+        "want"
+      ]
+    },
+    {
+      "target": "Honest",
+      "difficulty": "medium",
+      "forbidden": [
+        "truth",
+        "straight",
+        "admit",
+        "clear",
+        "real"
+      ]
+    },
+    {
+      "target": "Loyal",
+      "difficulty": "medium",
+      "forbidden": [
+        "friend",
+        "stick",
+        "side",
+        "true",
+        "defend"
+      ]
+    },
+    {
+      "target": "Stubborn",
+      "difficulty": "medium",
+      "forbidden": [
+        "refuse",
+        "heels",
+        "firm",
+        "mule",
+        "fixed"
+      ]
+    },
+    {
+      "target": "Bashful",
+      "difficulty": "medium",
+      "forbidden": [
+        "blush",
+        "quiet",
+        "eyes",
+        "down",
+        "hesitant"
+      ]
+    },
+    {
+      "target": "Homesick",
+      "difficulty": "medium",
+      "forbidden": [
+        "miss",
+        "family",
+        "away",
+        "familiar",
+        "ache"
+      ]
+    },
+    {
+      "target": "Restless",
+      "difficulty": "medium",
+      "forbidden": [
+        "fidget",
+        "move",
+        "cannot",
+        "sit",
+        "energy"
+      ]
+    },
+    {
+      "target": "Peaceful",
+      "difficulty": "medium",
+      "forbidden": [
+        "quiet",
+        "calm",
+        "soft",
+        "still",
+        "safe"
+      ]
+    },
+    {
+      "target": "Cheerful",
+      "difficulty": "medium",
+      "forbidden": [
+        "bright",
+        "hum",
+        "smile",
+        "bounce",
+        "sunny"
+      ]
+    },
+    {
+      "target": "Miserable",
+      "difficulty": "medium",
+      "forbidden": [
+        "glum",
+        "rain",
+        "low",
+        "sigh",
+        "grey"
+      ]
+    },
+    {
+      "target": "Furious",
+      "difficulty": "medium",
+      "forbidden": [
+        "rage",
+        "shout",
+        "red",
+        "slam",
+        "boil"
+      ]
+    },
+    {
+      "target": "Terrified",
+      "difficulty": "medium",
+      "forbidden": [
+        "freeze",
+        "scream",
+        "pale",
+        "run",
+        "heart"
+      ]
+    },
+    {
+      "target": "Delighted",
+      "difficulty": "medium",
+      "forbidden": [
+        "beam",
+        "clap",
+        "pleased",
+        "grin",
+        "news"
+      ]
+    },
+    {
+      "target": "Disappointed",
+      "difficulty": "medium",
+      "forbidden": [
+        "hopes",
+        "sigh",
+        "expected",
+        "flat",
+        "shoulders"
+      ]
+    },
+    {
+      "target": "Amused",
+      "difficulty": "medium",
+      "forbidden": [
+        "smirk",
+        "funny",
+        "laugh",
+        "tickled",
+        "watch"
+      ]
+    },
+    {
+      "target": "Sympathetic",
+      "difficulty": "medium",
+      "forbidden": [
+        "sorry",
+        "care",
+        "listen",
+        "kind",
+        "feel"
+      ]
+    },
+    {
+      "target": "Doubtful",
+      "difficulty": "medium",
+      "forbidden": [
+        "unsure",
+        "maybe",
+        "question",
+        "hesitate",
+        "trust"
+      ]
+    },
+    {
+      "target": "Nostalgic",
+      "difficulty": "hard",
+      "forbidden": [
+        "memory",
+        "past",
+        "wistful",
+        "old",
+        "photo"
+      ]
+    },
+    {
+      "target": "Melancholy",
+      "difficulty": "hard",
+      "forbidden": [
+        "quiet",
+        "sad",
+        "thoughtful",
+        "grey",
+        "slow"
+      ]
+    },
+    {
+      "target": "Determined",
+      "difficulty": "hard",
+      "forbidden": [
+        "grit",
+        "goal",
+        "persist",
+        "firm",
+        "jaw"
+      ]
+    },
+    {
+      "target": "Bewildered",
+      "difficulty": "hard",
+      "forbidden": [
+        "lost",
+        "strange",
+        "stare",
+        "what",
+        "muddle"
+      ]
+    },
+    {
+      "target": "Ecstatic",
+      "difficulty": "hard",
+      "forbidden": [
+        "overjoyed",
+        "leap",
+        "beam",
+        "shout",
+        "top"
+      ]
+    },
+    {
+      "target": "Apprehensive",
+      "difficulty": "hard",
+      "forbidden": [
+        "uneasy",
+        "before",
+        "worry",
+        "edge",
+        "wait"
+      ]
+    },
+    {
+      "target": "Resilient",
+      "difficulty": "hard",
+      "forbidden": [
+        "recover",
+        "tough",
+        "cope",
+        "strong",
+        "again"
+      ]
+    },
+    {
+      "target": "Content",
+      "difficulty": "hard",
+      "forbidden": [
+        "enough",
+        "settle",
+        "peace",
+        "smile",
+        "fine"
+      ]
+    },
+    {
+      "target": "Indignant",
+      "difficulty": "hard",
+      "forbidden": [
+        "unfair",
+        "huff",
+        "protest",
+        "offended",
+        "righteous"
+      ]
+    },
+    {
+      "target": "Wistful",
+      "difficulty": "hard",
+      "forbidden": [
+        "sigh",
+        "almost",
+        "far",
+        "soft",
+        "wish"
+      ]
+    }
+  ]
+}
