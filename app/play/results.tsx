@@ -7,12 +7,15 @@ import { ranking, resultsTitle } from '@/game/game';
 import { useGame } from '@/session/GameSession';
 import { buildResultsModel } from '@/share/model';
 import { ResultsCard } from '@/share/ResultsCard';
-import { shareResultsCard } from '@/share/shareResults';
-import { Button, Muted, Screen, Title } from '@/ui/components';
+import { shareResult } from '@/share/shareResults';
+import { Button, Muted, RecordedStage, Title } from '@/ui/components';
+import { scaledFont } from '@/ui/layout';
+import { useLayout } from '@/ui/useLayout';
 import { colors } from '@/ui/theme';
 
 export default function ResultsScreen() {
-  const { game, rematch, most } = useResults();
+  const { game, rematch, most, filming } = useResults();
+  const { size } = useLayout();
   const shot = useRef<ElementRef<typeof View> | null>(null);
   const [note, setNote] = useState<string | null>(null);
   if (!game) return null;
@@ -21,18 +24,39 @@ export default function ResultsScreen() {
 
   return (
     <View style={styles.screen}>
-    <Screen
-      footer={
-        <>
+      <RecordedStage filming={filming}>
+        <View style={styles.stage}>
+          <Title>{resultsTitle(ranked)}</Title>
+          {filming ? null : (
+            <Muted>
+              {model.modeLabel} · {model.decksLabel}
+            </Muted>
+          )}
+          {ranked.map((entry) => (
+            <View key={entry.side.id} style={styles.row}>
+              <Text style={styles.place}>{entry.place}</Text>
+              <View style={{ flex: 1 }}>
+                <Text style={[styles.name, { fontSize: scaledFont(22, size, filming) }]}>{entry.side.name}</Text>
+                {filming ? null : <Text style={styles.meta}>{entry.side.cardsGot} cards got</Text>}
+              </View>
+              <Text style={[styles.score, { fontSize: scaledFont(40, size, filming) }]}>{entry.side.score}</Text>
+            </View>
+          ))}
+          <Muted>
+            Most cards: {most} ({model.mvpCount})
+          </Muted>
           {note ? <Muted>{note}</Muted> : null}
           <Button
-            label="Share"
+            label="Share result"
             onPress={() => {
               track('share_opened', { card: 'results' });
-              void shareResultsCard(shot).then((outcome) => {
-                if (outcome === 'unavailable') setNote('Sharing is not available on this device.');
-                else if (outcome === 'failed') setNote('The share sheet did not open. You can try again.');
-                else setNote(null);
+              void shareResult(shot, model).then((outcome) => {
+                if (outcome === 'failed') {
+                  setNote('The share sheet did not open. You can try again.');
+                  return;
+                }
+                track('result_shared', { card: 'results' });
+                setNote(outcome === 'text' ? 'Shared as text.' : null);
               });
             }}
           />
@@ -45,27 +69,8 @@ export default function ResultsScreen() {
             }}
           />
           <Button label="Home" tone="quiet" onPress={() => router.dismissAll()} />
-        </>
-      }
-    >
-      <Title>{resultsTitle(ranked)}</Title>
-      <Muted>
-        {model.modeLabel} · {model.decksLabel}
-      </Muted>
-      {ranked.map((entry) => (
-        <View key={entry.side.id} style={styles.row}>
-          <Text style={styles.place}>{entry.place}</Text>
-          <View style={{ flex: 1 }}>
-            <Text style={styles.name}>{entry.side.name}</Text>
-            <Text style={styles.meta}>{entry.side.cardsGot} cards got</Text>
-          </View>
-          <Text style={styles.score}>{entry.side.score}</Text>
         </View>
-      ))}
-      <Muted>
-        Most cards: {most} ({model.mvpCount})
-      </Muted>
-    </Screen>
+      </RecordedStage>
       <View style={styles.offscreen} pointerEvents="none">
         <View ref={shot} collapsable={false}>
           <ResultsCard model={model} />
@@ -83,12 +88,14 @@ function useResults() {
   return {
     game,
     rematch: session.rematch,
+    filming: session.settings.filming,
     most: leaders.map((side) => side.name).join(', '),
   };
 }
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.ground },
+  stage: { flex: 1, justifyContent: 'center', gap: 12 },
   row: {
     flexDirection: 'row',
     alignItems: 'center',

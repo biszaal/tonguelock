@@ -5,8 +5,10 @@ import { currentSide } from '@/game/game';
 import { turnCounts, turnPoints } from '@/game/turn';
 import type { Outcome } from '@/game/types';
 import { useGame } from '@/session/GameSession';
-import { Button, Screen } from '@/ui/components';
+import { Button, RecordedStage } from '@/ui/components';
+import { scaledFont } from '@/ui/layout';
 import { colors, space } from '@/ui/theme';
+import { useLayout } from '@/ui/useLayout';
 
 const NEXT: Record<Outcome, Outcome> = {
   got: 'skipped',
@@ -15,7 +17,8 @@ const NEXT: Record<Outcome, Outcome> = {
 };
 
 export default function SummaryScreen() {
-  const { game, correct, confirm, cardById } = useGame();
+  const { game, correct, confirm, cardById, settings } = useGame();
+  const { size } = useLayout();
   if (!game || (game.phase !== 'summary' && game.phase !== 'results')) return null;
 
   const counts = turnCounts(game.turn);
@@ -29,32 +32,33 @@ export default function SummaryScreen() {
       ? projected >= game.config.win.target
       : lastSide && game.roundsCompleted + 1 >= game.config.win.rounds;
 
+  const scoreSize = scaledFont(96, size, settings.filming);
+
   return (
-    <Screen
-      footer={
-        <Button
-          label={finishes ? 'See results' : 'Next · pass the phone'}
-          onPress={() => {
-            const where = confirm();
-            router.replace(where === 'results' ? '/play/results' : '/play/pass');
-          }}
-        />
-      }
-    >
-      <Text style={styles.title} maxFontSizeMultiplier={1.4}>
+    <RecordedStage filming={settings.filming}>
+      <View style={styles.stage}>
+      <Text style={[styles.title, { fontSize: scaledFont(28, size) }]} maxFontSizeMultiplier={1.4}>
         {side.name}
       </Text>
-      <Text style={styles.points} maxFontSizeMultiplier={1.3}>
-        {points > 0 ? `+${points}` : String(points)} this turn
+      <Text
+        style={[styles.points, { fontSize: scoreSize }]}
+        maxFontSizeMultiplier={1.15}
+        accessibilityLabel={`${points} this turn`}
+      >
+        {points > 0 ? `+${points}` : String(points)}
       </Text>
-      <Text style={styles.meta} maxFontSizeMultiplier={1.5}>
+      <Text style={[styles.meta, { fontSize: scaledFont(22, size, settings.filming) }]} maxFontSizeMultiplier={1.5}>
         {counts.got} got · {counts.skipped} skipped
-        {forbidden ? ` · ${counts.buzzed} buzzed` : ''}
+        {forbidden ? ` · ${counts.buzzed} buzzed` : ''} this turn
       </Text>
-      <Text style={styles.help} maxFontSizeMultiplier={1.6}>
-        Tap a word if the call was wrong. Then pass the phone.
-      </Text>
-      {game.turn.records.map((record, index) => {
+      {settings.filming ? (
+        <Text style={styles.help}>Filming is on. Turn it off in Settings to correct a word.</Text>
+      ) : (
+        <Text style={styles.help} maxFontSizeMultiplier={1.6}>
+          Tap a word if the call was wrong. Then pass the phone.
+        </Text>
+      )}
+      {settings.filming ? null : game.turn.records.map((record, index) => {
         const card = cardById(record.cardId);
         return (
           <View key={`${record.cardId}-${index}`} style={styles.row}>
@@ -72,10 +76,18 @@ export default function SummaryScreen() {
           </View>
         );
       })}
-      {game.turn.records.length === 0 ? (
+      {!settings.filming && game.turn.records.length === 0 ? (
         <Text style={styles.help}>No words were scored. The last card goes back in the pile.</Text>
       ) : null}
-    </Screen>
+      <Button
+        label={finishes ? 'See results' : 'Next · pass the phone'}
+        onPress={() => {
+          const where = confirm();
+          router.replace(where === 'results' ? '/play/results' : '/play/pass');
+        }}
+      />
+      </View>
+    </RecordedStage>
   );
 }
 
@@ -86,8 +98,9 @@ function labelFor(outcome: Outcome): string {
 }
 
 const styles = {
-  title: { color: colors.card, fontSize: 36, fontWeight: '800' as const },
-  points: { color: colors.card, fontSize: 28, fontWeight: '700' as const },
+  stage: { flex: 1, justifyContent: 'center' as const, gap: space.md },
+  title: { color: colors.card, fontWeight: '800' as const },
+  points: { color: colors.card, fontWeight: '800' as const, fontVariant: ['tabular-nums'] as const },
   meta: { color: colors.muted, fontSize: 16 },
   help: { color: colors.muted, fontSize: 16, lineHeight: 22 },
   row: { gap: space.sm, marginBottom: space.sm },

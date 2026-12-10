@@ -4,7 +4,7 @@ import { View } from 'react-native';
 
 import { modeLabel, ROUND_LENGTHS, ROUND_TARGETS, SCORE_TARGETS, SKIP_OPTIONS } from '@/game/types';
 import { useGame } from '@/session/GameSession';
-import { Body, Button, Chip, Field, Muted, Screen, Title } from '@/ui/components';
+import { Body, Button, Chip, Column, Columns, Field, Muted, Screen, Title } from '@/ui/components';
 
 export default function SetupScreen() {
   const { setup, updateSetup, startGame, matchingCount } = useGame();
@@ -53,6 +53,8 @@ export default function SetupScreen() {
       <Body>{matchingCount} cards ready.</Body>
       <Button label="Change decks" tone="quiet" onPress={() => router.push('/decks')} />
 
+      <Columns>
+      <Column>
       {forehead ? (
         <>
           <Muted>Who scores?</Muted>
@@ -79,6 +81,8 @@ export default function SetupScreen() {
           onChangeText={(value) => setName(index, value)}
         />
       ))}
+      </Column>
+      <Column>
 
       <Muted>Round length</Muted>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
@@ -128,6 +132,8 @@ export default function SetupScreen() {
               />
             ))}
       </View>
+      </Column>
+      </Columns>
     </Screen>
   );
 }

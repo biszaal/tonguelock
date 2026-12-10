@@ -28,7 +28,7 @@ export default function PassScreen() {
       <Muted>{round}</Muted>
       <Title>{passHeadline(game)}</Title>
       {game.config.mode === 'forehead' ? (
-        <Body>When you are ready, hold the phone on your forehead with the screen facing the room and the top pointing up.</Body>
+        <Body>When you are ready, hold the phone so the screen faces the room. Tip it down for got it, and up to pass. The large buttons do the same.</Body>
       ) : (
         <Body>The card stays hidden until you press Ready. Do not peek.</Body>
       )}

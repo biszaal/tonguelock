@@ -6,7 +6,7 @@ import { Body, Button, Chip, Muted, Screen, Title } from '@/ui/components';
 import { PRIVACY_POLICY_URL } from '@/share/constants';
 
 export default function SettingsScreen() {
-  const { settings, setSound, setHaptics } = useGame();
+  const { settings, setSound, setHaptics, setFilming } = useGame();
   const version = Constants.expoConfig?.version ?? '1.0.0';
 
   return (
@@ -21,6 +21,13 @@ export default function SettingsScreen() {
         label={settings.haptics ? 'Haptics on' : 'Haptics off'}
         selected={settings.haptics}
         onPress={() => setHaptics(!settings.haptics)}
+      />
+      <Muted>Filming</Muted>
+      <Body>Hides the extra labels, enlarges the word and the score, and frames the screen at 9:16. The app does not record video.</Body>
+      <Chip
+        label={settings.filming ? 'Filming on' : 'Filming off'}
+        selected={settings.filming}
+        onPress={() => setFilming(!settings.filming)}
       />
       <Muted>Privacy</Muted>
       <Body>There is no account. Team names stay on this phone. The game works with no network.</Body>

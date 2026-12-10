@@ -2,8 +2,8 @@ import { sideNamesFor, uniqueSideNames, loadSettings, saveSettings, normaliseSet
 
 describe('settings storage', () => {
   it('saves sound and haptics on the device store', async () => {
-    await saveSettings({ sound: false, haptics: true });
-    await expect(loadSettings()).resolves.toEqual({ sound: false, haptics: true });
+    await saveSettings({ sound: false, haptics: true, filming: true });
+    await expect(loadSettings()).resolves.toEqual({ sound: false, haptics: true, filming: true });
   });
 
   it('fills a blank name and separates duplicates', () => {

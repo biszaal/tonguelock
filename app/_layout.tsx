@@ -1,25 +1,31 @@
 import { Stack } from 'expo-router';
-import * as ScreenOrientation from 'expo-screen-orientation';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { track } from '@/analytics';
-import { GameSessionProvider } from '@/session/GameSession';
+import { GameSessionProvider, useGame } from '@/session/GameSession';
 import { colors } from '@/ui/theme';
+import { usePlayOrientation } from '@/ui/usePlayOrientation';
+
+function OrientationGate() {
+  const { game } = useGame();
+  const foreheadHold =
+    game?.config.mode === 'forehead' && (game.phase === 'pass' || game.phase === 'turn');
+  usePlayOrientation(foreheadHold);
+  return null;
+}
 
 export default function RootLayout() {
   useEffect(() => {
     track('app_opened');
-    ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.PORTRAIT_UP).catch(() => {
-      // Web and some simulators cannot lock orientation.
-    });
   }, []);
 
   return (
     <GestureHandlerRootView style={{ flex: 1, backgroundColor: colors.ground }}>
       <StatusBar style="light" />
       <GameSessionProvider>
+        <OrientationGate />
         <Stack
           screenOptions={{
             headerShown: false,
