@@ -23,6 +23,13 @@
         "buildType": "apk"
       }
     },
+    "simulator": {
+      "extends": "preview",
+      "ios": {
+        "simulator": true,
+        "image": "macos-tahoe-26.6-xcode-27.1"
+      }
+    },
     "production": {
       "autoIncrement": true,
       "ios": {
