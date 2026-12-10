@@ -1,0 +1,611 @@
+{
+  "id": "sports",
+  "name": "Sports & Games",
+  "cards": [
+    {
+      "target": "Football",
+      "difficulty": "easy",
+      "forbidden": [
+        "pitch",
+        "goal",
+        "boots",
+        "referee",
+        "whistle"
+      ]
+    },
+    {
+      "target": "Tennis",
+      "difficulty": "easy",
+      "forbidden": [
+        "racket",
+        "net",
+        "serve",
+        "court",
+        "ball"
+      ]
+    },
+    {
+      "target": "Swimming",
+      "difficulty": "easy",
+      "forbidden": [
+        "pool",
+        "lengths",
+        "goggles",
+        "splash",
+        "lanes"
+      ]
+    },
+    {
+      "target": "Running",
+      "difficulty": "easy",
+      "forbidden": [
+        "track",
+        "trainers",
+        "race",
+        "sprint",
+        "finish"
+      ]
+    },
+    {
+      "target": "Cycling",
+      "difficulty": "easy",
+      "forbidden": [
+        "helmet",
+        "pedals",
+        "race",
+        "wheels",
+        "lycra"
+      ]
+    },
+    {
+      "target": "Basketball",
+      "difficulty": "easy",
+      "forbidden": [
+        "hoop",
+        "dribble",
+        "court",
+        "bounce",
+        "net"
+      ]
+    },
+    {
+      "target": "Cricket",
+      "difficulty": "easy",
+      "forbidden": [
+        "bat",
+        "wicket",
+        "bowl",
+        "pads",
+        "innings"
+      ]
+    },
+    {
+      "target": "Rugby",
+      "difficulty": "easy",
+      "forbidden": [
+        "try",
+        "oval",
+        "tackle",
+        "posts",
+        "scrum"
+      ]
+    },
+    {
+      "target": "Golf",
+      "difficulty": "easy",
+      "forbidden": [
+        "club",
+        "hole",
+        "green",
+        "swing",
+        "caddy"
+      ]
+    },
+    {
+      "target": "Bowling",
+      "difficulty": "easy",
+      "forbidden": [
+        "pins",
+        "lane",
+        "strike",
+        "shoes",
+        "roll"
+      ]
+    },
+    {
+      "target": "Skateboard",
+      "difficulty": "easy",
+      "forbidden": [
+        "tricks",
+        "wheels",
+        "ramp",
+        "deck",
+        "balance"
+      ]
+    },
+    {
+      "target": "Ice skating",
+      "difficulty": "easy",
+      "forbidden": [
+        "rink",
+        "blades",
+        "glide",
+        "spin",
+        "cold"
+      ]
+    },
+    {
+      "target": "Skiing",
+      "difficulty": "easy",
+      "forbidden": [
+        "slopes",
+        "poles",
+        "snow",
+        "goggles",
+        "downhill"
+      ]
+    },
+    {
+      "target": "Surfing",
+      "difficulty": "easy",
+      "forbidden": [
+        "wave",
+        "board",
+        "ocean",
+        "balance",
+        "wax"
+      ]
+    },
+    {
+      "target": "Boxing",
+      "difficulty": "easy",
+      "forbidden": [
+        "gloves",
+        "ring",
+        "bell",
+        "round",
+        "guard"
+      ]
+    },
+    {
+      "target": "Chess",
+      "difficulty": "easy",
+      "forbidden": [
+        "king",
+        "board",
+        "check",
+        "pieces",
+        "strategy"
+      ]
+    },
+    {
+      "target": "Draughts",
+      "difficulty": "easy",
+      "forbidden": [
+        "board",
+        "jump",
+        "counters",
+        "diagonal",
+        "crown"
+      ]
+    },
+    {
+      "target": "Hide and seek",
+      "difficulty": "easy",
+      "forbidden": [
+        "count",
+        "quiet",
+        "found",
+        "cupboard",
+        "peek"
+      ]
+    },
+    {
+      "target": "Jigsaw",
+      "difficulty": "easy",
+      "forbidden": [
+        "pieces",
+        "picture",
+        "edges",
+        "table",
+        "fit"
+      ]
+    },
+    {
+      "target": "Dominoes",
+      "difficulty": "easy",
+      "forbidden": [
+        "tiles",
+        "dots",
+        "chain",
+        "table",
+        "knock"
+      ]
+    },
+    {
+      "target": "Marbles",
+      "difficulty": "easy",
+      "forbidden": [
+        "glass",
+        "circle",
+        "flick",
+        "pocket",
+        "shiny"
+      ]
+    },
+    {
+      "target": "Hopscotch",
+      "difficulty": "easy",
+      "forbidden": [
+        "chalk",
+        "squares",
+        "jump",
+        "pavement",
+        "number"
+      ]
+    },
+    {
+      "target": "Skipping",
+      "difficulty": "easy",
+      "forbidden": [
+        "rope",
+        "jump",
+        "rhythm",
+        "playground",
+        "turn"
+      ]
+    },
+    {
+      "target": "Rounders",
+      "difficulty": "easy",
+      "forbidden": [
+        "posts",
+        "bat",
+        "field",
+        "bases",
+        "throw"
+      ]
+    },
+    {
+      "target": "Netball",
+      "difficulty": "easy",
+      "forbidden": [
+        "bibs",
+        "hoop",
+        "court",
+        "pass",
+        "shoot"
+      ]
+    },
+    {
+      "target": "Badminton",
+      "difficulty": "medium",
+      "forbidden": [
+        "shuttlecock",
+        "racket",
+        "net",
+        "court",
+        "smash"
+      ]
+    },
+    {
+      "target": "Table tennis",
+      "difficulty": "medium",
+      "forbidden": [
+        "bat",
+        "net",
+        "spin",
+        "bounce",
+        "rally"
+      ]
+    },
+    {
+      "target": "Volleyball",
+      "difficulty": "medium",
+      "forbidden": [
+        "net",
+        "spike",
+        "serve",
+        "court",
+        "beach"
+      ]
+    },
+    {
+      "target": "Hockey",
+      "difficulty": "medium",
+      "forbidden": [
+        "stick",
+        "pitch",
+        "goal",
+        "ball",
+        "pads"
+      ]
+    },
+    {
+      "target": "Snooker",
+      "difficulty": "medium",
+      "forbidden": [
+        "cue",
+        "baize",
+        "pockets",
+        "reds",
+        "chalk"
+      ]
+    },
+    {
+      "target": "Darts",
+      "difficulty": "medium",
+      "forbidden": [
+        "board",
+        "treble",
+        "oche",
+        "flight",
+        "throw"
+      ]
+    },
+    {
+      "target": "Archery",
+      "difficulty": "medium",
+      "forbidden": [
+        "bow",
+        "target",
+        "arrow",
+        "aim",
+        "quiver"
+      ]
+    },
+    {
+      "target": "Rowing",
+      "difficulty": "medium",
+      "forbidden": [
+        "oars",
+        "boat",
+        "crew",
+        "river",
+        "race"
+      ]
+    },
+    {
+      "target": "Sailing",
+      "difficulty": "medium",
+      "forbidden": [
+        "wind",
+        "mast",
+        "canvas",
+        "tiller",
+        "water"
+      ]
+    },
+    {
+      "target": "Climbing",
+      "difficulty": "medium",
+      "forbidden": [
+        "rope",
+        "harness",
+        "holds",
+        "wall",
+        "height"
+      ]
+    },
+    {
+      "target": "Gymnastics",
+      "difficulty": "medium",
+      "forbidden": [
+        "beam",
+        "tumbling",
+        "ribbon",
+        "balance",
+        "mat"
+      ]
+    },
+    {
+      "target": "Karate",
+      "difficulty": "medium",
+      "forbidden": [
+        "belt",
+        "dojo",
+        "bow",
+        "kick",
+        "discipline"
+      ]
+    },
+    {
+      "target": "Fencing",
+      "difficulty": "medium",
+      "forbidden": [
+        "mask",
+        "lunge",
+        "sword",
+        "piste",
+        "point"
+      ]
+    },
+    {
+      "target": "Polo",
+      "difficulty": "medium",
+      "forbidden": [
+        "horse",
+        "mallet",
+        "field",
+        "chukka",
+        "ball"
+      ]
+    },
+    {
+      "target": "Lacrosse",
+      "difficulty": "medium",
+      "forbidden": [
+        "stick",
+        "net",
+        "cradle",
+        "goal",
+        "run"
+      ]
+    },
+    {
+      "target": "Softball",
+      "difficulty": "medium",
+      "forbidden": [
+        "diamond",
+        "pitch",
+        "glove",
+        "bat",
+        "bases"
+      ]
+    },
+    {
+      "target": "Handball",
+      "difficulty": "medium",
+      "forbidden": [
+        "court",
+        "goal",
+        "bounce",
+        "throw",
+        "seven"
+      ]
+    },
+    {
+      "target": "Squash",
+      "difficulty": "medium",
+      "forbidden": [
+        "court",
+        "racket",
+        "wall",
+        "indoor",
+        "rally"
+      ]
+    },
+    {
+      "target": "Croquet",
+      "difficulty": "medium",
+      "forbidden": [
+        "hoops",
+        "mallet",
+        "lawn",
+        "ball",
+        "gentle"
+      ]
+    },
+    {
+      "target": "Boules",
+      "difficulty": "medium",
+      "forbidden": [
+        "gravel",
+        "throw",
+        "close",
+        "metal",
+        "jack"
+      ]
+    },
+    {
+      "target": "Curling",
+      "difficulty": "hard",
+      "forbidden": [
+        "ice",
+        "stone",
+        "brush",
+        "house",
+        "slide"
+      ]
+    },
+    {
+      "target": "Biathlon",
+      "difficulty": "hard",
+      "forbidden": [
+        "ski",
+        "targets",
+        "snow",
+        "prone",
+        "race"
+      ]
+    },
+    {
+      "target": "Triathlon",
+      "difficulty": "hard",
+      "forbidden": [
+        "swim",
+        "cycle",
+        "run",
+        "transition",
+        "endurance"
+      ]
+    },
+    {
+      "target": "Decathlon",
+      "difficulty": "hard",
+      "forbidden": [
+        "ten",
+        "events",
+        "track",
+        "points",
+        "all"
+      ]
+    },
+    {
+      "target": "Synchronised swimming",
+      "difficulty": "hard",
+      "forbidden": [
+        "pool",
+        "music",
+        "together",
+        "legs",
+        "routine"
+      ]
+    },
+    {
+      "target": "Water polo",
+      "difficulty": "hard",
+      "forbidden": [
+        "pool",
+        "goals",
+        "caps",
+        "splash",
+        "pass"
+      ]
+    },
+    {
+      "target": "Bobsleigh",
+      "difficulty": "hard",
+      "forbidden": [
+        "ice",
+        "team",
+        "track",
+        "speed",
+        "helmet"
+      ]
+    },
+    {
+      "target": "Luge",
+      "difficulty": "hard",
+      "forbidden": [
+        "ice",
+        "back",
+        "track",
+        "speed",
+        "helmet"
+      ]
+    },
+    {
+      "target": "Korfball",
+      "difficulty": "hard",
+      "forbidden": [
+        "mixed",
+        "hoop",
+        "court",
+        "pass",
+        "zones"
+      ]
+    },
+    {
+      "target": "Octopush",
+      "difficulty": "hard",
+      "forbidden": [
+        "underwater",
+        "puck",
+        "stick",
+        "pool",
+        "snorkel"
+      ]
+    }
+  ]
+}

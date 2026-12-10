@@ -1,0 +1,622 @@
+{
+  "id": "jobs",
+  "name": "Jobs",
+  "cards": [
+    {
+      "target": "Teacher",
+      "difficulty": "easy",
+      "forbidden": [
+        "classroom",
+        "lessons",
+        "pupils",
+        "board",
+        "homework"
+      ]
+    },
+    {
+      "target": "Doctor",
+      "difficulty": "easy",
+      "forbidden": [
+        "stethoscope",
+        "hospital",
+        "patient",
+        "white",
+        "clinic"
+      ]
+    },
+    {
+      "target": "Nurse",
+      "difficulty": "easy",
+      "forbidden": [
+        "ward",
+        "care",
+        "uniform",
+        "hospital",
+        "kind"
+      ]
+    },
+    {
+      "target": "Chef",
+      "difficulty": "easy",
+      "forbidden": [
+        "kitchen",
+        "hat",
+        "cooking",
+        "menu",
+        "restaurant"
+      ]
+    },
+    {
+      "target": "Firefighter",
+      "difficulty": "easy",
+      "forbidden": [
+        "hose",
+        "engine",
+        "brave",
+        "ladder",
+        "blaze"
+      ]
+    },
+    {
+      "target": "Police officer",
+      "difficulty": "easy",
+      "forbidden": [
+        "badge",
+        "patrol",
+        "uniform",
+        "help",
+        "station"
+      ]
+    },
+    {
+      "target": "Farmer",
+      "difficulty": "easy",
+      "forbidden": [
+        "tractor",
+        "fields",
+        "crops",
+        "barn",
+        "animals"
+      ]
+    },
+    {
+      "target": "Pilot",
+      "difficulty": "easy",
+      "forbidden": [
+        "cockpit",
+        "flying",
+        "uniform",
+        "runway",
+        "captain"
+      ]
+    },
+    {
+      "target": "Dentist",
+      "difficulty": "easy",
+      "forbidden": [
+        "chair",
+        "teeth",
+        "drill",
+        "mirror",
+        "check"
+      ]
+    },
+    {
+      "target": "Vet",
+      "difficulty": "easy",
+      "forbidden": [
+        "animals",
+        "clinic",
+        "pets",
+        "care",
+        "surgery"
+      ]
+    },
+    {
+      "target": "Postie",
+      "difficulty": "easy",
+      "forbidden": [
+        "letters",
+        "round",
+        "bag",
+        "van",
+        "delivery"
+      ]
+    },
+    {
+      "target": "Baker",
+      "difficulty": "easy",
+      "forbidden": [
+        "oven",
+        "bread",
+        "flour",
+        "early",
+        "loaves"
+      ]
+    },
+    {
+      "target": "Bus driver",
+      "difficulty": "easy",
+      "forbidden": [
+        "route",
+        "tickets",
+        "wheel",
+        "passengers",
+        "stop"
+      ]
+    },
+    {
+      "target": "Hairdresser",
+      "difficulty": "easy",
+      "forbidden": [
+        "scissors",
+        "salon",
+        "style",
+        "chair",
+        "trim"
+      ]
+    },
+    {
+      "target": "Builder",
+      "difficulty": "easy",
+      "forbidden": [
+        "bricks",
+        "hard",
+        "hat",
+        "site",
+        "cement"
+      ]
+    },
+    {
+      "target": "Artist",
+      "difficulty": "easy",
+      "forbidden": [
+        "paint",
+        "canvas",
+        "studio",
+        "brush",
+        "gallery"
+      ]
+    },
+    {
+      "target": "Singer",
+      "difficulty": "easy",
+      "forbidden": [
+        "microphone",
+        "stage",
+        "voice",
+        "song",
+        "audience"
+      ]
+    },
+    {
+      "target": "Actor",
+      "difficulty": "easy",
+      "forbidden": [
+        "stage",
+        "script",
+        "costume",
+        "role",
+        "audience"
+      ]
+    },
+    {
+      "target": "Footballer",
+      "difficulty": "easy",
+      "forbidden": [
+        "pitch",
+        "boots",
+        "goal",
+        "match",
+        "kit"
+      ]
+    },
+    {
+      "target": "Librarian",
+      "difficulty": "easy",
+      "forbidden": [
+        "books",
+        "quiet",
+        "shelves",
+        "stamp",
+        "borrow"
+      ]
+    },
+    {
+      "target": "Waiter",
+      "difficulty": "easy",
+      "forbidden": [
+        "tray",
+        "order",
+        "tips",
+        "table",
+        "menu"
+      ]
+    },
+    {
+      "target": "Mechanic",
+      "difficulty": "easy",
+      "forbidden": [
+        "garage",
+        "spanner",
+        "engine",
+        "repair",
+        "oil"
+      ]
+    },
+    {
+      "target": "Gardener",
+      "difficulty": "easy",
+      "forbidden": [
+        "plants",
+        "soil",
+        "shears",
+        "weeds",
+        "greenhouse"
+      ]
+    },
+    {
+      "target": "Photographer",
+      "difficulty": "easy",
+      "forbidden": [
+        "camera",
+        "lens",
+        "pose",
+        "flash",
+        "studio"
+      ]
+    },
+    {
+      "target": "Scientist",
+      "difficulty": "easy",
+      "forbidden": [
+        "lab",
+        "experiment",
+        "coat",
+        "discovery",
+        "research"
+      ]
+    },
+    {
+      "target": "Astronaut",
+      "difficulty": "medium",
+      "forbidden": [
+        "space",
+        "helmet",
+        "rocket",
+        "orbit",
+        "float"
+      ]
+    },
+    {
+      "target": "Archaeologist",
+      "difficulty": "medium",
+      "forbidden": [
+        "dig",
+        "ruins",
+        "ancient",
+        "brush",
+        "finds"
+      ]
+    },
+    {
+      "target": "Journalist",
+      "difficulty": "medium",
+      "forbidden": [
+        "news",
+        "interview",
+        "notebook",
+        "story",
+        "deadline"
+      ]
+    },
+    {
+      "target": "Judge",
+      "difficulty": "medium",
+      "forbidden": [
+        "court",
+        "wig",
+        "gavel",
+        "law",
+        "bench"
+      ]
+    },
+    {
+      "target": "Lawyer",
+      "difficulty": "medium",
+      "forbidden": [
+        "court",
+        "case",
+        "client",
+        "argue",
+        "brief"
+      ]
+    },
+    {
+      "target": "Architect",
+      "difficulty": "medium",
+      "forbidden": [
+        "plans",
+        "buildings",
+        "draw",
+        "design",
+        "model"
+      ]
+    },
+    {
+      "target": "Plumber",
+      "difficulty": "medium",
+      "forbidden": [
+        "pipes",
+        "leak",
+        "wrench",
+        "water",
+        "boiler"
+      ]
+    },
+    {
+      "target": "Electrician",
+      "difficulty": "medium",
+      "forbidden": [
+        "wires",
+        "sockets",
+        "fuse",
+        "sparks",
+        "toolbox"
+      ]
+    },
+    {
+      "target": "Carpenter",
+      "difficulty": "medium",
+      "forbidden": [
+        "wood",
+        "saw",
+        "nails",
+        "workshop",
+        "furniture"
+      ]
+    },
+    {
+      "target": "Tailor",
+      "difficulty": "medium",
+      "forbidden": [
+        "needle",
+        "cloth",
+        "measure",
+        "suit",
+        "stitch"
+      ]
+    },
+    {
+      "target": "Florist",
+      "difficulty": "medium",
+      "forbidden": [
+        "bouquet",
+        "blooms",
+        "shop",
+        "ribbon",
+        "arrange"
+      ]
+    },
+    {
+      "target": "Zookeeper",
+      "difficulty": "medium",
+      "forbidden": [
+        "enclosures",
+        "feeding",
+        "animals",
+        "keys",
+        "habitat"
+      ]
+    },
+    {
+      "target": "Lifeguard",
+      "difficulty": "medium",
+      "forbidden": [
+        "pool",
+        "whistle",
+        "watch",
+        "rescue",
+        "chair"
+      ]
+    },
+    {
+      "target": "Sailor",
+      "difficulty": "medium",
+      "forbidden": [
+        "ship",
+        "sea",
+        "ropes",
+        "deck",
+        "voyage"
+      ]
+    },
+    {
+      "target": "Detective",
+      "difficulty": "medium",
+      "forbidden": [
+        "clues",
+        "case",
+        "magnifier",
+        "mystery",
+        "notebook"
+      ]
+    },
+    {
+      "target": "Translator",
+      "difficulty": "medium",
+      "forbidden": [
+        "languages",
+        "words",
+        "meaning",
+        "text",
+        "fluent"
+      ]
+    },
+    {
+      "target": "Midwife",
+      "difficulty": "medium",
+      "forbidden": [
+        "newborn",
+        "baby",
+        "care",
+        "hospital",
+        "calm"
+      ]
+    },
+    {
+      "target": "Paramedic",
+      "difficulty": "medium",
+      "forbidden": [
+        "ambulance",
+        "emergency",
+        "siren",
+        "care",
+        "stretcher"
+      ]
+    },
+    {
+      "target": "Barista",
+      "difficulty": "medium",
+      "forbidden": [
+        "coffee",
+        "cup",
+        "steam",
+        "order",
+        "counter"
+      ]
+    },
+    {
+      "target": "Butcher",
+      "difficulty": "medium",
+      "forbidden": [
+        "counter",
+        "knives",
+        "apron",
+        "cuts",
+        "shop"
+      ]
+    },
+    {
+      "target": "Fishmonger",
+      "difficulty": "medium",
+      "forbidden": [
+        "counter",
+        "ice",
+        "scales",
+        "fresh",
+        "shop"
+      ]
+    },
+    {
+      "target": "Beekeeper",
+      "difficulty": "hard",
+      "forbidden": [
+        "hive",
+        "smoke",
+        "suit",
+        "honey",
+        "veil"
+      ]
+    },
+    {
+      "target": "Blacksmith",
+      "difficulty": "hard",
+      "forbidden": [
+        "anvil",
+        "hammer",
+        "forge",
+        "iron",
+        "sparks"
+      ]
+    },
+    {
+      "target": "Cartographer",
+      "difficulty": "hard",
+      "forbidden": [
+        "maps",
+        "coast",
+        "scale",
+        "draw",
+        "atlas"
+      ]
+    },
+    {
+      "target": "Lighthouse keeper",
+      "difficulty": "hard",
+      "forbidden": [
+        "lamp",
+        "coast",
+        "stairs",
+        "night",
+        "beam"
+      ]
+    },
+    {
+      "target": "Curator",
+      "difficulty": "hard",
+      "forbidden": [
+        "gallery",
+        "collection",
+        "labels",
+        "exhibit",
+        "care"
+      ]
+    },
+    {
+      "target": "Conductor",
+      "difficulty": "hard",
+      "forbidden": [
+        "baton",
+        "orchestra",
+        "score",
+        "podium",
+        "tempo"
+      ]
+    },
+    {
+      "target": "Auctioneer",
+      "difficulty": "hard",
+      "forbidden": [
+        "gavel",
+        "bids",
+        "fast",
+        "lot",
+        "crowd"
+      ]
+    },
+    {
+      "target": "Locksmith",
+      "difficulty": "hard",
+      "forbidden": [
+        "keys",
+        "bolts",
+        "tools",
+        "spare",
+        "door"
+      ]
+    },
+    {
+      "target": "Optician",
+      "difficulty": "hard",
+      "forbidden": [
+        "eyes",
+        "lenses",
+        "test",
+        "frames",
+        "chart"
+      ]
+    },
+    {
+      "target": "Ranger",
+      "difficulty": "hard",
+      "forbidden": [
+        "park",
+        "trails",
+        "wildlife",
+        "uniform",
+        "patrol"
+      ]
+    }
+  ]
+}

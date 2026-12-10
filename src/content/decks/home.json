@@ -1,0 +1,611 @@
+{
+  "id": "home",
+  "name": "At Home",
+  "cards": [
+    {
+      "target": "Sofa",
+      "difficulty": "easy",
+      "forbidden": [
+        "cushions",
+        "sit",
+        "lounge",
+        "soft",
+        "living"
+      ]
+    },
+    {
+      "target": "Bed",
+      "difficulty": "easy",
+      "forbidden": [
+        "pillow",
+        "duvet",
+        "sleep",
+        "mattress",
+        "sheets"
+      ]
+    },
+    {
+      "target": "Table",
+      "difficulty": "easy",
+      "forbidden": [
+        "legs",
+        "meals",
+        "wood",
+        "flat",
+        "chairs"
+      ]
+    },
+    {
+      "target": "Chair",
+      "difficulty": "easy",
+      "forbidden": [
+        "sit",
+        "legs",
+        "back",
+        "wooden",
+        "kitchen"
+      ]
+    },
+    {
+      "target": "Fridge",
+      "difficulty": "easy",
+      "forbidden": [
+        "cold",
+        "food",
+        "door",
+        "light",
+        "milk"
+      ]
+    },
+    {
+      "target": "Oven",
+      "difficulty": "easy",
+      "forbidden": [
+        "bake",
+        "hot",
+        "door",
+        "racks",
+        "roast"
+      ]
+    },
+    {
+      "target": "Sink",
+      "difficulty": "easy",
+      "forbidden": [
+        "taps",
+        "washing",
+        "basin",
+        "plug",
+        "dishes"
+      ]
+    },
+    {
+      "target": "Bath",
+      "difficulty": "easy",
+      "forbidden": [
+        "bubbles",
+        "towel",
+        "water",
+        "soak",
+        "tub"
+      ]
+    },
+    {
+      "target": "Shower",
+      "difficulty": "easy",
+      "forbidden": [
+        "water",
+        "curtain",
+        "soap",
+        "hot",
+        "cubicle"
+      ]
+    },
+    {
+      "target": "Toilet",
+      "difficulty": "easy",
+      "forbidden": [
+        "flush",
+        "seat",
+        "roll",
+        "bathroom",
+        "lid"
+      ]
+    },
+    {
+      "target": "Window",
+      "difficulty": "easy",
+      "forbidden": [
+        "glass",
+        "curtains",
+        "view",
+        "sill",
+        "open"
+      ]
+    },
+    {
+      "target": "Door",
+      "difficulty": "easy",
+      "forbidden": [
+        "handle",
+        "hinge",
+        "knock",
+        "frame",
+        "lock"
+      ]
+    },
+    {
+      "target": "Stairs",
+      "difficulty": "easy",
+      "forbidden": [
+        "steps",
+        "banister",
+        "climb",
+        "landing",
+        "up"
+      ]
+    },
+    {
+      "target": "Cupboard",
+      "difficulty": "easy",
+      "forbidden": [
+        "shelves",
+        "doors",
+        "storage",
+        "kitchen",
+        "mugs"
+      ]
+    },
+    {
+      "target": "Wardrobe",
+      "difficulty": "easy",
+      "forbidden": [
+        "hangers",
+        "clothes",
+        "doors",
+        "bedroom",
+        "rail"
+      ]
+    },
+    {
+      "target": "Lamp",
+      "difficulty": "easy",
+      "forbidden": [
+        "shade",
+        "bulb",
+        "light",
+        "switch",
+        "corner"
+      ]
+    },
+    {
+      "target": "Carpet",
+      "difficulty": "easy",
+      "forbidden": [
+        "floor",
+        "soft",
+        "vacuum",
+        "pile",
+        "rug"
+      ]
+    },
+    {
+      "target": "Curtains",
+      "difficulty": "easy",
+      "forbidden": [
+        "window",
+        "draw",
+        "fabric",
+        "rails",
+        "light"
+      ]
+    },
+    {
+      "target": "Pillow",
+      "difficulty": "easy",
+      "forbidden": [
+        "soft",
+        "sleep",
+        "case",
+        "head",
+        "fluffy"
+      ]
+    },
+    {
+      "target": "Blanket",
+      "difficulty": "easy",
+      "forbidden": [
+        "warm",
+        "wool",
+        "fold",
+        "cosy",
+        "sofa"
+      ]
+    },
+    {
+      "target": "Mug",
+      "difficulty": "easy",
+      "forbidden": [
+        "tea",
+        "handle",
+        "hot",
+        "ceramic",
+        "sip"
+      ]
+    },
+    {
+      "target": "Plate",
+      "difficulty": "easy",
+      "forbidden": [
+        "dinner",
+        "round",
+        "food",
+        "wash",
+        "china"
+      ]
+    },
+    {
+      "target": "Fork",
+      "difficulty": "easy",
+      "forbidden": [
+        "prongs",
+        "eat",
+        "metal",
+        "dinner",
+        "salad"
+      ]
+    },
+    {
+      "target": "Spoon",
+      "difficulty": "easy",
+      "forbidden": [
+        "bowl",
+        "soup",
+        "stir",
+        "metal",
+        "tea"
+      ]
+    },
+    {
+      "target": "Knife",
+      "difficulty": "easy",
+      "forbidden": [
+        "blade",
+        "cut",
+        "sharp",
+        "spread",
+        "kitchen"
+      ]
+    },
+    {
+      "target": "Doorbell",
+      "difficulty": "medium",
+      "forbidden": [
+        "chime",
+        "press",
+        "visitor",
+        "front",
+        "button"
+      ]
+    },
+    {
+      "target": "Toaster",
+      "difficulty": "medium",
+      "forbidden": [
+        "bread",
+        "pop",
+        "slots",
+        "crumbs",
+        "brown"
+      ]
+    },
+    {
+      "target": "Microwave",
+      "difficulty": "medium",
+      "forbidden": [
+        "beeps",
+        "turntable",
+        "heat",
+        "minutes",
+        "door"
+      ]
+    },
+    {
+      "target": "Dishwasher",
+      "difficulty": "medium",
+      "forbidden": [
+        "racks",
+        "cycle",
+        "tablets",
+        "dirty",
+        "hum"
+      ]
+    },
+    {
+      "target": "Washing machine",
+      "difficulty": "medium",
+      "forbidden": [
+        "drum",
+        "spin",
+        "soap",
+        "clothes",
+        "cycle"
+      ]
+    },
+    {
+      "target": "Vacuum cleaner",
+      "difficulty": "medium",
+      "forbidden": [
+        "hose",
+        "dust",
+        "noise",
+        "carpet",
+        "bag"
+      ]
+    },
+    {
+      "target": "Ironing board",
+      "difficulty": "medium",
+      "forbidden": [
+        "cover",
+        "legs",
+        "fold",
+        "crease",
+        "steam"
+      ]
+    },
+    {
+      "target": "Clothes horse",
+      "difficulty": "medium",
+      "forbidden": [
+        "drying",
+        "rungs",
+        "laundry",
+        "airer",
+        "fold"
+      ]
+    },
+    {
+      "target": "Dustbin",
+      "difficulty": "medium",
+      "forbidden": [
+        "lid",
+        "rubbish",
+        "kitchen",
+        "liner",
+        "outside"
+      ]
+    },
+    {
+      "target": "Recycling bin",
+      "difficulty": "medium",
+      "forbidden": [
+        "paper",
+        "glass",
+        "sort",
+        "lid",
+        "weekly"
+      ]
+    },
+    {
+      "target": "Doormat",
+      "difficulty": "medium",
+      "forbidden": [
+        "shoes",
+        "welcome",
+        "wipe",
+        "mud",
+        "step"
+      ]
+    },
+    {
+      "target": "Coat hook",
+      "difficulty": "medium",
+      "forbidden": [
+        "hallway",
+        "hang",
+        "jackets",
+        "wall",
+        "row"
+      ]
+    },
+    {
+      "target": "Bookshelf",
+      "difficulty": "medium",
+      "forbidden": [
+        "novels",
+        "rows",
+        "wood",
+        "dust",
+        "living"
+      ]
+    },
+    {
+      "target": "Coffee table",
+      "difficulty": "medium",
+      "forbidden": [
+        "magazines",
+        "low",
+        "remote",
+        "centre",
+        "lounge"
+      ]
+    },
+    {
+      "target": "Bedside table",
+      "difficulty": "medium",
+      "forbidden": [
+        "lamp",
+        "clock",
+        "drawer",
+        "night",
+        "alarm"
+      ]
+    },
+    {
+      "target": "Chest of drawers",
+      "difficulty": "medium",
+      "forbidden": [
+        "socks",
+        "handles",
+        "bedroom",
+        "fold",
+        "wood"
+      ]
+    },
+    {
+      "target": "Bunk beds",
+      "difficulty": "medium",
+      "forbidden": [
+        "ladder",
+        "children",
+        "sleep",
+        "top",
+        "bottom"
+      ]
+    },
+    {
+      "target": "Cot",
+      "difficulty": "medium",
+      "forbidden": [
+        "baby",
+        "bars",
+        "mobile",
+        "blanket",
+        "nursery"
+      ]
+    },
+    {
+      "target": "High chair",
+      "difficulty": "medium",
+      "forbidden": [
+        "tray",
+        "baby",
+        "straps",
+        "meals",
+        "kitchen"
+      ]
+    },
+    {
+      "target": "Radiator",
+      "difficulty": "medium",
+      "forbidden": [
+        "heat",
+        "pipes",
+        "wall",
+        "warm",
+        "valve"
+      ]
+    },
+    {
+      "target": "Airing cupboard",
+      "difficulty": "hard",
+      "forbidden": [
+        "boiler",
+        "towels",
+        "hot",
+        "shelves",
+        "tank"
+      ]
+    },
+    {
+      "target": "Loft hatch",
+      "difficulty": "hard",
+      "forbidden": [
+        "ladder",
+        "attic",
+        "storage",
+        "ceiling",
+        "pull"
+      ]
+    },
+    {
+      "target": "Letterbox",
+      "difficulty": "hard",
+      "forbidden": [
+        "flap",
+        "post",
+        "front",
+        "spring",
+        "hall"
+      ]
+    },
+    {
+      "target": "Banister",
+      "difficulty": "hard",
+      "forbidden": [
+        "rail",
+        "stairs",
+        "wood",
+        "slide",
+        "polish"
+      ]
+    },
+    {
+      "target": "Skirting board",
+      "difficulty": "hard",
+      "forbidden": [
+        "wall",
+        "floor",
+        "paint",
+        "wood",
+        "edge"
+      ]
+    },
+    {
+      "target": "Windowsill",
+      "difficulty": "hard",
+      "forbidden": [
+        "plants",
+        "dust",
+        "ledge",
+        "sun",
+        "sit"
+      ]
+    },
+    {
+      "target": "Serving spoon",
+      "difficulty": "hard",
+      "forbidden": [
+        "ladle",
+        "gravy",
+        "bowl",
+        "large",
+        "dinner"
+      ]
+    },
+    {
+      "target": "Cafetiere",
+      "difficulty": "hard",
+      "forbidden": [
+        "plunger",
+        "coffee",
+        "glass",
+        "grounds",
+        "press"
+      ]
+    },
+    {
+      "target": "Chopping board",
+      "difficulty": "hard",
+      "forbidden": [
+        "knife",
+        "vegetables",
+        "wood",
+        "scratches",
+        "prep"
+      ]
+    },
+    {
+      "target": "Tea towel",
+      "difficulty": "hard",
+      "forbidden": [
+        "drying",
+        "dishes",
+        "hook",
+        "cotton",
+        "kitchen"
+      ]
+    }
+  ]
+}

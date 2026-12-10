@@ -1,0 +1,611 @@
+{
+  "id": "animals",
+  "name": "Animals",
+  "cards": [
+    {
+      "target": "Dog",
+      "difficulty": "easy",
+      "forbidden": [
+        "bark",
+        "lead",
+        "paw",
+        "fetch",
+        "kennel"
+      ]
+    },
+    {
+      "target": "Cat",
+      "difficulty": "easy",
+      "forbidden": [
+        "meow",
+        "whiskers",
+        "purr",
+        "lap",
+        "yarn"
+      ]
+    },
+    {
+      "target": "Horse",
+      "difficulty": "easy",
+      "forbidden": [
+        "mane",
+        "gallop",
+        "saddle",
+        "stable",
+        "neigh"
+      ]
+    },
+    {
+      "target": "Cow",
+      "difficulty": "easy",
+      "forbidden": [
+        "moo",
+        "milk",
+        "field",
+        "herd",
+        "udder"
+      ]
+    },
+    {
+      "target": "Sheep",
+      "difficulty": "easy",
+      "forbidden": [
+        "wool",
+        "baa",
+        "flock",
+        "lamb",
+        "shear"
+      ]
+    },
+    {
+      "target": "Pig",
+      "difficulty": "easy",
+      "forbidden": [
+        "oink",
+        "mud",
+        "snout",
+        "sty",
+        "trotters"
+      ]
+    },
+    {
+      "target": "Duck",
+      "difficulty": "easy",
+      "forbidden": [
+        "quack",
+        "pond",
+        "bill",
+        "feathers",
+        "waddle"
+      ]
+    },
+    {
+      "target": "Chicken",
+      "difficulty": "easy",
+      "forbidden": [
+        "cluck",
+        "coop",
+        "beak",
+        "eggs",
+        "peck"
+      ]
+    },
+    {
+      "target": "Rabbit",
+      "difficulty": "easy",
+      "forbidden": [
+        "hop",
+        "burrow",
+        "ears",
+        "carrot",
+        "fluffy"
+      ]
+    },
+    {
+      "target": "Mouse",
+      "difficulty": "easy",
+      "forbidden": [
+        "squeak",
+        "cheese",
+        "tail",
+        "tiny",
+        "hole"
+      ]
+    },
+    {
+      "target": "Lion",
+      "difficulty": "easy",
+      "forbidden": [
+        "mane",
+        "roar",
+        "pride",
+        "savanna",
+        "cub"
+      ]
+    },
+    {
+      "target": "Elephant",
+      "difficulty": "easy",
+      "forbidden": [
+        "trunk",
+        "tusks",
+        "huge",
+        "herd",
+        "memory"
+      ]
+    },
+    {
+      "target": "Monkey",
+      "difficulty": "easy",
+      "forbidden": [
+        "banana",
+        "swing",
+        "tail",
+        "primate",
+        "cheeky"
+      ]
+    },
+    {
+      "target": "Tiger",
+      "difficulty": "easy",
+      "forbidden": [
+        "stripes",
+        "roar",
+        "jungle",
+        "pounce",
+        "orange"
+      ]
+    },
+    {
+      "target": "Bear",
+      "difficulty": "easy",
+      "forbidden": [
+        "hibernate",
+        "honey",
+        "claws",
+        "cave",
+        "growl"
+      ]
+    },
+    {
+      "target": "Fish",
+      "difficulty": "easy",
+      "forbidden": [
+        "scales",
+        "gills",
+        "swim",
+        "fins",
+        "water"
+      ]
+    },
+    {
+      "target": "Frog",
+      "difficulty": "easy",
+      "forbidden": [
+        "croak",
+        "lily",
+        "hop",
+        "pond",
+        "tongue"
+      ]
+    },
+    {
+      "target": "Snake",
+      "difficulty": "easy",
+      "forbidden": [
+        "slither",
+        "hiss",
+        "scales",
+        "forked",
+        "coil"
+      ]
+    },
+    {
+      "target": "Spider",
+      "difficulty": "easy",
+      "forbidden": [
+        "web",
+        "eight",
+        "legs",
+        "spin",
+        "crawl"
+      ]
+    },
+    {
+      "target": "Bee",
+      "difficulty": "easy",
+      "forbidden": [
+        "honey",
+        "buzz",
+        "hive",
+        "sting",
+        "pollen"
+      ]
+    },
+    {
+      "target": "Butterfly",
+      "difficulty": "easy",
+      "forbidden": [
+        "wings",
+        "cocoon",
+        "flutter",
+        "colourful",
+        "flower"
+      ]
+    },
+    {
+      "target": "Bird",
+      "difficulty": "easy",
+      "forbidden": [
+        "beak",
+        "nest",
+        "tweet",
+        "feathers",
+        "fly"
+      ]
+    },
+    {
+      "target": "Penguin",
+      "difficulty": "easy",
+      "forbidden": [
+        "waddle",
+        "ice",
+        "tuxedo",
+        "slide",
+        "colony"
+      ]
+    },
+    {
+      "target": "Giraffe",
+      "difficulty": "easy",
+      "forbidden": [
+        "neck",
+        "spots",
+        "tall",
+        "leaves",
+        "savanna"
+      ]
+    },
+    {
+      "target": "Zebra",
+      "difficulty": "easy",
+      "forbidden": [
+        "stripes",
+        "herd",
+        "mane",
+        "gallop",
+        "plains"
+      ]
+    },
+    {
+      "target": "Owl",
+      "difficulty": "medium",
+      "forbidden": [
+        "hoot",
+        "nocturnal",
+        "wise",
+        "talons",
+        "swoop"
+      ]
+    },
+    {
+      "target": "Fox",
+      "difficulty": "medium",
+      "forbidden": [
+        "cunning",
+        "bushy",
+        "den",
+        "vixen",
+        "prowl"
+      ]
+    },
+    {
+      "target": "Wolf",
+      "difficulty": "medium",
+      "forbidden": [
+        "howl",
+        "pack",
+        "moon",
+        "grey",
+        "prowl"
+      ]
+    },
+    {
+      "target": "Deer",
+      "difficulty": "medium",
+      "forbidden": [
+        "antlers",
+        "fawn",
+        "forest",
+        "leap",
+        "doe"
+      ]
+    },
+    {
+      "target": "Squirrel",
+      "difficulty": "medium",
+      "forbidden": [
+        "acorn",
+        "bushy",
+        "climb",
+        "nuts",
+        "tail"
+      ]
+    },
+    {
+      "target": "Hedgehog",
+      "difficulty": "medium",
+      "forbidden": [
+        "spines",
+        "curl",
+        "garden",
+        "snuffle",
+        "nocturnal"
+      ]
+    },
+    {
+      "target": "Badger",
+      "difficulty": "medium",
+      "forbidden": [
+        "sett",
+        "stripes",
+        "nocturnal",
+        "digger",
+        "woodland"
+      ]
+    },
+    {
+      "target": "Otter",
+      "difficulty": "medium",
+      "forbidden": [
+        "river",
+        "playful",
+        "fish",
+        "whiskers",
+        "slide"
+      ]
+    },
+    {
+      "target": "Seal",
+      "difficulty": "medium",
+      "forbidden": [
+        "flippers",
+        "bark",
+        "rocks",
+        "pup",
+        "ocean"
+      ]
+    },
+    {
+      "target": "Whale",
+      "difficulty": "medium",
+      "forbidden": [
+        "spout",
+        "ocean",
+        "huge",
+        "song",
+        "blowhole"
+      ]
+    },
+    {
+      "target": "Dolphin",
+      "difficulty": "medium",
+      "forbidden": [
+        "click",
+        "leap",
+        "clever",
+        "pod",
+        "ocean"
+      ]
+    },
+    {
+      "target": "Shark",
+      "difficulty": "medium",
+      "forbidden": [
+        "fin",
+        "teeth",
+        "ocean",
+        "predator",
+        "swim"
+      ]
+    },
+    {
+      "target": "Crab",
+      "difficulty": "medium",
+      "forbidden": [
+        "claws",
+        "sideways",
+        "shell",
+        "beach",
+        "pinch"
+      ]
+    },
+    {
+      "target": "Octopus",
+      "difficulty": "medium",
+      "forbidden": [
+        "tentacles",
+        "ink",
+        "eight",
+        "suckers",
+        "clever"
+      ]
+    },
+    {
+      "target": "Jellyfish",
+      "difficulty": "medium",
+      "forbidden": [
+        "sting",
+        "transparent",
+        "drift",
+        "tentacles",
+        "ocean"
+      ]
+    },
+    {
+      "target": "Parrot",
+      "difficulty": "medium",
+      "forbidden": [
+        "talk",
+        "colourful",
+        "beak",
+        "perch",
+        "tropical"
+      ]
+    },
+    {
+      "target": "Eagle",
+      "difficulty": "medium",
+      "forbidden": [
+        "soar",
+        "talons",
+        "beak",
+        "nest",
+        "keen"
+      ]
+    },
+    {
+      "target": "Swan",
+      "difficulty": "medium",
+      "forbidden": [
+        "graceful",
+        "white",
+        "lake",
+        "neck",
+        "cygnet"
+      ]
+    },
+    {
+      "target": "Peacock",
+      "difficulty": "medium",
+      "forbidden": [
+        "fan",
+        "feathers",
+        "display",
+        "blue",
+        "strut"
+      ]
+    },
+    {
+      "target": "Koala",
+      "difficulty": "medium",
+      "forbidden": [
+        "eucalyptus",
+        "pouch",
+        "sleepy",
+        "climb",
+        "Australia"
+      ]
+    },
+    {
+      "target": "Crocodile",
+      "difficulty": "hard",
+      "forbidden": [
+        "snap",
+        "river",
+        "armour",
+        "jaws",
+        "bask"
+      ]
+    },
+    {
+      "target": "Chameleon",
+      "difficulty": "hard",
+      "forbidden": [
+        "colour",
+        "tongue",
+        "eyes",
+        "branch",
+        "slow"
+      ]
+    },
+    {
+      "target": "Platypus",
+      "difficulty": "hard",
+      "forbidden": [
+        "bill",
+        "Australia",
+        "egg",
+        "river",
+        "odd"
+      ]
+    },
+    {
+      "target": "Armadillo",
+      "difficulty": "hard",
+      "forbidden": [
+        "armour",
+        "roll",
+        "claws",
+        "dig",
+        "shell"
+      ]
+    },
+    {
+      "target": "Flamingo",
+      "difficulty": "hard",
+      "forbidden": [
+        "pink",
+        "one",
+        "leg",
+        "bend",
+        "flock"
+      ]
+    },
+    {
+      "target": "Puffin",
+      "difficulty": "hard",
+      "forbidden": [
+        "beak",
+        "cliff",
+        "colourful",
+        "burrow",
+        "seabird"
+      ]
+    },
+    {
+      "target": "Narwhal",
+      "difficulty": "hard",
+      "forbidden": [
+        "tusk",
+        "arctic",
+        "whale",
+        "spiral",
+        "ocean"
+      ]
+    },
+    {
+      "target": "Axolotl",
+      "difficulty": "hard",
+      "forbidden": [
+        "gills",
+        "smile",
+        "water",
+        "regrow",
+        "pink"
+      ]
+    },
+    {
+      "target": "Capybara",
+      "difficulty": "hard",
+      "forbidden": [
+        "chill",
+        "rodent",
+        "water",
+        "large",
+        "calm"
+      ]
+    },
+    {
+      "target": "Meerkat",
+      "difficulty": "hard",
+      "forbidden": [
+        "lookout",
+        "burrow",
+        "stand",
+        "group",
+        "desert"
+      ]
+    }
+  ]
+}

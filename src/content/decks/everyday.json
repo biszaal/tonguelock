@@ -1,0 +1,611 @@
+{
+  "id": "everyday",
+  "name": "Everyday Things",
+  "cards": [
+    {
+      "target": "Kettle",
+      "difficulty": "easy",
+      "forbidden": [
+        "boil",
+        "tea",
+        "spout",
+        "whistle",
+        "hob"
+      ]
+    },
+    {
+      "target": "Umbrella",
+      "difficulty": "easy",
+      "forbidden": [
+        "rain",
+        "canopy",
+        "handle",
+        "wet",
+        "shelter"
+      ]
+    },
+    {
+      "target": "Toothbrush",
+      "difficulty": "easy",
+      "forbidden": [
+        "bristles",
+        "paste",
+        "mint",
+        "enamel",
+        "bathroom"
+      ]
+    },
+    {
+      "target": "Keys",
+      "difficulty": "easy",
+      "forbidden": [
+        "lock",
+        "metal",
+        "pocket",
+        "door",
+        "jingle"
+      ]
+    },
+    {
+      "target": "Wallet",
+      "difficulty": "easy",
+      "forbidden": [
+        "leather",
+        "coins",
+        "notes",
+        "purse",
+        "cards"
+      ]
+    },
+    {
+      "target": "Glasses",
+      "difficulty": "easy",
+      "forbidden": [
+        "lenses",
+        "frame",
+        "sight",
+        "eyes",
+        "nose"
+      ]
+    },
+    {
+      "target": "Backpack",
+      "difficulty": "easy",
+      "forbidden": [
+        "straps",
+        "zip",
+        "school",
+        "shoulders",
+        "books"
+      ]
+    },
+    {
+      "target": "Bicycle",
+      "difficulty": "easy",
+      "forbidden": [
+        "pedals",
+        "chain",
+        "saddle",
+        "wheels",
+        "bell"
+      ]
+    },
+    {
+      "target": "Candle",
+      "difficulty": "easy",
+      "forbidden": [
+        "wax",
+        "wick",
+        "flame",
+        "scent",
+        "melt"
+      ]
+    },
+    {
+      "target": "Mirror",
+      "difficulty": "easy",
+      "forbidden": [
+        "reflection",
+        "glass",
+        "face",
+        "silver",
+        "wall"
+      ]
+    },
+    {
+      "target": "Scissors",
+      "difficulty": "easy",
+      "forbidden": [
+        "blades",
+        "snip",
+        "paper",
+        "sharp",
+        "cut"
+      ]
+    },
+    {
+      "target": "Envelope",
+      "difficulty": "easy",
+      "forbidden": [
+        "letter",
+        "stamp",
+        "seal",
+        "flap",
+        "post"
+      ]
+    },
+    {
+      "target": "Battery",
+      "difficulty": "easy",
+      "forbidden": [
+        "charge",
+        "volts",
+        "cell",
+        "remote",
+        "power"
+      ]
+    },
+    {
+      "target": "Pencil",
+      "difficulty": "easy",
+      "forbidden": [
+        "graphite",
+        "sharpen",
+        "wood",
+        "eraser",
+        "write"
+      ]
+    },
+    {
+      "target": "Notebook",
+      "difficulty": "easy",
+      "forbidden": [
+        "pages",
+        "lines",
+        "jot",
+        "cover",
+        "school"
+      ]
+    },
+    {
+      "target": "Ladder",
+      "difficulty": "easy",
+      "forbidden": [
+        "rungs",
+        "climb",
+        "steps",
+        "tall",
+        "reach"
+      ]
+    },
+    {
+      "target": "Bucket",
+      "difficulty": "easy",
+      "forbidden": [
+        "pail",
+        "handle",
+        "mop",
+        "plastic",
+        "fill"
+      ]
+    },
+    {
+      "target": "Sponge",
+      "difficulty": "easy",
+      "forbidden": [
+        "soak",
+        "foam",
+        "holes",
+        "kitchen",
+        "wipe"
+      ]
+    },
+    {
+      "target": "Soap",
+      "difficulty": "easy",
+      "forbidden": [
+        "lather",
+        "bubbles",
+        "bar",
+        "hands",
+        "scent"
+      ]
+    },
+    {
+      "target": "Towel",
+      "difficulty": "easy",
+      "forbidden": [
+        "cotton",
+        "dry",
+        "bath",
+        "hang",
+        "soft"
+      ]
+    },
+    {
+      "target": "Comb",
+      "difficulty": "easy",
+      "forbidden": [
+        "hair",
+        "teeth",
+        "tangle",
+        "parting",
+        "brush"
+      ]
+    },
+    {
+      "target": "Torch",
+      "difficulty": "easy",
+      "forbidden": [
+        "beam",
+        "batteries",
+        "dark",
+        "handheld",
+        "night"
+      ]
+    },
+    {
+      "target": "Clock",
+      "difficulty": "easy",
+      "forbidden": [
+        "hands",
+        "tick",
+        "numbers",
+        "time",
+        "wall"
+      ]
+    },
+    {
+      "target": "Calendar",
+      "difficulty": "easy",
+      "forbidden": [
+        "month",
+        "date",
+        "year",
+        "squares",
+        "days"
+      ]
+    },
+    {
+      "target": "Ruler",
+      "difficulty": "easy",
+      "forbidden": [
+        "centimetres",
+        "straight",
+        "measure",
+        "length",
+        "line"
+      ]
+    },
+    {
+      "target": "Suitcase",
+      "difficulty": "medium",
+      "forbidden": [
+        "luggage",
+        "pack",
+        "holiday",
+        "handle",
+        "clothes"
+      ]
+    },
+    {
+      "target": "Passport",
+      "difficulty": "medium",
+      "forbidden": [
+        "border",
+        "photo",
+        "travel",
+        "stamp",
+        "booklet"
+      ]
+    },
+    {
+      "target": "Map",
+      "difficulty": "medium",
+      "forbidden": [
+        "route",
+        "folded",
+        "north",
+        "roads",
+        "paper"
+      ]
+    },
+    {
+      "target": "Compass",
+      "difficulty": "medium",
+      "forbidden": [
+        "needle",
+        "magnetic",
+        "north",
+        "hike",
+        "direction"
+      ]
+    },
+    {
+      "target": "Coin",
+      "difficulty": "medium",
+      "forbidden": [
+        "metal",
+        "round",
+        "change",
+        "currency",
+        "mint"
+      ]
+    },
+    {
+      "target": "Receipt",
+      "difficulty": "medium",
+      "forbidden": [
+        "till",
+        "shop",
+        "paper",
+        "total",
+        "proof"
+      ]
+    },
+    {
+      "target": "Shopping bag",
+      "difficulty": "medium",
+      "forbidden": [
+        "handles",
+        "checkout",
+        "plastic",
+        "carry",
+        "groceries"
+      ]
+    },
+    {
+      "target": "Trolley",
+      "difficulty": "medium",
+      "forbidden": [
+        "wheels",
+        "supermarket",
+        "push",
+        "metal",
+        "basket"
+      ]
+    },
+    {
+      "target": "Balloon",
+      "difficulty": "medium",
+      "forbidden": [
+        "helium",
+        "party",
+        "string",
+        "float",
+        "pop"
+      ]
+    },
+    {
+      "target": "Photograph",
+      "difficulty": "medium",
+      "forbidden": [
+        "camera",
+        "frame",
+        "memory",
+        "print",
+        "smile"
+      ]
+    },
+    {
+      "target": "Keyring",
+      "difficulty": "medium",
+      "forbidden": [
+        "fob",
+        "metal",
+        "jangle",
+        "bunch",
+        "clip"
+      ]
+    },
+    {
+      "target": "Watch",
+      "difficulty": "medium",
+      "forbidden": [
+        "strap",
+        "ticks",
+        "wrist",
+        "face",
+        "timepiece"
+      ]
+    },
+    {
+      "target": "Lightbulb",
+      "difficulty": "medium",
+      "forbidden": [
+        "filament",
+        "glow",
+        "screw",
+        "bright",
+        "lamp"
+      ]
+    },
+    {
+      "target": "Plug",
+      "difficulty": "medium",
+      "forbidden": [
+        "socket",
+        "pins",
+        "electric",
+        "wall",
+        "adaptor"
+      ]
+    },
+    {
+      "target": "Remote control",
+      "difficulty": "medium",
+      "forbidden": [
+        "buttons",
+        "telly",
+        "batteries",
+        "channel",
+        "click"
+      ]
+    },
+    {
+      "target": "Newspaper",
+      "difficulty": "medium",
+      "forbidden": [
+        "headlines",
+        "print",
+        "daily",
+        "pages",
+        "ink"
+      ]
+    },
+    {
+      "target": "Magazine",
+      "difficulty": "medium",
+      "forbidden": [
+        "glossy",
+        "articles",
+        "cover",
+        "pages",
+        "issue"
+      ]
+    },
+    {
+      "target": "Stapler",
+      "difficulty": "medium",
+      "forbidden": [
+        "staples",
+        "papers",
+        "click",
+        "office",
+        "metal"
+      ]
+    },
+    {
+      "target": "Sticky tape",
+      "difficulty": "medium",
+      "forbidden": [
+        "clear",
+        "roll",
+        "adhesive",
+        "parcel",
+        "dispenser"
+      ]
+    },
+    {
+      "target": "Drawing pin",
+      "difficulty": "medium",
+      "forbidden": [
+        "noticeboard",
+        "sharp",
+        "point",
+        "cork",
+        "press"
+      ]
+    },
+    {
+      "target": "Elastic band",
+      "difficulty": "hard",
+      "forbidden": [
+        "stretch",
+        "snap",
+        "loop",
+        "bundle",
+        "office"
+      ]
+    },
+    {
+      "target": "Paperclip",
+      "difficulty": "hard",
+      "forbidden": [
+        "wire",
+        "bend",
+        "pages",
+        "silver",
+        "hold"
+      ]
+    },
+    {
+      "target": "Highlighter",
+      "difficulty": "hard",
+      "forbidden": [
+        "neon",
+        "mark",
+        "yellow",
+        "pen",
+        "study"
+      ]
+    },
+    {
+      "target": "Glue stick",
+      "difficulty": "hard",
+      "forbidden": [
+        "sticky",
+        "cap",
+        "craft",
+        "paper",
+        "twist"
+      ]
+    },
+    {
+      "target": "Chalk",
+      "difficulty": "hard",
+      "forbidden": [
+        "blackboard",
+        "dust",
+        "white",
+        "write",
+        "squeak"
+      ]
+    },
+    {
+      "target": "Padlock",
+      "difficulty": "hard",
+      "forbidden": [
+        "shackle",
+        "combination",
+        "locker",
+        "steel",
+        "secure"
+      ]
+    },
+    {
+      "target": "Vacuum flask",
+      "difficulty": "hard",
+      "forbidden": [
+        "hot",
+        "lid",
+        "picnic",
+        "steel",
+        "drink"
+      ]
+    },
+    {
+      "target": "Anorak",
+      "difficulty": "hard",
+      "forbidden": [
+        "hood",
+        "waterproof",
+        "zip",
+        "pockets",
+        "rain"
+      ]
+    },
+    {
+      "target": "Wellington boots",
+      "difficulty": "hard",
+      "forbidden": [
+        "mud",
+        "waterproof",
+        "farm",
+        "rain",
+        "puddle"
+      ]
+    },
+    {
+      "target": "Spectacles",
+      "difficulty": "hard",
+      "forbidden": [
+        "lenses",
+        "frame",
+        "eyes",
+        "case",
+        "optician"
+      ]
+    }
+  ]
+}
