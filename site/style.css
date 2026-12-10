@@ -1,0 +1,75 @@
+:root {
+  --ground: #1a1423;
+  --card: #f6f0e4;
+  --card-ink: #1c1424;
+  --muted-ink: #6e6278;
+  --accent: #ff5a36;
+  --line: #e6dccb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--card-ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+main {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 2rem 1.5rem;
+  background: var(--card);
+  border-radius: 20px;
+}
+
+@media (max-width: 44rem) {
+  main {
+    margin: 0;
+    border-radius: 0;
+    min-height: 100vh;
+  }
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.lede {
+  margin-top: 0;
+  color: var(--muted-ink);
+}
+
+a {
+  color: var(--card-ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+nav {
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+nav a {
+  margin-right: 1rem;
+}
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted-ink);
+  font-size: 0.9rem;
+}

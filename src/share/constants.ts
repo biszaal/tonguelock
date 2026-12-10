@@ -3,5 +3,5 @@ export const STORE_LINK = 'https://biszaal.tech/tonguelock';
 
 export const STORE_LINK_LABEL = 'biszaal.tech/tonguelock';
 
-/** Empty until a hosted privacy page exists. The settings screen explains that. */
-export const PRIVACY_POLICY_URL = '';
+/** Hosted on GitHub Pages from site/ by .github/workflows/pages.yml. */
+export const PRIVACY_POLICY_URL = 'https://biszaal.github.io/tonguelock/privacy.html';

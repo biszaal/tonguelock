@@ -1,4 +1,5 @@
 import Constants from 'expo-constants';
+import * as Linking from 'expo-linking';
 import { router } from 'expo-router';
 
 import { useGame } from '@/session/GameSession';
@@ -31,7 +32,7 @@ export default function SettingsScreen() {
       />
       <Muted>Privacy</Muted>
       <Body>There is no account. Team names stay on this phone. The game works with no network.</Body>
-      {PRIVACY_POLICY_URL ? <Body>{PRIVACY_POLICY_URL}</Body> : <Muted>A privacy page will be added before the stores.</Muted>}
+      <Button label="Privacy policy" tone="quiet" onPress={() => Linking.openURL(PRIVACY_POLICY_URL)} />
       <Muted>Version {version}</Muted>
     </Screen>
   );
