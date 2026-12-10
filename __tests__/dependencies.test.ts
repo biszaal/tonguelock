@@ -3,6 +3,7 @@ import { join } from 'node:path';
 
 import { findBannedCopy } from '../scripts/check-copy';
 import { findBannedDependencies } from '../scripts/check-dependencies';
+import { PRIVACY_POLICY_URL } from '../src/share/constants';
 
 const root = join(__dirname, '..');
 
@@ -60,9 +61,9 @@ describe('package policy', () => {
     const short = section(listing, 'Short description');
     expect(subtitle.length).toBeLessThanOrEqual(30);
     expect(short.length).toBeLessThanOrEqual(80);
-    expect(listing).toContain('Privacy policy URL: TODO (Bishal)');
-    expect(listing).toContain('Support URL: TODO');
-    expect(listing).toContain('Marketing URL: TODO');
+    expect(listing).toContain(`Privacy policy URL: ${PRIVACY_POLICY_URL}`);
+    expect(listing).toContain('Support URL: https://biszaal.github.io/tonguelock/support.html');
+    expect(listing).toContain('Marketing URL: https://biszaal.github.io/tonguelock/');
   });
 });
 

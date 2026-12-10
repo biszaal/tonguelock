@@ -4,7 +4,7 @@ import { join } from 'node:path';
 /** Trademarked or overcrowded names that must not ship in the product copy. */
 const BANNED = [/taboo/i, /heads[\s-]?up/i, /charades/i];
 
-const ROOTS = ['app', 'src/ui', 'src/share', 'src/session', 'src/content'];
+const ROOTS = ['app', 'src/ui', 'src/share', 'src/session', 'src/content', 'site'];
 
 export function findBannedCopy(rootDir: string): string[] {
   const files = [
@@ -45,6 +45,6 @@ function collect(dir: string, into: string[]): void {
     const path = join(dir, entry);
     const stat = statSync(path);
     if (stat.isDirectory()) collect(path, into);
-    else if (/\.(tsx?|json|md)$/.test(entry)) into.push(path);
+    else if (/\.(tsx?|json|md|html)$/.test(entry)) into.push(path);
   }
 }

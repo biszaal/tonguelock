@@ -54,11 +54,11 @@ word game, party game, describe, pass the phone, family, teams, timer, offline
 
 No account. No data sold. No ads. Team names stay on the device. Analytics is not switched on in this version. No camera. No microphone. No precise location.
 
-The hosted privacy page is not published yet. Do not submit to the stores until that URL exists.
+The pages are in `site/` and are published to GitHub Pages by `.github/workflows/pages.yml` when they change on `main`.
 
-Privacy policy URL: TODO (Bishal)
-Support URL: TODO
-Marketing URL: TODO
+Privacy policy URL: https://biszaal.github.io/tonguelock/privacy.html
+Support URL: https://biszaal.github.io/tonguelock/support.html
+Marketing URL: https://biszaal.github.io/tonguelock/
 
 ## iPad screenshots
 
