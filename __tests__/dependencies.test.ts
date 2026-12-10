@@ -19,11 +19,14 @@ describe('package policy', () => {
     const app = JSON.parse(readFileSync(join(root, 'app.json'), 'utf8')) as {
       expo: {
         name: string;
-        ios: { bundleIdentifier: string; infoPlist?: Record<string, string> };
+        orientation: string;
+        ios: { bundleIdentifier: string; supportsTablet?: boolean; infoPlist?: Record<string, string> };
         android: { package: string; blockedPermissions: string[] };
       };
     };
     expect(app.expo.name).toBe('Tonguelock');
+    expect(app.expo.orientation).toBe('default');
+    expect(app.expo.ios.supportsTablet).toBe(true);
     expect(app.expo.ios.bundleIdentifier).toBe('com.biszaal.tonguelock');
     expect(app.expo.android.package).toBe('com.biszaal.tonguelock');
     const blocked = app.expo.android.blockedPermissions;

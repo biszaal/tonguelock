@@ -29,7 +29,6 @@ export type GameConfig = {
   noTeams: boolean;
 };
 
-export const DEFAULT_ROUND_LENGTH: RoundLength = 60;
 export const DEFAULT_SKIPS: SkipSetting = 3;
 export const DEFAULT_WIN: WinCondition = { kind: 'score', target: 10 };
 

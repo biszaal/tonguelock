@@ -16,11 +16,14 @@ const SETUP_KEY = 'tonguelock.setup.v1';
 export type Settings = {
   sound: boolean;
   haptics: boolean;
+  /** Hides extra labels, enlarges the word and the score, and frames the play screens at 9:16. */
+  filming: boolean;
 };
 
 export const DEFAULT_SETTINGS: Settings = {
   sound: true,
   haptics: true,
+  filming: false,
 };
 
 export type SetupDraft = {
@@ -42,7 +45,7 @@ export type SetupDraft = {
 export function defaultSetup(deckIds: string[]): SetupDraft {
   return {
     mode: 'describe',
-    roundLength: 60,
+    roundLength: 30,
     skips: 3,
     winKind: 'score',
     scoreTarget: 10,
@@ -145,6 +148,7 @@ export async function loadSettings(): Promise<Settings> {
     return {
       sound: parsed.sound !== false,
       haptics: parsed.haptics !== false,
+      filming: parsed.filming === true,
     };
   } catch {
     return DEFAULT_SETTINGS;

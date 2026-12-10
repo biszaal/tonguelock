@@ -21,6 +21,16 @@ describe('analytics stub', () => {
       props: { mode: 'describe', team_count: 2, round_length: 60, deck_count: 4 },
     });
     expect(sanitise('secret_event', { card: 'Kettle' })).toEqual({ ok: false });
+    expect(sanitise('result_shared', { card: 'results', teamName: 'Lions', text: 'Kettle' })).toEqual({
+      ok: true,
+      name: 'result_shared',
+      props: { card: 'results' },
+    });
+    expect(sanitise('filming_mode_toggled', { enabled: true, name: 'Lions' })).toEqual({
+      ok: true,
+      name: 'filming_mode_toggled',
+      props: { enabled: true },
+    });
   });
 
   it('does nothing when called', () => {

@@ -36,6 +36,7 @@ type Session = {
   settings: Settings;
   setSound: (on: boolean) => void;
   setHaptics: (on: boolean) => void;
+  setFilming: (on: boolean) => void;
   catalog: Catalog;
   setup: SetupDraft;
   updateSetup: (patch: Partial<SetupDraft>) => void;
@@ -89,7 +90,7 @@ function deal(draft: SetupDraft, names: string[], pool: string[], deckNames: str
 export function GameSessionProvider({ children }: { children: ReactNode }) {
   const catalog = CATALOG;
   const [booted, setBooted] = useState(false);
-  const [settings, setSettings] = useState<Settings>({ sound: true, haptics: true });
+  const [settings, setSettings] = useState<Settings>({ sound: true, haptics: true, filming: false });
   const [setup, setSetup] = useState<SetupDraft>(() => defaultSetup(catalog.decks.map((deck) => deck.id)));
   const [game, setGame] = useState<GameState | null>(null);
   const gameRef = useRef<GameState | null>(null);
@@ -157,6 +158,13 @@ export function GameSessionProvider({ children }: { children: ReactNode }) {
     setSettings(settingsRef.current);
     void saveSettings(settingsRef.current);
     track('settings_changed', { setting: 'haptics' });
+  }, []);
+
+  const setFilming = useCallback((on: boolean) => {
+    settingsRef.current = { ...settingsRef.current, filming: on };
+    setSettings(settingsRef.current);
+    void saveSettings(settingsRef.current);
+    track('filming_mode_toggled', { enabled: on });
   }, []);
 
   const matchingCount = useMemo(
@@ -286,6 +294,7 @@ export function GameSessionProvider({ children }: { children: ReactNode }) {
       settings,
       setSound,
       setHaptics,
+      setFilming,
       catalog,
       setup,
       updateSetup,
@@ -310,6 +319,7 @@ export function GameSessionProvider({ children }: { children: ReactNode }) {
       settings,
       setSound,
       setHaptics,
+      setFilming,
       catalog,
       setup,
       updateSetup,

@@ -6,12 +6,15 @@ import {
   Text,
   TextInput,
   View,
+  useWindowDimensions,
   type PressableProps,
   type StyleProp,
   type ViewStyle,
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { playFrame, scaledFont, tiktokInsets } from '@/ui/layout';
+import { useLayout } from '@/ui/useLayout';
 import { colors, space } from '@/ui/theme';
 
 export function Screen({
@@ -23,18 +26,63 @@ export function Screen({
   footer?: ReactNode;
   scroll?: boolean;
 }) {
+  const layout = useLayout();
+  const body = scroll ? (
+    <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+      {children}
+    </ScrollView>
+  ) : (
+    <View style={styles.fill}>{children}</View>
+  );
+
   return (
     <SafeAreaView style={styles.screen}>
-      {scroll ? (
-        <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
-          {children}
-        </ScrollView>
-      ) : (
-        <View style={styles.fill}>{children}</View>
-      )}
-      {footer ? <View style={styles.footer}>{footer}</View> : null}
+      <View style={styles.centre}>
+        <View style={[styles.column, { maxWidth: layout.maxWidth }]}>
+          {body}
+          {footer ? <View style={styles.footer}>{footer}</View> : null}
+        </View>
+      </View>
     </SafeAreaView>
   );
+}
+
+/**
+ * Play screens that may be filmed. Key controls sit below the top 8%, above
+ * the bottom 20%, and clear of the right 15%. Filming mode letterboxes to 9:16.
+ */
+export function RecordedStage({ filming, children }: { filming: boolean; children: ReactNode }) {
+  const { width, height } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
+  const frame = playFrame(width, height, filming);
+  const tiktok = tiktokInsets(frame.width, frame.height);
+  return (
+    <View style={styles.screen}>
+      <View style={styles.stage}>
+        <View
+          style={{
+            width: frame.width,
+            height: frame.height,
+            paddingTop: Math.max(tiktok.top, insets.top),
+            paddingBottom: Math.max(tiktok.bottom, insets.bottom),
+            paddingRight: Math.max(tiktok.right, insets.right),
+            paddingLeft: Math.max(tiktok.left, insets.left),
+          }}
+        >
+          {children}
+        </View>
+      </View>
+    </View>
+  );
+}
+
+export function Columns({ children }: { children: ReactNode }) {
+  const { twoColumns } = useLayout();
+  return <View style={[styles.columns, twoColumns && styles.columnsWide]}>{children}</View>;
+}
+
+export function Column({ children }: { children: ReactNode }) {
+  return <View style={styles.columnGrow}>{children}</View>;
 }
 
 type Tone = 'accent' | 'good' | 'bad' | 'quiet';
@@ -52,6 +100,7 @@ export function Button({
   disabled?: boolean;
   hint?: string;
 }) {
+  const { control, scale } = useLayout();
   return (
     <Pressable
       accessibilityRole="button"
@@ -62,12 +111,13 @@ export function Button({
       onPress={onPress}
       style={({ pressed }) => [
         styles.button,
+        { minHeight: control },
         toneStyle[tone],
         pressed && !disabled && styles.pressed,
         disabled && styles.disabled,
       ]}
     >
-      <Text style={[styles.buttonLabel, toneText[tone]]} maxFontSizeMultiplier={1.6}>
+      <Text style={[styles.buttonLabel, toneText[tone], { fontSize: Math.round(22 * scale) }]} maxFontSizeMultiplier={1.6}>
         {label}
       </Text>
     </Pressable>
@@ -83,15 +133,19 @@ export function Chip({
   selected: boolean;
   onPress: () => void;
 }) {
+  const { control, scale } = useLayout();
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityState={{ selected }}
       accessibilityLabel={label}
       onPress={onPress}
-      style={[styles.chip, selected && styles.chipOn]}
+      style={[styles.chip, { minHeight: control }, selected && styles.chipOn]}
     >
-      <Text style={[styles.chipLabel, selected && styles.chipLabelOn]} maxFontSizeMultiplier={1.4}>
+      <Text
+        style={[styles.chipLabel, selected && styles.chipLabelOn, { fontSize: Math.round(16 * scale) }]}
+        maxFontSizeMultiplier={1.4}
+      >
         {label}
       </Text>
     </Pressable>
@@ -99,8 +153,13 @@ export function Chip({
 }
 
 export function Title({ children }: { children: ReactNode }) {
+  const { size } = useLayout();
   return (
-    <Text accessibilityRole="header" style={styles.title} maxFontSizeMultiplier={1.6}>
+    <Text
+      accessibilityRole="header"
+      style={[styles.title, { fontSize: scaledFont(36, size) }]}
+      maxFontSizeMultiplier={1.6}
+    >
       {children}
     </Text>
   );
@@ -167,6 +226,12 @@ const toneText = StyleSheet.create({
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.ground },
+  centre: { flex: 1, alignItems: 'center' },
+  stage: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  column: { flex: 1, width: '100%' },
+  columns: { gap: space.lg },
+  columnsWide: { flexDirection: 'row', alignItems: 'flex-start' },
+  columnGrow: { flex: 1, width: '100%', gap: space.md },
   scroll: { padding: space.lg, gap: space.md, paddingBottom: space.xl },
   fill: { flex: 1, padding: space.lg, gap: space.md },
   footer: { padding: space.lg, paddingTop: space.sm, gap: space.sm },

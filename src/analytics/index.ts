@@ -2,6 +2,8 @@
  * PostHog stays off. There is no network client in the app.
  * Flip ANALYTICS_ENABLED only when a real client is added later, and keep
  * the allowlist: team names and card text are never properties.
+ * There is no PostHog client in this repo, so session replay and autocapture
+ * stay off. Do not install posthog-react-native until that is a deliberate change.
  */
 export const ANALYTICS_ENABLED = false;
 
@@ -11,7 +13,9 @@ export const ALLOWED_EVENTS = {
   turn_finished: ['mode', 'got', 'skipped', 'buzzed'],
   game_finished: ['mode', 'rounds'],
   share_opened: ['card'],
+  result_shared: ['card'],
   settings_changed: ['setting'],
+  filming_mode_toggled: ['enabled'],
 } as const;
 
 export type AnalyticsEvent = keyof typeof ALLOWED_EVENTS;

@@ -4,7 +4,7 @@ import { View } from 'react-native';
 import { DIFFICULTIES } from '@/game/types';
 import type { Difficulty } from '@/game/types';
 import { useGame } from '@/session/GameSession';
-import { Body, Button, Chip, Muted, Screen, Title } from '@/ui/components';
+import { Body, Button, Chip, Column, Columns, Muted, Screen, Title } from '@/ui/components';
 
 export default function DecksScreen() {
   const { catalog, setup, updateSetup, matchingCount } = useGame();
@@ -28,6 +28,8 @@ export default function DecksScreen() {
     <Screen footer={<Button label="Done" onPress={() => router.back()} />}>
       <Title>Decks</Title>
       <Body>{matchingCount} cards in this mix.</Body>
+      <Columns>
+      <Column>
       <Muted>Difficulty</Muted>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {DIFFICULTIES.map((level) => (
@@ -43,6 +45,8 @@ export default function DecksScreen() {
         <Chip label="All decks" selected={setup.deckIds.length === allIds.length} onPress={() => updateSetup({ deckIds: allIds })} />
         <Chip label="Clear" selected={false} onPress={() => updateSetup({ deckIds: [] })} />
       </View>
+      </Column>
+      <Column>
       {catalog.decks.map((deck) => {
         const count = deck.cards.filter((card) => setup.difficulties.includes(card.difficulty)).length;
         return (
@@ -54,6 +58,8 @@ export default function DecksScreen() {
           />
         );
       })}
+      </Column>
+      </Columns>
     </Screen>
   );
 }

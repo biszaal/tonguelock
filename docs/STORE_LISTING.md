@@ -36,6 +36,10 @@ You can play with two, three or four teams, or with no teams in Forehead. First 
 
 More than 600 family-friendly cards come with the app, in British English. There is nothing to buy and nothing to unlock. The game works with no network connection. It does not use the camera or the microphone. Names stay on the phone.
 
+It runs on iPhone and iPad. On iPad the screens use the extra width, and the tablet can turn. Phones stay upright, except Forehead, which turns sideways so the word is large.
+
+Film a round. Who can get the word without saying it?
+
 At the end you can share a results card.
 
 ## Category
@@ -55,6 +59,10 @@ The hosted privacy page is not published yet. Do not submit to the stores until 
 Privacy policy URL: TODO (Bishal)
 Support URL: TODO
 Marketing URL: TODO
+
+## iPad screenshots
+
+13-inch iPad set: TODO (Bishal). Capture on a 13-inch iPad. Portrait size for that class is 2064 × 2752. Suggested screens, once a device is available: home with the challenge line, a Forehead round, and the results. Do not add image files until those captures exist.
 
 ## What this listing must not say
 

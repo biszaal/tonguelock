@@ -4,6 +4,8 @@ A pass-the-phone word game for iOS and Android, from Biszaal Tech. One person de
 
 Every deck is in the app. There is nothing to buy, no account, and no network. The game does not use the camera or the microphone.
 
+Phones stay in portrait. iPad and Android tablets can rotate, and the layout reflows. Forehead locks to landscape on both so the word is wide. Filming mode, in Settings, frames the play screens at 9:16 and enlarges the word and the score. It does not record. Share result sends a 1080×1920 picture, or the same result as plain text if the picture cannot be shared. Rounds start at 30 seconds.
+
 Working title, docs only: Guess the Word. The store name is Tonguelock.
 
 ## Run it
@@ -89,6 +91,9 @@ These need a real iPhone and a real Android phone. They are repeated in `docs/DE
 - [ ] Text is readable at arm's length and from across a table. Large text settings do not break the card.
 - [ ] The 9:16 share card posts cleanly to TikTok, Instagram Stories and WhatsApp. Cancel returns cleanly.
 - [ ] Three or more people can play a full game without being told how.
+- [ ] iPad portrait, landscape, rotation mid-round, Split View and Slide Over.
+- [ ] Forehead on iPad, Filming mode, and Share result on iOS and Android.
+- [ ] The word and the score stay readable on a screen recording.
 - [ ] The cards are actually fun and clear in a group.
 
 ## Layout
