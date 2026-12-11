@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { Text, View } from 'react-native';
+import { ScrollView, Text, View } from 'react-native';
 
 import { currentSide } from '@/game/game';
 import { turnCounts, turnPoints } from '@/game/turn';
@@ -36,7 +36,8 @@ export default function SummaryScreen() {
 
   return (
     <RecordedStage filming={settings.filming}>
-      <View style={styles.stage}>
+      <View style={styles.fill}>
+      <ScrollView contentContainerStyle={styles.stage}>
       <Text style={[styles.title, { fontSize: scaledFont(28, size) }]} maxFontSizeMultiplier={1.4}>
         {side.name}
       </Text>
@@ -79,6 +80,7 @@ export default function SummaryScreen() {
       {!settings.filming && game.turn.records.length === 0 ? (
         <Text style={styles.help}>No words were scored. The last card goes back in the pile.</Text>
       ) : null}
+      </ScrollView>
       <Button
         label={finishes ? 'See results' : 'Next · pass the phone'}
         onPress={() => {
@@ -98,7 +100,8 @@ function labelFor(outcome: Outcome): string {
 }
 
 const styles = {
-  stage: { flex: 1, justifyContent: 'center' as const, gap: space.md },
+  fill: { flex: 1, gap: space.md },
+  stage: { flexGrow: 1, justifyContent: 'center' as const, gap: space.md },
   title: { color: colors.card, fontWeight: '800' as const },
   points: { color: colors.card, fontWeight: '800' as const, fontVariant: ['tabular-nums'] as const },
   meta: { color: colors.muted, fontSize: 16 },

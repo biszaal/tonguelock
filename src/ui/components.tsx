@@ -248,6 +248,7 @@ const styles = StyleSheet.create({
   disabled: { opacity: 0.4 },
   chip: {
     borderRadius: 999,
+    justifyContent: 'center',
     paddingHorizontal: 16,
     paddingVertical: 10,
     backgroundColor: colors.groundRaised,

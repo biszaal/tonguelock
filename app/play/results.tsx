@@ -1,6 +1,6 @@
 import { router } from 'expo-router';
 import { useRef, useState, type ElementRef } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { track } from '@/analytics';
 import { ranking, resultsTitle } from '@/game/game';
@@ -25,7 +25,7 @@ export default function ResultsScreen() {
   return (
     <View style={styles.screen}>
       <RecordedStage filming={filming}>
-        <View style={styles.stage}>
+        <ScrollView contentContainerStyle={styles.stage}>
           <Title>{resultsTitle(ranked)}</Title>
           {filming ? null : (
             <Muted>
@@ -69,7 +69,7 @@ export default function ResultsScreen() {
             }}
           />
           <Button label="Home" tone="quiet" onPress={() => router.dismissAll()} />
-        </View>
+        </ScrollView>
       </RecordedStage>
       <View style={styles.offscreen} pointerEvents="none">
         <View ref={shot} collapsable={false}>
@@ -95,7 +95,7 @@ function useResults() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.ground },
-  stage: { flex: 1, justifyContent: 'center', gap: 12 },
+  stage: { flexGrow: 1, justifyContent: 'center', gap: 12 },
   row: {
     flexDirection: 'row',
     alignItems: 'center',
