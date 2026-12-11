@@ -101,6 +101,8 @@ export default function TurnScreen() {
         ? 'No skips left'
         : `Skip · ${skips} left`;
   const wordSize = scaledFont(forehead ? 120 : 72, size, settings.filming);
+  // One line per word at most, so a long single word shrinks instead of breaking mid-word.
+  const wordCount = (card?.target ?? '').trim().split(/\s+/).length;
   const timerSize = scaledFont(forehead ? 40 : 64, size, settings.filming);
 
   return (
@@ -130,7 +132,7 @@ export default function TurnScreen() {
                 maxFontSizeMultiplier={1.2}
                 adjustsFontSizeToFit
                 minimumFontScale={0.35}
-                numberOfLines={2}
+                numberOfLines={Math.min(2, wordCount)}
               >
                 {card?.target ?? ''}
               </Text>
@@ -152,7 +154,7 @@ export default function TurnScreen() {
                 maxFontSizeMultiplier={1.2}
                 adjustsFontSizeToFit
                 minimumFontScale={0.4}
-                numberOfLines={3}
+                numberOfLines={Math.min(3, wordCount)}
               >
                 {card?.target ?? ''}
               </Text>
