@@ -60,9 +60,14 @@ Privacy policy URL: https://biszaal.github.io/tonguelock/privacy.html
 Support URL: https://biszaal.github.io/tonguelock/support.html
 Marketing URL: https://biszaal.github.io/tonguelock/
 
-## iPad screenshots
+## Screenshots
 
-13-inch iPad set: TODO (Bishal). Capture on a 13-inch iPad. Portrait size for that class is 2064 × 2752. Suggested screens, once a device is available: home with the challenge line, a Forehead round, and the results. Do not add image files until those captures exist.
+Captured in the iOS Simulator from the `simulator` build profile, with the status bar set to 9:41 and a full battery. Upload them in file-name order.
+
+- iPhone 6.9-inch (iPhone 18 Pro Max), in `docs/store-screenshots/iphone-6.9/`: 1320 × 2868 portrait. `02-forehead.png` is 2868 × 1320 landscape, because Forehead turns the phone sideways.
+- iPad 13-inch (iPad Pro 13-inch), in `docs/store-screenshots/ipad-13/`: 2064 × 2752 portrait.
+
+The iPad shots show the iPadOS window-resize corner at the bottom right. Retake them on a real 13-inch iPad if that looks wrong in the store preview.
 
 ## What this listing must not say
 
