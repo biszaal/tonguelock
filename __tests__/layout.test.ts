@@ -13,6 +13,7 @@ import {
   playFrame,
   scaledFont,
   sizeClass,
+  stageInsets,
   tiktokInsets,
   typeScale,
   usesTwoColumns,
@@ -84,6 +85,16 @@ describe('layout helpers', () => {
     expect(insets.top).toBeCloseTo(844 * 0.08);
     expect(insets.bottom).toBeCloseTo(844 * 0.2);
     expect(insets.right).toBeCloseTo(390 * 0.15);
+  });
+
+  it('keeps the TikTok zones clear only in Filming mode', () => {
+    expect(stageInsets(390, 844, true)).toEqual(tiktokInsets(390, 844));
+
+    const plain = stageInsets(411, 731, false);
+    expect(plain.left).toBe(plain.right);
+    expect(plain.top).toBeLessThan(731 * TIKTOK_TOP);
+    expect(plain.bottom).toBeLessThan(731 * TIKTOK_BOTTOM);
+    expect(plain.left).toBeGreaterThanOrEqual(16);
   });
 });
 

@@ -101,6 +101,17 @@ export function tiktokInsets(width: number, height: number): Insets {
   };
 }
 
+/**
+ * Padding for play screens. Filming mode keeps TikTok's overlay zones clear.
+ * Otherwise the screen only needs even side margins, so short phones keep
+ * room for the card.
+ */
+export function stageInsets(width: number, height: number, filming: boolean): Insets {
+  if (filming) return tiktokInsets(width, height);
+  const side = Math.max(16, width * 0.06);
+  return { top: 16, bottom: 16, right: side, left: side };
+}
+
 export function playFrame(windowWidth: number, windowHeight: number, filming: boolean): Frame {
   if (!filming) return { width: windowWidth, height: windowHeight, left: 0, top: 0 };
   return letterbox916(windowWidth, windowHeight);
