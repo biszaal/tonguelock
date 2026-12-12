@@ -39,6 +39,9 @@ describe('package policy', () => {
       'android.permission.FOREGROUND_SERVICE',
       'android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK',
       'android.permission.MODIFY_AUDIO_SETTINGS',
+      'android.permission.ACTIVITY_RECOGNITION',
+      'android.permission.SYSTEM_ALERT_WINDOW',
+      'android.permission.ACCESS_LOCAL_NETWORK',
     ]));
     const audio = (JSON.parse(readFileSync(join(root, 'app.json'), 'utf8')) as {
       expo: { plugins: unknown[] };
