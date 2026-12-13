@@ -130,7 +130,7 @@ describe('plain-text share', () => {
     totalCardsGot: 7,
     mvp: 'Red',
     mvpCount: 4,
-    storeLink: 'biszaal.tech/tonguelock',
+    storeLink: 'biszaal.github.io/tonguelock',
   };
 
   it('includes the result without a picture', () => {

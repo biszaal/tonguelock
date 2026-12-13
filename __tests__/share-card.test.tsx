@@ -19,7 +19,7 @@ const model: ResultsCardModel = {
   totalCardsGot: 25,
   mvp: 'Red',
   mvpCount: 14,
-  storeLink: 'biszaal.tech/tonguelock',
+  storeLink: 'biszaal.github.io/tonguelock',
 };
 
 describe('results card', () => {
@@ -40,6 +40,6 @@ describe('results card', () => {
     expect(text).toContain('Blue');
     expect(text).toContain('14 cards got');
     expect(text).toContain('Most cards: Red (14)');
-    expect(text).toContain('biszaal.tech/tonguelock');
+    expect(text).toContain('biszaal.github.io/tonguelock');
   });
 });
