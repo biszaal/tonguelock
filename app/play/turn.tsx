@@ -2,7 +2,7 @@ import { Accelerometer } from 'expo-sensors';
 import { useKeepAwake } from 'expo-keep-awake';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { AppState, StyleSheet, Text, View } from 'react-native';
+import { AppState, PixelRatio, StyleSheet, Text, View } from 'react-native';
 
 import { currentSide } from '@/game/game';
 import { classifyTilt, initialTiltMemory } from '@/game/tilt';
@@ -11,7 +11,7 @@ import { canSkip, skipsLeft } from '@/game/turn';
 import { useGame } from '@/session/GameSession';
 import { Button, RecordedStage, Screen } from '@/ui/components';
 import { haptic } from '@/ui/feedback';
-import { scaledFont } from '@/ui/layout';
+import { fitWordSize, scaledFont } from '@/ui/layout';
 import { colors, space } from '@/ui/theme';
 import { useLayout } from '@/ui/useLayout';
 
@@ -20,6 +20,9 @@ export default function TurnScreen() {
   const { game, got, skip, buzz, pause, resume, expire, playTick, cardById, settings } = useGame();
   const { size } = useLayout();
   const [now, setNow] = useState(() => performance.now());
+  // Measured each layout so the card word fits the card's height (see fitWordSize).
+  const [cardHeight, setCardHeight] = useState(0);
+  const [extrasHeight, setExtrasHeight] = useState(0);
   const warned = useRef<number | null>(null);
 
   useEffect(() => {
@@ -100,9 +103,18 @@ export default function TurnScreen() {
       : skips === 0
         ? 'No skips left'
         : `Skip · ${skips} left`;
-  const wordSize = scaledFont(forehead ? 120 : 72, size, settings.filming);
   // One line per word at most, so a long single word shrinks instead of breaking mid-word.
   const wordCount = (card?.target ?? '').trim().split(/\s+/).length;
+  const wordLines = Math.min(forehead ? 2 : 3, wordCount);
+  const hasExtras = !forehead && ((game.config.mode === 'forbidden' && !!card) || !settings.filming);
+  const fontScale = Math.min(PixelRatio.getFontScale(), 1.2);
+  const wordSize = fitWordSize(
+    scaledFont(forehead ? 120 : 72, size, settings.filming),
+    cardHeight,
+    hasExtras ? extrasHeight : 0,
+    wordLines,
+    fontScale,
+  );
   const timerSize = scaledFont(forehead ? 40 : 64, size, settings.filming);
 
   return (
@@ -126,13 +138,17 @@ export default function TurnScreen() {
 
         {forehead ? (
           <View style={styles.forehead}>
-            <View style={styles.wordWrap} accessibilityLabel={card ? `Word: ${card.target}` : 'Card hidden'}>
+            <View
+              style={styles.wordWrap}
+              accessibilityLabel={card ? `Word: ${card.target}` : 'Card hidden'}
+              onLayout={(event) => setCardHeight(event.nativeEvent.layout.height)}
+            >
               <Text
                 style={[styles.word, { fontSize: wordSize }]}
                 maxFontSizeMultiplier={1.2}
                 adjustsFontSizeToFit
                 minimumFontScale={0.35}
-                numberOfLines={Math.min(2, wordCount)}
+                numberOfLines={wordLines}
               >
                 {card?.target ?? ''}
               </Text>
@@ -148,18 +164,22 @@ export default function TurnScreen() {
           </View>
         ) : (
           <View style={styles.play}>
-            <View style={styles.card} accessibilityLabel={card ? `Word: ${card.target}` : 'Card hidden'}>
+            <View
+              style={styles.card}
+              accessibilityLabel={card ? `Word: ${card.target}` : 'Card hidden'}
+              onLayout={(event) => setCardHeight(event.nativeEvent.layout.height)}
+            >
               <Text
                 style={[styles.word, { fontSize: wordSize }]}
                 maxFontSizeMultiplier={1.2}
                 adjustsFontSizeToFit
                 minimumFontScale={0.4}
-                numberOfLines={Math.min(3, wordCount)}
+                numberOfLines={wordLines}
               >
                 {card?.target ?? ''}
               </Text>
               {game.config.mode === 'forbidden' && card ? (
-                <>
+                <View style={styles.extras} onLayout={(event) => setExtrasHeight(event.nativeEvent.layout.height)}>
                   {settings.filming ? null : (
                     <Text style={styles.watching} maxFontSizeMultiplier={1.4}>
                       The other team is watching
@@ -172,11 +192,13 @@ export default function TurnScreen() {
                       </Text>
                     ))}
                   </View>
-                </>
+                </View>
               ) : settings.filming ? null : (
-                <Text style={styles.hint} maxFontSizeMultiplier={1.5}>
-                  Do not say this word.
-                </Text>
+                <View style={styles.extras} onLayout={(event) => setExtrasHeight(event.nativeEvent.layout.height)}>
+                  <Text style={styles.hint} maxFontSizeMultiplier={1.5}>
+                    Do not say this word.
+                  </Text>
+                </View>
               )}
             </View>
             <Button label="Got it" tone="good" onPress={() => { void haptic('light', settings.haptics); got(); }} />
@@ -241,6 +263,7 @@ const styles = StyleSheet.create({
   word: { color: colors.cardInk, fontWeight: '800', textAlign: 'center' },
   hint: { color: colors.mutedInk, fontSize: 18, textAlign: 'center' },
   watching: { color: colors.forbidden, fontSize: 18, fontWeight: '800', textAlign: 'center' },
+  extras: { gap: space.md, alignItems: 'center' },
   pills: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, justifyContent: 'center' },
   pill: {
     color: colors.forbidden,

@@ -13,7 +13,7 @@ import {
 } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { playFrame, scaledFont, tiktokInsets } from '@/ui/layout';
+import { playFrame, scaledFont, stageInsets } from '@/ui/layout';
 import { useLayout } from '@/ui/useLayout';
 import { colors, space } from '@/ui/theme';
 
@@ -48,14 +48,15 @@ export function Screen({
 }
 
 /**
- * Play screens that may be filmed. Key controls sit below the top 8%, above
- * the bottom 20%, and clear of the right 15%. Filming mode letterboxes to 9:16.
+ * Play screens that may be filmed. In Filming mode the frame letterboxes to
+ * 9:16 and key controls sit below the top 8%, above the bottom 20%, and clear
+ * of the right 15%. Outside Filming mode only the device safe area applies.
  */
 export function RecordedStage({ filming, children }: { filming: boolean; children: ReactNode }) {
   const { width, height } = useWindowDimensions();
   const insets = useSafeAreaInsets();
   const frame = playFrame(width, height, filming);
-  const tiktok = tiktokInsets(frame.width, frame.height);
+  const pad = stageInsets(frame.width, frame.height, filming);
   return (
     <View style={styles.screen}>
       <View style={styles.stage}>
@@ -63,10 +64,10 @@ export function RecordedStage({ filming, children }: { filming: boolean; childre
           style={{
             width: frame.width,
             height: frame.height,
-            paddingTop: Math.max(tiktok.top, insets.top),
-            paddingBottom: Math.max(tiktok.bottom, insets.bottom),
-            paddingRight: Math.max(tiktok.right, insets.right),
-            paddingLeft: Math.max(tiktok.left, insets.left),
+            paddingTop: Math.max(pad.top, insets.top),
+            paddingBottom: Math.max(pad.bottom, insets.bottom),
+            paddingRight: Math.max(pad.right, insets.right),
+            paddingLeft: Math.max(pad.left, insets.left),
           }}
         >
           {children}

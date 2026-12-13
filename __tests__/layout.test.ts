@@ -7,12 +7,14 @@ import {
   TIKTOK_TOP,
   contentMaxWidth,
   controlHeight,
+  fitWordSize,
   isTabletSize,
   letterbox916,
   orientationChoice,
   playFrame,
   scaledFont,
   sizeClass,
+  stageInsets,
   tiktokInsets,
   typeScale,
   usesTwoColumns,
@@ -84,6 +86,31 @@ describe('layout helpers', () => {
     expect(insets.top).toBeCloseTo(844 * 0.08);
     expect(insets.bottom).toBeCloseTo(844 * 0.2);
     expect(insets.right).toBeCloseTo(390 * 0.15);
+  });
+
+  it('shrinks the card word to the height the card has left', () => {
+    // Plenty of room: keep the design size.
+    expect(fitWordSize(72, 400, 90, 1, 1)).toBe(72);
+    // Not measured yet: keep the design size.
+    expect(fitWordSize(72, 0, 0, 2, 1)).toBe(72);
+    // A short card with two lines and the banned words: the word must fit what is left.
+    const size = fitWordSize(72, 220, 90, 2, 1);
+    expect(size).toBeLessThan(72);
+    expect(size * 1.25 * 2 + 90 + 16 + 48).toBeLessThanOrEqual(220);
+    // Larger accessibility text needs a smaller base size for the same room.
+    expect(fitWordSize(72, 220, 90, 2, 1.2)).toBeLessThan(size);
+    // Never below a readable floor.
+    expect(fitWordSize(72, 60, 90, 3, 1)).toBe(24);
+  });
+
+  it('keeps the TikTok zones clear only in Filming mode', () => {
+    expect(stageInsets(390, 844, true)).toEqual(tiktokInsets(390, 844));
+
+    const plain = stageInsets(411, 731, false);
+    expect(plain.left).toBe(plain.right);
+    expect(plain.top).toBeLessThan(731 * TIKTOK_TOP);
+    expect(plain.bottom).toBeLessThan(731 * TIKTOK_BOTTOM);
+    expect(plain.left).toBeGreaterThanOrEqual(16);
   });
 });
 
