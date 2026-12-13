@@ -69,6 +69,16 @@ Captured in the iOS Simulator from the `simulator` build profile, with the statu
 
 The iPad shots show the iPadOS window-resize corner at the bottom right. Retake them on a real 13-inch iPad if that looks wrong in the store preview.
 
+The iPhone and iPad shots were taken before the turn screen dropped its TikTok margins outside Filming mode, so their play screens sit off-centre. Retake them from a new build before the App Store submission.
+
+### Google Play
+
+Captured in the Android emulator from the `preview` build profile at 1080 × 1920, with the status bar in demo mode at 9:41. All files are in `docs/store-screenshots/play/`.
+
+- Phone screenshots: `01` to `07`, 1080 × 1920 portrait (9:16). `02-forehead.png` is 1920 × 1080 landscape. Play accepts both.
+- App icon: `icon-512.png`, 512 × 512, no transparency.
+- Feature graphic: `feature-graphic.png`, 1024 × 500.
+
 ## What this listing must not say
 
 Do not use another company's game name in the title, the subtitle, the icon or the first line of the description. "Describe the word without saying it" is fine.
