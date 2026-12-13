@@ -101,6 +101,30 @@ export function tiktokInsets(width: number, height: number): Insets {
   };
 }
 
+/** Card padding (space.lg each side) and the gap between the word and the rest. */
+const CARD_PADDING = 48;
+const CARD_GAP = 16;
+const WORD_LINE_HEIGHT = 1.25;
+const WORD_MIN = 24;
+
+/**
+ * Font size for the card word so it fits the card's height as well as its
+ * width. extrasHeight is the measured block under the word (banned words or
+ * hint); fontScale is the system text scale after maxFontSizeMultiplier.
+ */
+export function fitWordSize(
+  base: number,
+  cardHeight: number,
+  extrasHeight: number,
+  lines: number,
+  fontScale: number,
+): number {
+  if (cardHeight <= 0) return base;
+  const room = cardHeight - CARD_PADDING - (extrasHeight > 0 ? extrasHeight + CARD_GAP : 0);
+  const fit = room / (Math.max(1, lines) * WORD_LINE_HEIGHT * Math.max(1, fontScale));
+  return Math.max(WORD_MIN, Math.min(base, Math.floor(fit)));
+}
+
 /**
  * Padding for play screens. Filming mode keeps TikTok's overlay zones clear.
  * Otherwise the screen only needs even side margins, so short phones keep
