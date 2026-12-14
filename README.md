@@ -80,21 +80,21 @@ British spelling. No brand names, no living people, no film, TV or song titles. 
 
 `scripts/authored/` is the working copy used to generate those JSON files. If you edit the JSON directly, that is what the app ships. `node scripts/compile-decks.mjs` rebuilds the JSON from the authored lists and checks the overlap rules before it writes.
 
-## Device checks still to do
+## Device checks
 
-These need a real iPhone and a real Android phone. They are repeated in `docs/DEVICE_TEST_CHECKLIST.md`.
+Passed on 14 Dec 2026. Bishal ran every check on real devices with iOS build 3 (TestFlight) and the Android preview build from the same code, and reported that all of them passed. The full list is in `docs/DEVICE_TEST_CHECKLIST.md`.
 
-- [ ] Forehead tilt feels right on a real iPhone and a real Android phone: no false triggers when the phone is just held, one tilt counts once, works for left- and right-handed holds.
-- [ ] The timer stays accurate when the screen is busy, and the last-five-seconds tick and haptics fire.
-- [ ] The screen does not dim or lock during a turn.
-- [ ] Cards stay hidden while the phone is passed and when the app is sent to the background.
-- [ ] Text is readable at arm's length and from across a table. Large text settings do not break the card.
-- [ ] The 9:16 share card posts cleanly to TikTok, Instagram Stories and WhatsApp. Cancel returns cleanly.
-- [ ] Three or more people can play a full game without being told how.
-- [ ] iPad portrait, landscape, rotation mid-round, Split View and Slide Over.
-- [ ] Forehead on iPad, Filming mode, and Share result on iOS and Android.
-- [ ] The word and the score stay readable on a screen recording.
-- [ ] The cards are actually fun and clear in a group.
+- [x] Forehead tilt feels right on a real iPhone and a real Android phone: no false triggers when the phone is just held, one tilt counts once, works for left- and right-handed holds.
+- [x] The timer stays accurate when the screen is busy, and the last-five-seconds tick and haptics fire.
+- [x] The screen does not dim or lock during a turn.
+- [x] Cards stay hidden while the phone is passed and when the app is sent to the background.
+- [x] Text is readable at arm's length and from across a table. Large text settings do not break the card.
+- [x] The 9:16 share card posts cleanly to TikTok, Instagram Stories and WhatsApp. Cancel returns cleanly.
+- [x] Three or more people can play a full game without being told how.
+- [x] iPad portrait, landscape, rotation mid-round, Split View and Slide Over.
+- [x] Forehead on iPad, Filming mode, and Share result on iOS and Android.
+- [x] The word and the score stay readable on a screen recording.
+- [x] The cards are actually fun and clear in a group.
 
 ## Layout
 

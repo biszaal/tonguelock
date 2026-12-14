@@ -14,6 +14,5 @@
 
 ### Still open
 
-- The device checklist in `docs/DEVICE_TEST_CHECKLIST.md`. Nothing has been installed on a phone.
 - Store submission. The privacy, support and marketing pages are live on GitHub Pages, and the share card links to the home page there.
 - Custom decks, other languages, and any analytics client. Not in this version.
