@@ -13,6 +13,7 @@ export function findBannedCopy(rootDir: string): string[] {
     join(rootDir, 'package.json'),
     join(rootDir, 'README.md'),
     join(rootDir, 'docs/STORE_LISTING.md'),
+    join(rootDir, 'docs/STORE_COPY.md'),
     join(rootDir, 'docs/DEVICE_TEST_CHECKLIST.md'),
   ];
   for (const folder of ROOTS) {
