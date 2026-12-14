@@ -39,17 +39,17 @@ Made while building the MVP, 30 Nov 2026, with Bishal away. The Notion plan and 
 
 ## Tilt
 
-The classifier assumes Core Motion's at-rest readings: flat on its back is z = −1, portrait with the top up is y = −1. A nod that turns the screen toward the floor makes z positive and counts as got it. Tipping the screen toward the ceiling counts as a pass. Roll is ignored so a left- or right-handed sideways hold can still register. One tilt counts once: the phone must return to the dead zone and the 650 ms cooldown must elapse. This has not been checked on a real phone. If a device reads the opposite way, flip the sign in `src/game/tilt.ts` and record it here.
+The classifier assumes Core Motion's at-rest readings: flat on its back is z = −1, portrait with the top up is y = −1. A nod that turns the screen toward the floor makes z positive and counts as got it. Tipping the screen toward the ceiling counts as a pass. Roll is ignored so a left- or right-handed sideways hold can still register. One tilt counts once: the phone must return to the dead zone and the 650 ms cooldown must elapse. Checked on a real iPhone and a real Android phone on 14 Dec 2026: the sign is correct on both, so `src/game/tilt.ts` is unchanged. If a device ever reads the opposite way, flip the sign there and record it here.
 
-## Device checks still open
+## Device checks
 
-These need a real iPhone and a real Android phone. They are also listed in the README and in `docs/DEVICE_TEST_CHECKLIST.md`.
+Passed on 14 Dec 2026. Bishal ran every check on real devices with iOS build 3 (TestFlight) and the Android preview build from the same code, and reported that all of them passed. The full list is in `docs/DEVICE_TEST_CHECKLIST.md`.
 
-- [ ] Forehead tilt feels right on a real iPhone and a real Android phone: no false triggers when the phone is just held, one tilt counts once, works for left- and right-handed holds.
-- [ ] The timer stays accurate when the screen is busy, and the last-five-seconds tick and haptics fire.
-- [ ] The screen does not dim or lock during a turn.
-- [ ] Cards stay hidden while the phone is passed and when the app is sent to the background.
-- [ ] Text is readable at arm's length and from across a table. Large text settings do not break the card.
-- [ ] The 9:16 share card posts cleanly to TikTok, Instagram Stories and WhatsApp. Cancel returns cleanly.
-- [ ] Three or more people can play a full game without being told how.
-- [ ] The cards are actually fun and clear in a group.
+- [x] Forehead tilt feels right on a real iPhone and a real Android phone: no false triggers when the phone is just held, one tilt counts once, works for left- and right-handed holds.
+- [x] The timer stays accurate when the screen is busy, and the last-five-seconds tick and haptics fire.
+- [x] The screen does not dim or lock during a turn.
+- [x] Cards stay hidden while the phone is passed and when the app is sent to the background.
+- [x] Text is readable at arm's length and from across a table. Large text settings do not break the card.
+- [x] The 9:16 share card posts cleanly to TikTok, Instagram Stories and WhatsApp. Cancel returns cleanly.
+- [x] Three or more people can play a full game without being told how.
+- [x] The cards are actually fun and clear in a group.
