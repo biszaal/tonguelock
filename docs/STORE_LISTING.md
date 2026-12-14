@@ -69,7 +69,7 @@ Captured in the iOS Simulator from the `simulator` build profile, with the statu
 
 The iPad shots show the iPadOS window-resize corner at the bottom right. Retake them on a real 13-inch iPad if that looks wrong in the store preview.
 
-The iPhone and iPad shots were taken before the turn screen dropped its TikTok margins outside Filming mode, so their play screens sit off-centre. Retake them from a new build before the App Store submission.
+The turn-screen shots (iPhone `01-forbidden.png` and `02-forehead.png`, iPad `01-forbidden.png`) were retaken on 14 Dec 2026 from the build 3 code, after the turn screen dropped its TikTok margins outside Filming mode. The other shots are unchanged, because those screens did not change.
 
 ### Google Play
 
